@@ -1,23 +1,3 @@
-"""
-Generator Data Dummy Brazilian Mart (Single-Store E-Commerce Pulau Jawa)
-Skrip Tunggal (All-in-One) Menggunakan Faker — Sesuai ERD Terbaru (7 Tabel Relasional)
-dan Ketentuan Minimum Baris Tugas Besar:
-
-1. customers      :    25.000 baris (>= 3.000 syarat tabel master)
-2. app_users      :    25.010 baris (>= 3.000 syarat tabel master; 2 admin + 8 operator + 25.000 pelanggan)
-3. products       :     3.500 baris (>= 3.000 syarat tabel master)
-4. orders         :   250.000 baris (>= 5.000 syarat tabel transaksi)
-5. order_items    : 1.000.000 baris (>= 1.000.000 syarat wajib tabel transaksi utama)
-6. order_payments :   250.000 baris (>= 5.000 syarat tabel transaksi)
-7. audit_logs     :    50.000 baris (>= 5.000 syarat tabel transaksi)
-
-Cara Menjalankan:
-    pip install faker
-    python generate_data_script.py
-
-Output akan tersimpan di folder: generated_data/
-"""
-
 import csv
 import hashlib
 import random
