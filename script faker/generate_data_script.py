@@ -503,7 +503,7 @@ def generate_order_items_and_payments(order_meta, product_catalog):
     print(f"[SELESAI] {'order_items.csv':<22} -> {total_items_written:>10,} baris")
     print(f"[SELESAI] {'order_payments.csv':<22} -> {total_payments_written:>10,} baris")
 
-
+ 
 def generate_audit_logs(staff_user_ids, inactive_user_ids, product_catalog, order_meta):
     print("\n[7/7] Membuat data audit_logs (50.000 baris)...")
     rows = []
