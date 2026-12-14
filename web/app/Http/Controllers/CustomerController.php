@@ -78,6 +78,8 @@ class CustomerController extends Controller
         ]);
 
         DB::transaction(function () use ($validated) {
+            DB::statement('SET @current_user_id = ?', [Auth::id()]);
+
             $customerId = (string) Str::uuid();
 
             Customer::create([
@@ -132,6 +134,8 @@ class CustomerController extends Controller
         ]);
 
         DB::transaction(function () use ($customer, $validated) {
+            DB::statement('SET @current_user_id = ?', [Auth::id()]);
+
             $updateCust = [
                 'customer_name'            => $validated['customer_name'],
                 'customer_email'           => $validated['customer_email'],
@@ -164,6 +168,8 @@ class CustomerController extends Controller
 
         try {
             DB::transaction(function () use ($customer) {
+                DB::statement('SET @current_user_id = ?', [Auth::id()]);
+
                 if ($customer->appUser) {
                     $customer->appUser->delete();
                 }
