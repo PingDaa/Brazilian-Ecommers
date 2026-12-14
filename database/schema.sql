@@ -155,3 +155,22 @@ SELECT
     customer_state,
     created_at
 FROM customers;
+
+CREATE INDEX idx_products_category ON products(product_category_name);
+CREATE INDEX idx_products_name ON products(product_name);
+CREATE INDEX idx_products_stock ON products(stock);
+
+CREATE INDEX idx_orders_status_date ON orders(order_status, order_purchase_timestamp);
+CREATE INDEX idx_orders_customer_date ON orders(customer_id, order_purchase_timestamp);
+
+CREATE INDEX idx_order_items_price ON order_items(price);
+CREATE INDEX idx_order_items_shipping ON order_items(shipping_limit_date);
+
+CREATE INDEX idx_order_payments_type ON order_payments(payment_type);
+
+CREATE INDEX idx_customers_name ON customers(customer_name);
+CREATE INDEX idx_customers_region ON customers(customer_state, customer_city);
+
+CREATE INDEX idx_audit_logs_table_time ON audit_logs(table_name, changed_at);
+
+ANALYZE TABLE customers, app_users, products, orders, order_items, order_payments, audit_logs;
