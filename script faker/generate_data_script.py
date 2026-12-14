@@ -5,6 +5,7 @@ import time
 import uuid
 from datetime import datetime, timedelta
 from pathlib import Path
+import bcrypt
 
 from faker import Faker
 
@@ -213,10 +214,9 @@ def fake_aes_hex(plain_phone: str) -> str:
     return hashlib.sha256(f"BM_KEY_2026:{plain_phone}".encode("utf-8")).hexdigest().upper()
 
 
-def fake_bcrypt_hash(seed_text: str) -> str:
-    """Simulasi hash bcrypt 60-karakter ($2b$10$...)."""
-    raw = hashlib.sha256(seed_text.encode("utf-8")).hexdigest()
-    return f"$2b$10${raw[:53]}"
+def real_bcrypt_hash(plain_password: str) -> str:
+    salt = bcrypt.gensalt(rounds=4)
+    return bcrypt.hashpw(plain_password.encode('utf-8'), salt).decode('utf-8')
 
 
 def random_datetime(start: datetime, end: datetime) -> datetime:
@@ -259,8 +259,8 @@ def generate_customers_and_users():
         app_users_rows.append({
             "user_id": user_seq,
             "customer_id": NULL_TOKEN,
-            "username": uname,
-            "password_hash": fake_bcrypt_hash(uname),
+            "username": username,
+            "password_hash": real_bcrypt_hash(f"{username}123"),
             "role": "admin",
             "is_active": 1,
             "created_at": format_datetime(STORE_LAUNCH_DATE),
@@ -274,8 +274,8 @@ def generate_customers_and_users():
         app_users_rows.append({
             "user_id": user_seq,
             "customer_id": NULL_TOKEN,
-            "username": uname,
-            "password_hash": fake_bcrypt_hash(uname),
+            "username": username,
+            "password_hash": real_bcrypt_hash(f"{username}123"),
             "role": "operator",
             "is_active": 1,
             "created_at": format_datetime(STORE_LAUNCH_DATE + timedelta(days=i)),
@@ -321,8 +321,8 @@ def generate_customers_and_users():
         app_users_rows.append({
             "user_id": user_seq,
             "customer_id": cid,
-            "username": final_uname,
-            "password_hash": fake_bcrypt_hash(base_uname),
+            "username": username,
+            "password_hash": real_bcrypt_hash(f"{username}123"),
             "role": "pelanggan",
             "is_active": is_active,
             "created_at": created_str,

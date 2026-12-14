@@ -3,8 +3,6 @@
 namespace App\Models;
 
 use Illuminate\Foundation\Auth\User as Authenticatable;
-use Illuminate\Database\Eloquent\Relations\BelongsTo;
-use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class AppUser extends Authenticatable
 {
@@ -25,24 +23,19 @@ class AppUser extends Authenticatable
         'password_hash',
     ];
 
-    protected $casts = [
-        'is_active' => 'boolean',
-        'created_at' => 'datetime',
-    ];
+    public function getAuthPasswordName(): string
+    {
+        return 'password_hash';
+    }
 
     public function getAuthPassword(): string
     {
         return $this->password_hash;
     }
 
-    public function customer(): BelongsTo
+    public function customer()
     {
         return $this->belongsTo(Customer::class, 'customer_id', 'customer_id');
-    }
-
-    public function auditLogs(): HasMany
-    {
-        return $this->hasMany(AuditLog::class, 'user_id', 'user_id');
     }
 
     public function isAdmin(): bool
