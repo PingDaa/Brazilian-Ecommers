@@ -9,6 +9,7 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
+use Illuminate\Support\Facades\Cache;
 
 class AuthController extends Controller
 {
@@ -51,7 +52,7 @@ class AuthController extends Controller
             ->withInput($request->only('login_id'));
     }
 
-    public function register(Request $request)
+public function register(Request $request)
     {
         $allowedStates = [
             'DKI Jakarta',
@@ -64,19 +65,46 @@ class AuthController extends Controller
 
         $validated = $request->validate([
             'customer_name'  => ['required', 'string', 'max:100'],
-            'customer_email' => ['required', 'email', 'max:150', 'unique:customers,customer_email'],
-            'username'       => ['required', 'string', 'alpha_dash', 'min:4', 'max:100', 'unique:app_users,username'],
+            'customer_email' => [
+                'required',
+                'email',
+                'max:150',
+                function ($attribute, $value, $fail) {
+                    $activeEmailExists = DB::table('customers as c')
+                        ->join('app_users as u', 'c.customer_id', '=', 'u.customer_id')
+                        ->where('c.customer_email', $value)
+                        ->where('u.is_active', 1)
+                        ->exists();
+
+                    if ($activeEmailExists) {
+                        $fail('Email sudah terdaftar pada akun aktif.');
+                    }
+                },
+            ],
+            'username'       => [
+                'required',
+                'string',
+                'alpha_dash',
+                'min:4',
+                'max:100',
+                function ($attribute, $value, $fail) {
+                    $activeUserExists = AppUser::where('username', $value)
+                        ->where('is_active', 1)
+                        ->exists();
+
+                    if ($activeUserExists) {
+                        $fail('Username sudah digunakan oleh akun aktif.');
+                    }
+                },
+            ],
             'customer_state' => ['required', Rule::in($allowedStates)],
             'customer_city'  => ['required', 'string', 'max:100'],
             'password'       => ['required', 'string', 'min:6'],
         ], [
-            'customer_email.unique' => 'Email sudah terdaftar.',
-            'username.unique'       => 'Username sudah digunakan.',
-            'username.alpha_dash'   => 'Username hanya boleh huruf, angka, garis bawah, atau tanda hubung.',
-            'password.min'          => 'Password minimal 6 karakter.',
+            'username.alpha_dash' => 'Username hanya boleh huruf, angka, garis bawah, atau tanda hubung.',
+            'password.min'        => 'Password minimal 6 karakter.',
         ]);
 
-        // Prefix kode pos default 5 digit sesuai provinsi (memenuhi constraint CHAR(5) NOT NULL)
         $defaultZipByState = [
             'DKI Jakarta'   => '10110',
             'Jawa Barat'    => '40111',
@@ -87,6 +115,29 @@ class AuthController extends Controller
         ];
 
         $appUser = DB::transaction(function () use ($validated, $defaultZipByState) {
+            $archivePrefix = 'del_' . uniqid() . '_';
+
+            // Jika ada baris pelanggan lama yang sudah nonaktif dengan email sama,
+            // arsipkan email baris lama agar slot UNIQUE terbuka tanpa menghapus baris lama
+            $oldInactiveCustomers = Customer::where('customer_email', $validated['customer_email'])->get();
+            foreach ($oldInactiveCustomers as $oldCust) {
+                $oldCust->update([
+                    'customer_email' => Str::limit($archivePrefix . $oldCust->customer_email, 150, ''),
+                ]);
+            }
+
+            // Jika ada baris app_users lama yang sudah nonaktif (is_active = 0) dengan username sama,
+            // arsipkan username baris lama agar baris baru bisa memakai username tersebut
+            $oldInactiveUsers = AppUser::where('username', $validated['username'])
+                ->where('is_active', 0)
+                ->get();
+            foreach ($oldInactiveUsers as $oldUsr) {
+                $oldUsr->update([
+                    'username' => Str::limit($archivePrefix . $oldUsr->username, 100, ''),
+                ]);
+            }
+
+            // Buat baris BARU di tabel customers & app_users
             $customerId = (string) Str::uuid();
 
             Customer::create([
@@ -108,6 +159,7 @@ class AuthController extends Controller
             ]);
         });
 
+        Cache::forget('admin_dashboard_stats');
         Auth::login($appUser);
         $request->session()->regenerate();
 
