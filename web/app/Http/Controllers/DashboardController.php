@@ -10,6 +10,7 @@ use App\Models\Order;
 use App\Models\OrderItem;
 use App\Models\Product;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\Cache;
 
 class DashboardController extends Controller
 {
@@ -17,32 +18,33 @@ class DashboardController extends Controller
     {
         /** @var AppUser $user */
         $user = Auth::user();
+
+        // Pelanggan langsung diarahkan ke Katalog Oleh-Oleh sesuai desain UI
+        if ($user->isPelanggan()) {
+            return redirect()->route('catalog.index');
+        }
+
         $data = ['user' => $user];
 
         if ($user->isAdmin()) {
-            $data['totalProducts']   = Product::count();
-            $data['totalCustomers']  = Customer::count();
-            $data['totalOrders']     = Order::count();
-            $data['totalOrderItems'] = OrderItem::count();
-            $data['recentLogs']      = AuditLog::with('user')
-                ->orderByDesc('changed_at')
-                ->limit(5)
+            $stats = Cache::remember('admin_dashboard_stats', 300, function () {
+                return [
+                    'totalProducts'   => Product::count(),
+                    'totalCustomers'  => Customer::count(),
+                    'totalOrders'     => Order::count(),
+                    'totalOrderItems' => OrderItem::count(),
+                ];
+            });
+
+            $data = array_merge($data, $stats);
+            $data['recentLogs'] = AuditLog::with('user')
+                ->orderByDesc('log_id')
+                ->limit(8)
                 ->get();
         } elseif ($user->isOperator()) {
             $data['pendingOrders']    = Order::whereIn('order_status', ['created', 'approved', 'processing'])->count();
             $data['lowStockProducts'] = Product::where('stock', '<=', 10)->count();
-            // Membaca dari VIEW v_customers_public sehingga kolom phone_encrypted tersembunyi
-            $data['publicCustomers']  = CustomerPublic::orderByDesc('created_at')
-                ->limit(8)
-                ->get();
-        } elseif ($user->isPelanggan()) {
-            $customer = Customer::where('customer_id', $user->customer_id)->first();
-            $data['customer'] = $customer;
-            $data['myOrders'] = Order::with(['payment', 'items.product'])
-                ->where('customer_id', $user->customer_id)
-                ->orderByDesc('order_purchase_timestamp')
-                ->limit(5)
-                ->get();
+            $data['publicCustomers']  = CustomerPublic::orderByDesc('created_at')->limit(8)->get();
         }
 
         return view('dashboard', $data);

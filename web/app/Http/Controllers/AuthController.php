@@ -34,7 +34,7 @@ class AuthController extends Controller
         // Jika user memasukkan email pelanggan, cari username yang tertaut di app_users
         if (filter_var($loginInput, FILTER_VALIDATE_EMAIL)) {
             $customer = Customer::where('customer_email', $loginInput)->first();
-            $username = $customer?->user?->username ?? '__invalid_email__';
+            $username = $customer?->appUser?->username ?? '__invalid_email__';
         }
 
         if (Auth::attempt([
