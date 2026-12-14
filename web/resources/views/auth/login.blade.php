@@ -97,7 +97,7 @@
             box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
         }
 
-        /* Alert Error Box (Login Gagal / Daftar Gagal) */
+        /* Alert Error Box */
         .alert-error-box {
             background-color: var(--bm-red-bg);
             border: 1.5px solid var(--bm-red);
@@ -161,7 +161,6 @@
             box-shadow: 0 0 0 3px rgba(0, 153, 68, 0.12);
         }
 
-        /* Border merah saat login/validasi gagal */
         .form-control-pill.is-invalid {
             border-color: var(--bm-red);
         }
@@ -220,6 +219,7 @@
         $hasRegisterError = $errors->has('customer_name')
             || $errors->has('customer_email')
             || $errors->has('username')
+            || $errors->has('phone')
             || $errors->has('customer_state')
             || $errors->has('customer_city')
             || $errors->has('password');
@@ -231,13 +231,11 @@
         <div class="brand-pin">
             <svg width="52" height="62" viewBox="0 0 52 62" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M26 2C14.402 2 5 11.402 5 23C5 37.2 26 55 26 55C26 55 47 37.2 47 23C47 11.402 37.598 2 26 2Z" fill="#1A00FF"/>
-                {{-- Ikon Makanan & Minuman di dalam Pin --}}
                 <path d="M31.5 14L32.8 11.5M28.5 16.5H35.5L34.7 26.5H29.3L28.5 16.5Z" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 <rect x="29.2" y="18.5" width="5.6" height="7.5" rx="1" fill="#FFFFFF"/>
                 <path d="M17.5 21.5C17.5 19.8 19.3 18.8 22 18.8C24.7 18.8 26.5 19.8 26.5 21.5H17.5Z" fill="#FFFFFF"/>
                 <rect x="17" y="22.8" width="10" height="1.6" rx="0.8" fill="#FFFFFF"/>
                 <path d="M17.8 25.5H26.2C26.2 26.4 25.5 27 24.6 27H19.4C18.5 27 17.8 26.4 17.8 25.5Z" fill="#FFFFFF"/>
-                {{-- Garis kecil di bawah pin --}}
                 <rect x="20" y="58.5" width="12" height="2.5" rx="1.25" fill="#1A00FF"/>
             </svg>
         </div>
@@ -263,6 +261,12 @@
 
         {{-- ================= FORM 1: MASUK AKUN ================= --}}
         <div id="panel-login" class="{{ $activeTab === 'login' ? '' : 'hidden' }}">
+            @if(session('success'))
+                <div style="background:#E8F8EE; border:1.5px solid var(--bm-green); color:#006837; border-radius:18px; padding:14px 20px; margin-bottom:22px; font-weight:500;">
+                    {{ session('success') }}
+                </div>
+            @endif
+
             @if($hasLoginError)
                 <div class="alert-error-box">
                     Login Gagal !
@@ -367,13 +371,25 @@
                     </div>
                 </div>
 
-                <div class="form-group">
-                    <label for="reg_password" class="form-label">Password</label>
-                    <input type="password"
-                           id="reg_password"
-                           name="password"
-                           class="form-control-pill {{ $errors->has('password') ? 'is-invalid' : '' }}"
-                           required>
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label for="reg_phone" class="form-label">Nomor Telepon</label>
+                        <input type="tel"
+                               id="reg_phone"
+                               name="phone"
+                               value="{{ old('phone') }}"
+                               class="form-control-pill {{ $errors->has('phone') ? 'is-invalid' : '' }}"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg_password" class="form-label">Password</label>
+                        <input type="password"
+                               id="reg_password"
+                               name="password"
+                               class="form-control-pill {{ $errors->has('password') ? 'is-invalid' : '' }}"
+                               required>
+                    </div>
                 </div>
 
                 <button type="submit" class="btn-submit-pill">Buat Akun</button>
