@@ -19,7 +19,6 @@ class DashboardController extends Controller
         /** @var AppUser $user */
         $user = Auth::user();
 
-        // Pelanggan langsung diarahkan ke Katalog Oleh-Oleh sesuai desain UI
         if ($user->isPelanggan()) {
             return redirect()->route('catalog.index');
         }
@@ -42,9 +41,17 @@ class DashboardController extends Controller
                 ->limit(8)
                 ->get();
         } elseif ($user->isOperator()) {
-            $data['pendingOrders']    = Order::whereIn('order_status', ['created', 'approved', 'processing'])->count();
-            $data['lowStockProducts'] = Product::where('stock', '<=', 10)->count();
-            $data['publicCustomers']  = CustomerPublic::orderByDesc('created_at')->limit(8)->get();
+            $opStats = Cache::remember('operator_dashboard_stats', 120, function () {
+                return [
+                    'pendingOrders'    => Order::whereIn('order_status', ['created', 'approved', 'processing'])->count(),
+                    'lowStockProducts' => Product::where('stock', '<=', 10)->count(),
+                ];
+            });
+
+            $data = array_merge($data, $opStats);
+            $data['publicCustomers'] = CustomerPublic::orderByDesc('created_at')
+                ->limit(7)
+                ->get();
         }
 
         return view('dashboard', $data);

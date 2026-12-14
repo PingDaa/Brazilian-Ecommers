@@ -3,6 +3,7 @@
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CustomerController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\OperatorCustomerController;
 use App\Http\Controllers\OrderController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\ReportController;
@@ -28,6 +29,8 @@ Route::middleware('auth')->group(function () {
     Route::resource('customers', CustomerController::class)->except(['show']);
     Route::get('/orders', [OrderController::class, 'index'])->name('orders.index');
     Route::patch('/orders/{order}/status', [OrderController::class, 'updateStatus'])->name('orders.status');
+    Route::get('/order-items', [OrderController::class, 'items'])->name('order-items.index');
+    Route::get('/pelanggan-view', [OperatorCustomerController::class, 'index'])->name('operator.customers');
 
     // Laporan Penjualan per Bulan (Khusus Admin)
     Route::get('/reports', [ReportController::class, 'index'])->name('reports.index');

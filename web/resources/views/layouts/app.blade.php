@@ -34,11 +34,11 @@
         /* Navbar Hijau Brazilian Mart */
         .bm-navbar {
             background-color: var(--bm-green);
-            padding: 14px 36px;
+            padding: 12px 36px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 20px;
+            gap: 18px;
             flex-wrap: wrap;
         }
 
@@ -56,7 +56,7 @@
         .bm-nav-links {
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 12px;
             flex-wrap: wrap;
         }
 
@@ -64,7 +64,7 @@
             text-decoration: none;
             color: var(--bm-yellow);
             font-weight: 500;
-            font-size: 0.98rem;
+            font-size: 0.96rem;
             padding: 8px 18px;
             border-radius: 12px;
             transition: background-color 0.2s, color 0.2s;
@@ -91,14 +91,32 @@
             font-size: 0.98rem;
         }
 
+        .bm-operator-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .bm-avatar-circle {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background-color: #E5E7EB;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
         .btn-logout-outline {
             background: transparent;
             border: 1.5px solid #FFFFFF;
             color: #FFFFFF;
             font-family: inherit;
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             font-weight: 500;
-            padding: 6px 18px;
+            padding: 4px 18px;
             border-radius: 999px;
             cursor: pointer;
             transition: all 0.2s;
@@ -239,11 +257,11 @@
             box-shadow: 0 0 0 3px rgba(0, 153, 68, 0.14);
         }
 
-        /* Tables (Sesuai desain Canva dengan garis pemisah tegas) */
+        /* Tables Admin */
         .bm-table-wrap {
             background-color: var(--bm-surface);
-            border-radius: 12px;
-            padding: 18px 22px;
+            border-radius: 16px;
+            padding: 20px 24px;
             overflow-x: auto;
         }
 
@@ -282,8 +300,51 @@
             vertical-align: middle;
         }
 
-        .bm-table tbody tr:hover {
-            background-color: rgba(255, 255, 255, 0.55);
+        /* Tables Style Operator (Grid Rapi sesuai desain 12.jpg - 16.jpg) */
+        .op-grid-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+            background-color: transparent;
+        }
+
+        .op-grid-table th,
+        .op-grid-table td {
+            border: 1.5px solid #7E759B;
+            padding: 10px 14px;
+            color: var(--bm-navy);
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        .op-grid-table th {
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.35);
+        }
+
+        .op-clean-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+        }
+
+        .op-clean-table th,
+        .op-clean-table td {
+            border: 1px solid #DCD7D5;
+            padding: 11px 14px;
+            color: var(--bm-navy);
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        .op-clean-table th {
+            font-weight: 700;
+            background-color: rgba(255, 255, 255, 0.45);
+        }
+
+        .op-clean-table tbody tr:hover,
+        .op-grid-table tbody tr:hover {
+            background-color: rgba(255, 255, 255, 0.65);
         }
 
         .badge-pill-outline {
@@ -317,7 +378,6 @@
             font-weight: 500;
         }
 
-        /* Simple Pagination */
         .bm-pagination {
             display: flex;
             justify-content: space-between;
@@ -353,11 +413,14 @@
                 <a href="{{ route('products.index') }}" class="bm-nav-link {{ request()->routeIs('products.*') ? 'active' : '' }}">Kelola Produk</a>
                 <a href="{{ route('customers.index') }}" class="bm-nav-link {{ request()->routeIs('customers.*') ? 'active' : '' }}">Kelola Pelanggan</a>
                 <a href="{{ route('orders.index') }}" class="bm-nav-link {{ request()->routeIs('orders.*') ? 'active' : '' }}">Data Pesanan</a>
+                <a href="{{ route('order-items.index') }}" class="bm-nav-link {{ request()->routeIs('order-items.*') ? 'active' : '' }}">Item Pesanan</a>
                 <a href="{{ route('reports.index') }}" class="bm-nav-link {{ request()->routeIs('reports.*') ? 'active' : '' }}">Laporan</a>
             @elseif($user->isOperator())
                 <a href="{{ route('dashboard') }}" class="bm-nav-link {{ request()->routeIs('dashboard') ? 'active' : '' }}">Dashboard</a>
-                <a href="{{ route('products.index') }}" class="bm-nav-link {{ request()->routeIs('products.*') ? 'active' : '' }}">Kelola Produk</a>
-                <a href="{{ route('orders.index') }}" class="bm-nav-link {{ request()->routeIs('orders.*') ? 'active' : '' }}">Data Pesanan</a>
+                <a href="{{ route('products.index') }}" class="bm-nav-link {{ request()->routeIs('products.*') ? 'active' : '' }}">Kelola<br>Produk</a>
+                <a href="{{ route('orders.index') }}" class="bm-nav-link {{ request()->routeIs('orders.*') ? 'active' : '' }}">Proses<br>Pesanan</a>
+                <a href="{{ route('order-items.index') }}" class="bm-nav-link {{ request()->routeIs('order-items.*') ? 'active' : '' }}">Item<br>Pesanan</a>
+                <a href="{{ route('operator.customers') }}" class="bm-nav-link {{ request()->routeIs('operator.customers') ? 'active' : '' }}">Pelanggan &amp;<br>View</a>
             @elseif($user->isPelanggan())
                 <a href="{{ route('catalog.index') }}" class="bm-nav-link {{ request()->routeIs('catalog.*') ? 'active' : '' }}">Katalog Oleh-Oleh</a>
                 <a href="{{ route('checkout.index') }}" class="bm-nav-link {{ request()->routeIs('checkout.*') ? 'active' : '' }}">
@@ -368,9 +431,22 @@
             @endif
         </div>
 
-        @if(!$user->isPelanggan())
+        @if($user->isAdmin())
             <div class="bm-nav-user">
                 <span>{{ $user->username }}</span>
+                <form action="{{ route('logout') }}" method="POST">
+                    @csrf
+                    <button type="submit" class="btn-logout-outline">Logout</button>
+                </form>
+            </div>
+        @elseif($user->isOperator())
+            <div class="bm-operator-profile" title="{{ $user->username }}">
+                <div class="bm-avatar-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="#9CA3AF" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="8" r="4.2"/>
+                        <path d="M4 20.5C4 16.8 7.5 14.5 12 14.5C16.5 14.5 20 16.8 20 20.5"/>
+                    </svg>
+                </div>
                 <form action="{{ route('logout') }}" method="POST">
                     @csrf
                     <button type="submit" class="btn-logout-outline">Logout</button>
