@@ -245,27 +245,17 @@ class ShopController extends Controller
         ]);
     }
 
-    public function deleteAccount(Request $request)
+public function deleteAccount(Request $request)
     {
         $user = $this->ensurePelanggan();
-        $customer = Customer::where('customer_id', $user->customer_id)->first();
+
+        DB::statement('SET @current_user_id = ?', [$user->user_id]);
+        $user->update(['is_active' => 0]);
 
         Auth::logout();
         $request->session()->invalidate();
         $request->session()->regenerateToken();
 
-        try {
-            DB::transaction(function () use ($user, $customer) {
-                $user->delete();
-                if ($customer) {
-                    $customer->delete();
-                }
-            });
-        } catch (QueryException $e) {
-            // Jika sudah memiliki transaksi (FK ON DELETE RESTRICT), nonaktifkan akun agar riwayat tetap utuh
-            $user->update(['is_active' => 0]);
-        }
-
-        return redirect()->route('login')->with('success', 'Akun Anda telah ditutup.');
+        return redirect()->route('login')->with('success', 'Akun Anda telah dinonaktifkan.');
     }
 }
