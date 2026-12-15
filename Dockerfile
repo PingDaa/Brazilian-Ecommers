@@ -6,8 +6,9 @@ RUN apt-get update && apt-get install -y \
     unzip \
     libzip-dev \
     libonig-dev \
+    libicu-dev \
     default-mysql-client \
-    && docker-php-ext-install pdo_mysql mbstring zip \
+    && docker-php-ext-install pdo_mysql mbstring zip intl \
     && apt-get clean && rm -rf /var/lib/apt/lists/*
 
 # Salin Composer resmi
