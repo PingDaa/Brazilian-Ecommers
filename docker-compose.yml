@@ -1,0 +1,50 @@
+
+services:
+  db:
+    image: mysql:8.0
+    container_name: brazilian_mart_db
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: brazilian_mart
+      MYSQL_ROOT_PASSWORD: rootpassword
+    ports:
+      - "3307:3306"
+    command: --log-bin=mysql-bin --binlog-format=ROW --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
+      - ./database/triggers.sql:/docker-entrypoint-initdb.d/02_triggers.sql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-prootpassword"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: brazilian_mart_app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    environment:
+      APP_NAME: "Brazilian Mart"
+      APP_ENV: local
+      APP_KEY: "base64:8xK9mP2vL5nQ7wR4tY6uI0oP3aS8dF1gH4jK7lZ9xC2="
+      APP_DEBUG: "false"
+      DB_CONNECTION: mysql
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_DATABASE: brazilian_mart
+      DB_USERNAME: root
+      DB_PASSWORD: rootpassword
+      DB_ENCRYPTION_KEY: "base64:KunciRahasiaBrazilianMart2026AES256="
+      SESSION_DRIVER: file
+      CACHE_STORE: file
+
+volumes:
+  db_data:

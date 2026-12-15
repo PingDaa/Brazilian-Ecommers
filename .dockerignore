@@ -1,0 +1,11 @@
+.git
+.gitignore
+.vscode
+data
+jmeter
+script faker
+docs
+web/vendor
+web/node_modules
+web/storage/logs/*.log
+web/.env

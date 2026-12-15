@@ -146,3 +146,41 @@ Gunakan akun sampel berikut untuk menguji alur kerja setiap peran:
 | **Admin** | `admin_bm_1` | `admin_bm_1123` | `/dashboard` (Dashboard Admin) |
 | **Operator** | `operator_bm_1` | `operator_bm_1123` | `/dashboard` (Dashboard Operator) |
 | **Pelanggan** | `ranggamaryat_1204` | `ranggamaryat_1204123` | `/katalog` (Katalog Oleh-Oleh) |
+
+## Cara Menjalankan Aplikasi dengan Docker
+
+### Persyaratan
+- Docker Desktop sudah terinstal.
+- Docker Desktop dalam kondisi berjalan.
+
+### Langkah Menjalankan
+
+1. Clone repository Brazilian-Ecommers.
+2. Buka terminal pada folder utama proyek.
+3. Jalankan perintah:
+
+```bash
+docker compose up -d --build
+```
+
+4. Tunggu hingga container Laravel dan MySQL berjalan.
+
+### Memeriksa Container
+
+```bash
+docker compose ps
+```
+
+### Mengakses Aplikasi
+
+Buka browser dan kunjungi:
+
+http://localhost:8000
+
+### Menghentikan Aplikasi
+
+```bash
+docker compose down
+```
+
+**Catatan:** Jangan menggunakan `docker compose down -v` jika ingin mempertahankan data database Docker.
