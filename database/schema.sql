@@ -170,6 +170,7 @@ CREATE INDEX idx_order_payments_type ON order_payments(payment_type);
 
 CREATE INDEX idx_customers_name ON customers(customer_name);
 CREATE INDEX idx_customers_region ON customers(customer_state, customer_city);
+CREATE INDEX idx_customers_state ON customers (customer_state);
 
 CREATE INDEX idx_audit_logs_table_time ON audit_logs(table_name, changed_at);
 
