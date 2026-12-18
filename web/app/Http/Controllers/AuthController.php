@@ -153,7 +153,7 @@ public function register(Request $request)
             return AppUser::create([
                 'customer_id'   => $customerId,
                 'username'      => $validated['username'],
-                'password_hash' => password_hash($validated['password'], PASSWORD_BCRYPT, ['cost' => 4]),
+                'password_hash' => password_hash($validated['password'], PASSWORD_BCRYPT, ['cost' => 12]),
                 'role'          => 'pelanggan',
                 'is_active'     => 1,
             ]);
