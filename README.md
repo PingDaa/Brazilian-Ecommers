@@ -30,18 +30,19 @@ Aplikasi menerapkan pemisahan tiga lapisan utama:
 ```text
 Brazilian-Ecommers/
 ├── database/
-│   ├── schema.sql          # DDL tabel, relasi FK, constraint, index, & view v_customers_public
-│   └── triggers.sql        # Trigger AFTER INSERT/UPDATE/DELETE untuk audit_logs
+│   ├── schema.sql            # DDL tabel, relasi FK, constraint, index, & view v_customers_public
+│   ├── generate_data_script  # Script untuk generate data menggunakan Faker
+│   └── triggers.sql          # Trigger AFTER INSERT/UPDATE/DELETE untuk audit_logs
 ├── docs/
-│   └── arsitektur.png      # Diagram arsitektur sistem 3-tier
-├── web/                    # Kode sumber utama aplikasi Laravel
+│   └── arsitektur.png        # Diagram arsitektur sistem 3-tier
+├── web/                      # Kode sumber utama aplikasi Laravel
 │   ├── app/
 │   │   ├── Http/Controllers/
 │   │   └── Models/
-│   ├── resources/views/    # Antarmuka Blade (Auth, Admin, Operator, Pelanggan)
-│   ├── routes/web.php      # Definisi rute & proteksi middleware autentikasi
-│   └── .env.example        # Template konfigurasi lingkungan aplikasi
-└── README.md               # Dokumentasi proyek & panduan instalasi
+│   ├── resources/views/      # Antarmuka Blade (Auth, Admin, Operator, Pelanggan)
+│   ├── routes/web.php        # Definisi rute & proteksi middleware autentikasi
+│   └── .env.example          # Template konfigurasi lingkungan aplikasi
+└── README.md                 # Dokumentasi proyek & panduan instalasi
 ```
 
 ---
