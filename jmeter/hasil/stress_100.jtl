@@ -1,0 +1,1130 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797707989525,883,GET Login,200,OK,Baca 1-1,text,true,,17626,124,6,9,http://127.0.0.1:8000/login,882,0,39
+1797707989839,586,GET Login,200,OK,Laporan 2-1,text,true,,17626,124,2,9,http://127.0.0.1:8000/login,581,0,2
+1797707989891,590,GET Login,200,OK,Baca 1-3,text,true,,17626,124,7,10,http://127.0.0.1:8000/login,585,0,1
+1797707990769,420,GET Login,200,OK,Tulis 3-1,text,true,,17626,124,2,13,http://127.0.0.1:8000/login,415,0,1
+1797707990961,448,GET Login,200,OK,Baca 1-2,text,true,,17626,124,9,14,http://127.0.0.1:8000/login,444,0,1
+1797707990953,461,GET Login,200,OK,Baca 1-4,text,true,,17626,124,9,14,http://127.0.0.1:8000/login,457,0,2
+1797707991091,460,GET Login,200,OK,Baca 1-6,text,true,,17626,124,9,14,http://127.0.0.1:8000/login,455,0,1
+1797707991143,458,GET Login,200,OK,Laporan 2-2,text,true,,17626,124,3,14,http://127.0.0.1:8000/login,453,0,2
+1797707991944,410,GET Login,200,OK,Tulis 3-2,text,true,,17626,124,2,16,http://127.0.0.1:8000/login,406,0,1
+1797707992049,419,GET Login,200,OK,Baca 1-7,text,true,,17626,124,11,17,http://127.0.0.1:8000/login,415,0,2
+1797707992400,462,GET Login,200,OK,Laporan 2-3,text,true,,17626,124,4,18,http://127.0.0.1:8000/login,457,0,2
+1797707992507,558,GET Login,200,OK,Baca 1-5,text,true,,17626,124,13,19,http://127.0.0.1:8000/login,554,0,2
+1797707993061,573,GET Login,200,OK,Baca 1-8,text,true,,17626,124,14,20,http://127.0.0.1:8000/login,568,0,1
+1797707993482,605,GET Login,200,OK,Laporan 2-4,text,true,,17626,124,5,23,http://127.0.0.1:8000/login,598,0,1
+1797707994043,804,GET Login,200,OK,Baca 1-11,text,true,,17626,124,17,25,http://127.0.0.1:8000/login,786,0,2
+1797707994118,733,GET Login,200,OK,Baca 1-9,text,true,,17626,124,17,25,http://127.0.0.1:8000/login,715,0,2
+1797707992673,2419,POST Login,200,OK,Baca 1-3,text,true,,20945,1893,17,25,http://127.0.0.1:8000/dashboard,1018,0,0
+1797707992673,1024,POST Login-0,302,Found,Baca 1-3,text,true,,1630,1035,17,25,http://127.0.0.1:8000/login,1018,0,0
+1797707993698,1394,POST Login-1,200,OK,Baca 1-3,text,true,,19315,858,17,25,http://127.0.0.1:8000/dashboard,1384,0,0
+1797707994463,732,GET Login,200,OK,Baca 1-14,text,true,,17626,124,18,26,http://127.0.0.1:8000/login,726,0,2
+1797707993242,2189,POST Login,200,OK,Baca 1-1,text,true,,20945,1893,18,27,http://127.0.0.1:8000/dashboard,1116,0,0
+1797707993242,1123,POST Login-0,302,Found,Baca 1-1,text,true,,1630,1035,18,27,http://127.0.0.1:8000/login,1116,0,0
+1797707994366,1065,POST Login-1,200,OK,Baca 1-1,text,true,,19315,858,18,27,http://127.0.0.1:8000/dashboard,1051,0,0
+1797707994623,896,GET Login,200,OK,Baca 1-10,text,true,,17626,124,18,27,http://127.0.0.1:8000/login,887,0,2
+1797707992995,2692,POST Login,200,OK,Tulis 3-1,text,true,,32183,2751,3,28,http://127.0.0.1:8000/katalog,1002,0,0
+1797707992995,1008,POST Login-0,302,Found,Tulis 3-1,text,true,,1630,1037,3,28,http://127.0.0.1:8000/login,1002,0,0
+1797707994004,848,POST Login-1,302,Found,Tulis 3-1,text,true,,1620,858,3,28,http://127.0.0.1:8000/dashboard,841,0,0
+1797707994853,834,POST Login-2,200,OK,Tulis 3-1,text,true,,28933,856,3,28,http://127.0.0.1:8000/katalog,825,0,0
+1797707995269,691,GET Login,200,OK,Laporan 2-5,text,true,,17626,124,6,28,http://127.0.0.1:8000/login,681,0,1
+1797707995348,760,GET Login,200,OK,Baca 1-12,text,true,,17626,124,20,29,http://127.0.0.1:8000/login,754,0,2
+1797707993549,2616,POST Login,200,OK,Tulis 3-2,text,true,,32183,2751,3,29,http://127.0.0.1:8000/katalog,1055,0,0
+1797707993549,1062,POST Login-0,302,Found,Tulis 3-2,text,true,,1630,1037,3,29,http://127.0.0.1:8000/login,1055,0,0
+1797707994612,781,POST Login-1,302,Found,Tulis 3-2,text,true,,1620,858,3,29,http://127.0.0.1:8000/dashboard,775,0,0
+1797707995394,771,POST Login-2,200,OK,Tulis 3-2,text,true,,28933,856,3,29,http://127.0.0.1:8000/katalog,764,0,0
+1797707995611,731,GET Login,200,OK,Baca 1-13,text,true,,17626,124,20,29,http://127.0.0.1:8000/login,724,0,1
+1797707992587,3913,POST Login,200,OK,Baca 1-6,text,true,,21080,1887,21,30,http://127.0.0.1:8000/dashboard,1009,0,0
+1797707992587,1015,POST Login-0,302,Found,Baca 1-6,text,true,,1630,1029,21,30,http://127.0.0.1:8000/login,1009,0,0
+1797707993603,2897,POST Login-1,200,OK,Baca 1-6,text,true,,19450,858,21,30,http://127.0.0.1:8000/dashboard,2889,0,0
+1797707992492,4011,POST Login,200,OK,Laporan 2-1,text,true,,21080,1887,6,30,http://127.0.0.1:8000/dashboard,1007,0,0
+1797707992492,1014,POST Login-0,302,Found,Laporan 2-1,text,true,,1630,1029,6,30,http://127.0.0.1:8000/login,1007,0,0
+1797707993509,2994,POST Login-1,200,OK,Laporan 2-1,text,true,,19450,858,6,30,http://127.0.0.1:8000/dashboard,2984,0,0
+1797707993599,2938,POST Login,200,OK,Baca 1-4,text,true,,21080,1887,21,30,http://127.0.0.1:8000/dashboard,1079,0,0
+1797707993599,1099,POST Login-0,302,Found,Baca 1-4,text,true,,1630,1029,21,30,http://127.0.0.1:8000/login,1079,0,0
+1797707994699,1838,POST Login-1,200,OK,Baca 1-4,text,true,,19450,858,21,30,http://127.0.0.1:8000/dashboard,1833,0,0
+1797707994344,2280,POST Login,200,OK,Baca 1-5,text,true,,20945,1893,21,30,http://127.0.0.1:8000/dashboard,1216,0,0
+1797707994344,1226,POST Login-0,302,Found,Baca 1-5,text,true,,1630,1035,21,30,http://127.0.0.1:8000/login,1216,0,0
+1797707995571,1053,POST Login-1,200,OK,Baca 1-5,text,true,,19315,858,21,30,http://127.0.0.1:8000/dashboard,1045,0,0
+1797707995892,779,GET Login,200,OK,Baca 1-16,text,true,,17626,124,21,30,http://127.0.0.1:8000/login,771,0,2
+1797707996123,754,GET Login,200,OK,Baca 1-17,text,true,,17626,124,21,30,http://127.0.0.1:8000/login,745,0,1
+1797707996245,724,GET Login,200,OK,Baca 1-18,text,true,,17626,124,22,33,http://127.0.0.1:8000/login,718,0,2
+1797707994886,2085,POST Login,200,OK,Baca 1-8,text,true,,21080,1887,22,33,http://127.0.0.1:8000/dashboard,1236,0,0
+1797707994886,1243,POST Login-0,302,Found,Baca 1-8,text,true,,1630,1029,22,33,http://127.0.0.1:8000/login,1236,0,0
+1797707996130,841,POST Login-1,200,OK,Baca 1-8,text,true,,19450,858,22,33,http://127.0.0.1:8000/dashboard,836,0,0
+1797707996452,719,GET Login,200,OK,Tulis 3-3,text,true,,17626,124,4,33,http://127.0.0.1:8000/login,714,0,2
+1797707996505,708,GET Login,200,OK,Baca 1-15,text,true,,17626,124,22,33,http://127.0.0.1:8000/login,702,0,2
+1797707993911,3346,POST Login,200,OK,Baca 1-2,text,true,,21080,1887,22,33,http://127.0.0.1:8000/dashboard,1181,0,0
+1797707993911,1190,POST Login-0,302,Found,Baca 1-2,text,true,,1630,1029,22,33,http://127.0.0.1:8000/login,1181,0,0
+1797707995102,2155,POST Login-1,200,OK,Baca 1-2,text,true,,19450,858,22,33,http://127.0.0.1:8000/dashboard,2149,0,0
+1797707994081,3180,POST Login,200,OK,Laporan 2-2,text,true,,21080,1887,7,33,http://127.0.0.1:8000/dashboard,1167,0,0
+1797707994081,1174,POST Login-0,302,Found,Laporan 2-2,text,true,,1630,1029,7,33,http://127.0.0.1:8000/login,1167,0,0
+1797707995256,2005,POST Login-1,200,OK,Laporan 2-2,text,true,,19450,858,7,33,http://127.0.0.1:8000/dashboard,1999,0,0
+1797707995350,2020,POST Login,200,OK,Laporan 2-3,text,true,,21080,1887,7,34,http://127.0.0.1:8000/dashboard,1227,0,0
+1797707995350,1236,POST Login-0,302,Found,Laporan 2-3,text,true,,1630,1029,7,34,http://127.0.0.1:8000/login,1227,0,0
+1797707996587,783,POST Login-1,200,OK,Laporan 2-3,text,true,,19450,858,7,34,http://127.0.0.1:8000/dashboard,778,0,0
+1797707995378,2074,POST Login,200,OK,Baca 1-7,text,true,,20945,1893,23,34,http://127.0.0.1:8000/dashboard,1274,0,0
+1797707995378,1282,POST Login-0,302,Found,Baca 1-7,text,true,,1630,1035,23,34,http://127.0.0.1:8000/login,1274,0,0
+1797707996660,792,POST Login-1,200,OK,Baca 1-7,text,true,,19315,858,23,34,http://127.0.0.1:8000/dashboard,787,0,0
+1797707996867,738,GET Katalog,200,OK,Tulis 3-1,text,true,,28933,856,4,34,http://127.0.0.1:8000/katalog,733,0,0
+1797707995928,1938,POST Login,200,OK,Laporan 2-4,text,true,,21080,1887,7,35,http://127.0.0.1:8000/dashboard,1226,0,0
+1797707995928,1232,POST Login-0,302,Found,Laporan 2-4,text,true,,1630,1029,7,35,http://127.0.0.1:8000/login,1226,0,0
+1797707997161,705,POST Login-1,200,OK,Laporan 2-4,text,true,,19450,858,7,35,http://127.0.0.1:8000/dashboard,700,0,0
+1797707996299,1990,POST Login,200,OK,Baca 1-9,text,true,,20945,1893,25,36,http://127.0.0.1:8000/dashboard,1186,0,0
+1797707996299,1192,POST Login-0,302,Found,Baca 1-9,text,true,,1630,1035,25,36,http://127.0.0.1:8000/login,1186,0,0
+1797707997492,797,POST Login-1,200,OK,Baca 1-9,text,true,,19315,858,25,36,http://127.0.0.1:8000/dashboard,789,0,0
+1797707997693,756,GET Login,200,OK,Baca 1-21,text,true,,17626,124,25,37,http://127.0.0.1:8000/login,744,0,1
+1797707997973,834,GET Login,200,OK,Laporan 2-6,text,true,,17626,124,8,38,http://127.0.0.1:8000/login,824,0,2
+1797707998315,1173,GET Login,200,OK,Baca 1-22,text,true,,17626,124,28,40,http://127.0.0.1:8000/login,1160,0,2
+1797707998340,1193,GET Login,200,OK,Baca 1-20,text,true,,17626,124,28,40,http://127.0.0.1:8000/login,1178,0,1
+1797707997198,2428,POST Login,200,OK,Baca 1-11,text,true,,20945,1893,28,40,http://127.0.0.1:8000/dashboard,1054,0,0
+1797707997198,1065,POST Login-0,302,Found,Baca 1-11,text,true,,1630,1035,28,40,http://127.0.0.1:8000/login,1054,0,0
+1797707998265,1361,POST Login-1,200,OK,Baca 1-11,text,true,,19315,858,28,40,http://127.0.0.1:8000/dashboard,1350,0,0
+1797707998604,1416,GET Login,200,OK,Baca 1-19,text,true,,17626,124,29,43,http://127.0.0.1:8000/login,1401,0,2
+1797707997465,2611,POST Login,200,OK,Laporan 2-5,text,true,,21080,1887,9,43,http://127.0.0.1:8000/dashboard,1162,0,0
+1797707997465,1176,POST Login-0,302,Found,Laporan 2-5,text,true,,1630,1029,9,43,http://127.0.0.1:8000/login,1162,0,0
+1797707998643,1433,POST Login-1,200,OK,Laporan 2-5,text,true,,19450,858,9,43,http://127.0.0.1:8000/dashboard,1419,0,0
+1797707998970,1197,GET Katalog,200,OK,Tulis 3-2,text,true,,28933,856,5,43,http://127.0.0.1:8000/katalog,1188,0,0
+1797707998862,1429,GET Login,200,OK,Laporan 2-7,text,true,,17626,124,9,43,http://127.0.0.1:8000/login,1410,0,2
+1797707998793,1656,GET Login,200,OK,Tulis 3-4,text,true,,17626,124,5,44,http://127.0.0.1:8000/login,1635,0,1
+1797707997604,2865,POST Login,200,OK,Baca 1-14,text,true,,21080,1887,30,44,http://127.0.0.1:8000/dashboard,1266,0,0
+1797707997604,1283,POST Login-0,302,Found,Baca 1-14,text,true,,1630,1029,30,44,http://127.0.0.1:8000/login,1266,0,0
+1797707998888,1581,POST Login-1,200,OK,Baca 1-14,text,true,,19450,858,30,44,http://127.0.0.1:8000/dashboard,1565,0,0
+1797707997733,3065,POST Login,200,OK,Baca 1-16,text,true,,21080,1887,31,45,http://127.0.0.1:8000/dashboard,1343,0,0
+1797707997733,1364,POST Login-0,302,Found,Baca 1-16,text,true,,1630,1029,31,45,http://127.0.0.1:8000/login,1343,0,0
+1797707999099,1699,POST Login-1,200,OK,Baca 1-16,text,true,,19450,858,31,45,http://127.0.0.1:8000/dashboard,1678,0,0
+1797707997967,3181,POST Login,200,OK,Baca 1-12,text,true,,21080,1887,31,45,http://127.0.0.1:8000/dashboard,1672,0,0
+1797707997967,1684,POST Login-0,302,Found,Baca 1-12,text,true,,1630,1029,31,45,http://127.0.0.1:8000/login,1672,0,0
+1797707999652,1496,POST Login-1,200,OK,Baca 1-12,text,true,,19450,858,31,45,http://127.0.0.1:8000/dashboard,1483,0,0
+1797707997959,3894,POST Login,200,OK,Baca 1-10,text,true,,21080,1887,33,48,http://127.0.0.1:8000/dashboard,1681,0,0
+1797707997959,1699,POST Login-0,302,Found,Baca 1-10,text,true,,1630,1029,33,48,http://127.0.0.1:8000/login,1681,0,0
+1797707999658,2195,POST Login-1,200,OK,Baca 1-10,text,true,,19450,858,33,48,http://127.0.0.1:8000/dashboard,2179,0,0
+1797707998216,3683,POST Login,200,OK,Baca 1-17,text,true,,20945,1893,33,48,http://127.0.0.1:8000/dashboard,1807,0,0
+1797707998216,1829,POST Login-0,302,Found,Baca 1-17,text,true,,1630,1035,33,48,http://127.0.0.1:8000/login,1807,0,0
+1797708000046,1853,POST Login-1,200,OK,Baca 1-17,text,true,,19315,858,33,48,http://127.0.0.1:8000/dashboard,1835,0,0
+1797708000232,1675,GET Login,200,OK,Baca 1-23,text,true,,17626,124,33,48,http://127.0.0.1:8000/login,1667,0,1
+1797707999981,2202,GET Login,200,OK,Laporan 2-8,text,true,,17626,124,10,49,http://127.0.0.1:8000/login,2188,0,1
+1797708000698,1793,GET Login,200,OK,Baca 1-24,text,true,,17626,124,35,50,http://127.0.0.1:8000/login,1764,0,2
+1797708000557,2207,GET Login,200,OK,Baca 1-26,text,true,,17626,124,35,50,http://127.0.0.1:8000/login,2180,0,2
+1797708000657,2127,GET Login,200,OK,Baca 1-25,text,true,,17626,124,35,50,http://127.0.0.1:8000/login,2110,0,2
+1797708001532,1947,GET Login,200,OK,Laporan 2-9,text,true,,17626,124,11,54,http://127.0.0.1:8000/login,1927,0,1
+1797708002008,1955,GET Login,200,OK,Baca 1-30,text,true,,17626,124,38,55,http://127.0.0.1:8000/login,1935,0,2
+1797707999139,4870,POST Login,200,OK,Baca 1-13,text,true,,20945,1893,38,55,http://127.0.0.1:8000/dashboard,2177,0,0
+1797707999139,2193,POST Login-0,302,Found,Baca 1-13,text,true,,1630,1035,38,55,http://127.0.0.1:8000/login,2177,0,0
+1797708001333,2676,POST Login-1,200,OK,Baca 1-13,text,true,,19315,858,38,55,http://127.0.0.1:8000/dashboard,2653,0,0
+1797707999318,4806,POST Login,200,OK,Baca 1-18,text,true,,21080,1887,38,55,http://127.0.0.1:8000/dashboard,2139,0,0
+1797707999318,2149,POST Login-0,302,Found,Baca 1-18,text,true,,1630,1029,38,55,http://127.0.0.1:8000/login,2139,0,0
+1797708001468,2656,POST Login-1,200,OK,Baca 1-18,text,true,,19450,858,38,55,http://127.0.0.1:8000/dashboard,2637,0,0
+1797708002014,2132,GET Login,200,OK,Baca 1-28,text,true,,17626,124,38,55,http://127.0.0.1:8000/login,2113,0,1
+1797707998399,5846,POST Login,200,OK,Tulis 3-3,text,true,,32183,2751,6,56,http://127.0.0.1:8000/katalog,2019,0,0
+1797707998399,2028,POST Login-0,302,Found,Tulis 3-3,text,true,,1630,1037,6,56,http://127.0.0.1:8000/login,2019,0,0
+1797708000427,1542,POST Login-1,302,Found,Tulis 3-3,text,true,,1620,858,6,56,http://127.0.0.1:8000/dashboard,1523,0,0
+1797708001970,2275,POST Login-2,200,OK,Tulis 3-3,text,true,,28933,856,6,56,http://127.0.0.1:8000/katalog,2256,0,0
+1797708001832,2518,GET Login,200,OK,Baca 1-27,text,true,,17626,124,39,56,http://127.0.0.1:8000/login,2505,0,3
+1797708001905,2515,GET Login,200,OK,Tulis 3-5,text,true,,17626,124,6,57,http://127.0.0.1:8000/login,2503,0,1
+1797708002463,2203,GET Login,200,OK,Laporan 2-10,text,true,,17626,124,12,58,http://127.0.0.1:8000/login,2186,0,3
+1797708002313,2644,GET Login,200,OK,Baca 1-29,text,true,,17626,124,40,58,http://127.0.0.1:8000/login,2619,0,1
+1797708002669,2306,GET Login,200,OK,Baca 1-31,text,true,,17626,124,40,58,http://127.0.0.1:8000/login,2287,0,1
+1797708000063,4928,POST Login,200,OK,Baca 1-15,text,true,,20945,1893,40,58,http://127.0.0.1:8000/dashboard,2370,0,0
+1797708000063,2387,POST Login-0,302,Found,Baca 1-15,text,true,,1630,1035,40,58,http://127.0.0.1:8000/login,2370,0,0
+1797708002452,2539,POST Login-1,200,OK,Baca 1-15,text,true,,19315,858,40,58,http://127.0.0.1:8000/dashboard,2519,0,0
+1797708002763,2389,GET Login,200,OK,Baca 1-32,text,true,,17626,124,41,59,http://127.0.0.1:8000/login,2369,0,3
+1797708000524,4763,POST Login,200,OK,Baca 1-22,text,true,,21080,1887,41,59,http://127.0.0.1:8000/dashboard,3128,0,0
+1797708000524,3158,POST Login-0,302,Found,Baca 1-22,text,true,,1630,1029,41,59,http://127.0.0.1:8000/login,3128,0,0
+1797708003682,1605,POST Login-1,200,OK,Baca 1-22,text,true,,19450,858,41,59,http://127.0.0.1:8000/dashboard,1591,0,0
+1797708003115,2184,GET Login,200,OK,Baca 1-33,text,true,,17626,124,41,59,http://127.0.0.1:8000/login,2154,0,2
+1797708003576,2242,GET Login,200,OK,Baca 1-34,text,true,,17626,124,42,60,http://127.0.0.1:8000/login,2228,0,2
+1797708000269,5647,POST Login,200,OK,Baca 1-21,text,true,,20945,1893,43,63,http://127.0.0.1:8000/dashboard,3158,0,0
+1797708000269,3199,POST Login-0,302,Found,Baca 1-21,text,true,,1630,1035,43,63,http://127.0.0.1:8000/login,3158,0,0
+1797708003468,2448,POST Login-1,200,OK,Baca 1-21,text,true,,19315,858,43,63,http://127.0.0.1:8000/dashboard,2422,0,0
+1797708003948,2278,GET Login,200,OK,Baca 1-36,text,true,,17626,124,43,63,http://127.0.0.1:8000/login,2256,0,1
+1797708001775,4608,POST Login,200,OK,Baca 1-20,text,true,,21080,1887,44,64,http://127.0.0.1:8000/dashboard,3247,0,0
+1797708001775,3255,POST Login-0,302,Found,Baca 1-20,text,true,,1630,1029,44,64,http://127.0.0.1:8000/login,3247,0,0
+1797708005030,1353,POST Login-1,200,OK,Baca 1-20,text,true,,19450,858,44,64,http://127.0.0.1:8000/dashboard,1340,0,0
+1797708001734,4839,POST Login,200,OK,Laporan 2-6,text,true,,21080,1887,13,64,http://127.0.0.1:8000/dashboard,3234,0,0
+1797708001734,3247,POST Login-0,302,Found,Laporan 2-6,text,true,,1630,1029,13,64,http://127.0.0.1:8000/login,3234,0,0
+1797708004980,1593,POST Login-1,200,OK,Laporan 2-6,text,true,,19450,858,13,64,http://127.0.0.1:8000/dashboard,1584,0,0
+1797708001223,5376,POST Login,200,OK,Baca 1-19,text,true,,20945,1893,44,64,http://127.0.0.1:8000/dashboard,2790,0,0
+1797708001223,2815,POST Login-0,302,Found,Baca 1-19,text,true,,1630,1035,44,64,http://127.0.0.1:8000/login,2790,0,0
+1797708004037,2562,POST Login-1,200,OK,Baca 1-19,text,true,,19315,858,44,64,http://127.0.0.1:8000/dashboard,2548,0,0
+1797708004760,2261,GET Login,200,OK,Baca 1-37,text,true,,17626,124,45,65,http://127.0.0.1:8000/login,2236,0,2
+1797708001586,5566,POST Login,200,OK,Laporan 2-7,text,true,,21080,1887,13,65,http://127.0.0.1:8000/dashboard,3138,0,0
+1797708001586,3166,POST Login-0,302,Found,Laporan 2-7,text,true,,1630,1029,13,65,http://127.0.0.1:8000/login,3138,0,0
+1797708004752,2400,POST Login-1,200,OK,Laporan 2-7,text,true,,19450,858,13,65,http://127.0.0.1:8000/dashboard,2363,0,0
+1797708003965,3958,POST Login,200,OK,Baca 1-25,text,true,,20945,1893,47,68,http://127.0.0.1:8000/dashboard,2098,0,0
+1797708003965,2108,POST Login-0,302,Found,Baca 1-25,text,true,,1630,1035,47,68,http://127.0.0.1:8000/login,2098,0,0
+1797708006074,1849,POST Login-1,200,OK,Baca 1-25,text,true,,19315,858,47,68,http://127.0.0.1:8000/dashboard,1826,0,0
+1797708005368,2622,GET Login,200,OK,Baca 1-35,text,true,,17626,124,47,68,http://127.0.0.1:8000/login,2590,0,1
+1797708005583,2466,GET Login,200,OK,Laporan 2-11,text,true,,17626,124,14,69,http://127.0.0.1:8000/login,2434,0,3
+1797708005697,2556,GET Login,200,OK,Tulis 3-6,text,true,,17626,124,7,69,http://127.0.0.1:8000/login,2534,0,2
+1797708006434,1923,GET Login,200,OK,Baca 1-41,text,true,,17626,124,48,69,http://127.0.0.1:8000/login,1898,0,1
+1797708006693,2017,GET Login,200,OK,Baca 1-38,text,true,,17626,124,49,70,http://127.0.0.1:8000/login,1993,0,1
+1797708006861,1857,GET Katalog,200,OK,Tulis 3-3,text,true,,28933,856,7,70,http://127.0.0.1:8000/katalog,1843,0,0
+1797708006190,2890,GET Login,200,OK,Laporan 2-12,text,true,,17626,124,15,73,http://127.0.0.1:8000/login,2845,0,2
+1797708007039,2588,GET Login,200,OK,Baca 1-39,text,true,,17626,124,51,74,http://127.0.0.1:8000/login,2572,0,3
+1797708007550,2348,GET Login,200,OK,Baca 1-40,text,true,,17626,124,52,75,http://127.0.0.1:8000/login,2329,0,2
+1797708003489,6757,POST Login,200,OK,Baca 1-23,text,true,,20945,1893,53,76,http://127.0.0.1:8000/dashboard,3624,0,0
+1797708003489,3645,POST Login-0,302,Found,Baca 1-23,text,true,,1630,1035,53,76,http://127.0.0.1:8000/login,3624,0,0
+1797708007134,3112,POST Login-1,200,OK,Baca 1-23,text,true,,19315,858,53,76,http://127.0.0.1:8000/dashboard,3090,0,0
+1797708002137,8191,POST Login,200,OK,Tulis 3-4,text,true,,32183,2751,8,76,http://127.0.0.1:8000/katalog,3342,0,0
+1797708002137,3358,POST Login-0,302,Found,Tulis 3-4,text,true,,1630,1037,8,76,http://127.0.0.1:8000/login,3342,0,0
+1797708005495,2414,POST Login-1,302,Found,Tulis 3-4,text,true,,1620,858,8,76,http://127.0.0.1:8000/dashboard,2391,0,0
+1797708007910,2418,POST Login-2,200,OK,Tulis 3-4,text,true,,28933,856,8,76,http://127.0.0.1:8000/katalog,2397,0,0
+1797708007870,3179,GET Login,200,OK,Laporan 2-13,text,true,,17626,124,16,79,http://127.0.0.1:8000/login,3157,0,1
+1797708008077,3302,GET Login,200,OK,Baca 1-42,text,true,,17626,124,55,79,http://127.0.0.1:8000/login,3273,0,1
+1797707997606,9476,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62371,3847,8,80,null,0,4701,0
+1797707999329,3229,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30691,1970,5,50,http://127.0.0.1:8000/katalog,1230,0,0
+1797707999329,1245,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,5,50,http://127.0.0.1:8000/keranjang/tambah/c3099a78-6b97-4c47-b388-19ffaeb1bcae,1230,0,0
+1797708000575,1983,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29071,896,5,50,http://127.0.0.1:8000/katalog,1961,0,0
+1797708005535,6247,POST Checkout,200,OK,Tulis 3-1,text,true,,31680,1877,8,80,http://127.0.0.1:8000/pesanan-saya,2536,0,0
+1797708005535,2566,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,8,80,http://127.0.0.1:8000/checkout,2536,0,0
+1797708008102,3680,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30035,861,8,80,http://127.0.0.1:8000/pesanan-saya,3643,0,0
+1797708000169,7017,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-2,,true,,62387,3847,9,83,null,0,4872,0
+1797708002286,3110,POST Tambah Keranjang,200,OK,Tulis 3-2,text,true,,30702,1970,6,59,http://127.0.0.1:8000/katalog,2009,0,0
+1797708002286,2021,POST Tambah Keranjang-0,302,Found,Tulis 3-2,text,true,,1620,1074,6,59,http://127.0.0.1:8000/keranjang/tambah/7dcb58b5-3854-4391-8075-7117548947aa,2009,0,0
+1797708004306,1090,POST Tambah Keranjang-1,200,OK,Tulis 3-2,text,true,,29082,896,6,59,http://127.0.0.1:8000/katalog,1080,0,0
+1797708008149,3907,POST Checkout,200,OK,Tulis 3-2,text,true,,31685,1877,9,83,http://127.0.0.1:8000/pesanan-saya,1991,0,0
+1797708008149,2004,POST Checkout-0,302,Found,Tulis 3-2,text,true,,1645,1016,9,83,http://127.0.0.1:8000/checkout,1991,0,0
+1797708010153,1903,POST Checkout-1,200,OK,Tulis 3-2,text,true,,30040,861,9,83,http://127.0.0.1:8000/pesanan-saya,1879,0,0
+1797708006666,5427,POST Login,200,OK,Baca 1-27,text,true,,20945,1893,57,83,http://127.0.0.1:8000/dashboard,3097,0,0
+1797708006666,3114,POST Login-0,302,Found,Baca 1-27,text,true,,1630,1035,57,83,http://127.0.0.1:8000/login,3097,0,0
+1797708009780,2313,POST Login-1,200,OK,Baca 1-27,text,true,,19315,858,57,83,http://127.0.0.1:8000/dashboard,2299,0,0
+1797708008159,4724,GET Login,200,OK,Baca 1-44,text,true,,17626,124,59,85,http://127.0.0.1:8000/login,4693,0,1
+1797708006052,7026,POST Login,200,OK,Baca 1-29,text,true,,20945,1893,59,85,http://127.0.0.1:8000/dashboard,4073,0,0
+1797708006052,4099,POST Login-0,302,Found,Baca 1-29,text,true,,1630,1035,59,85,http://127.0.0.1:8000/login,4073,0,0
+1797708010152,2926,POST Login-1,200,OK,Baca 1-29,text,true,,19315,858,59,85,http://127.0.0.1:8000/dashboard,2905,0,0
+1797708008534,4566,GET Login,200,OK,Baca 1-46,text,true,,17626,124,59,85,http://127.0.0.1:8000/login,4555,0,2
+1797708006433,7044,POST Login,200,OK,Baca 1-31,text,true,,20945,1893,60,87,http://127.0.0.1:8000/dashboard,4317,0,0
+1797708006433,4339,POST Login-0,302,Found,Baca 1-31,text,true,,1630,1035,60,87,http://127.0.0.1:8000/login,4317,0,0
+1797708010773,2704,POST Login-1,200,OK,Baca 1-31,text,true,,19315,858,60,87,http://127.0.0.1:8000/dashboard,2683,0,0
+1797708008462,5149,GET Login,200,OK,Laporan 2-14,text,true,,17626,124,18,88,http://127.0.0.1:8000/login,5118,0,2
+1797708007100,6557,POST Login,200,OK,Tulis 3-5,text,true,,32183,2751,9,88,http://127.0.0.1:8000/katalog,3097,0,0
+1797708007100,3107,POST Login-0,302,Found,Tulis 3-5,text,true,,1630,1037,9,88,http://127.0.0.1:8000/login,3097,0,0
+1797708010208,1987,POST Login-1,302,Found,Tulis 3-5,text,true,,1620,858,9,88,http://127.0.0.1:8000/dashboard,1970,0,0
+1797708012196,1461,POST Login-2,200,OK,Tulis 3-5,text,true,,28933,856,9,88,http://127.0.0.1:8000/katalog,1454,0,0
+1797708011903,1982,GET Katalog,200,OK,Tulis 3-4,text,true,,28933,856,9,88,http://127.0.0.1:8000/katalog,1974,0,0
+1797708009658,4253,POST Login,200,OK,Baca 1-41,text,true,,20945,1893,61,88,http://127.0.0.1:8000/dashboard,2779,0,0
+1797708009658,2807,POST Login-0,302,Found,Baca 1-41,text,true,,1630,1035,61,88,http://127.0.0.1:8000/login,2779,0,0
+1797708012466,1445,POST Login-1,200,OK,Baca 1-41,text,true,,19315,858,61,88,http://127.0.0.1:8000/dashboard,1433,0,0
+1797708006903,7473,POST Login,200,OK,Baca 1-33,text,true,,20945,1893,62,89,http://127.0.0.1:8000/dashboard,4585,0,0
+1797708006903,4644,POST Login-0,302,Found,Baca 1-33,text,true,,1630,1035,62,89,http://127.0.0.1:8000/login,4585,0,0
+1797708011548,2828,POST Login-1,200,OK,Baca 1-33,text,true,,19315,858,62,89,http://127.0.0.1:8000/dashboard,2815,0,0
+1797708008287,6186,POST Login,200,OK,Baca 1-37,text,true,,20945,1893,63,90,http://127.0.0.1:8000/dashboard,4127,0,0
+1797708008287,4143,POST Login-0,302,Found,Baca 1-37,text,true,,1630,1035,63,90,http://127.0.0.1:8000/login,4127,0,0
+1797708012431,2042,POST Login-1,200,OK,Baca 1-37,text,true,,19315,858,63,90,http://127.0.0.1:8000/dashboard,2028,0,0
+1797708011362,3596,POST Login,200,OK,Baca 1-39,text,true,,20945,1893,64,93,http://127.0.0.1:8000/dashboard,2439,0,0
+1797708011362,2446,POST Login-0,302,Found,Baca 1-39,text,true,,1630,1035,64,93,http://127.0.0.1:8000/login,2439,0,0
+1797708013808,1150,POST Login-1,200,OK,Baca 1-39,text,true,,19315,858,64,93,http://127.0.0.1:8000/dashboard,1138,0,0
+1797708005288,10644,POST Login,200,OK,Baca 1-24,text,true,,21080,1887,66,95,http://127.0.0.1:8000/dashboard,2107,0,0
+1797708005288,2121,POST Login-0,302,Found,Baca 1-24,text,true,,1630,1029,66,95,http://127.0.0.1:8000/login,2107,0,0
+1797708007410,8522,POST Login-1,200,OK,Baca 1-24,text,true,,19450,858,66,95,http://127.0.0.1:8000/dashboard,8516,0,0
+1797708003984,11985,POST Login,200,OK,Laporan 2-8,text,true,,21080,1887,19,95,http://127.0.0.1:8000/dashboard,2869,0,0
+1797708003984,2896,POST Login-0,302,Found,Laporan 2-8,text,true,,1630,1029,19,95,http://127.0.0.1:8000/login,2869,0,0
+1797708006881,9088,POST Login-1,200,OK,Laporan 2-8,text,true,,19450,858,19,95,http://127.0.0.1:8000/dashboard,9079,0,0
+1797708010523,5780,POST Login,200,OK,Baca 1-35,text,true,,20945,1893,67,96,http://127.0.0.1:8000/dashboard,3875,0,0
+1797708010523,3885,POST Login-0,302,Found,Baca 1-35,text,true,,1630,1035,67,96,http://127.0.0.1:8000/login,3875,0,0
+1797708014409,1894,POST Login-1,200,OK,Baca 1-35,text,true,,19315,858,67,96,http://127.0.0.1:8000/dashboard,1875,0,0
+1797708011832,4783,POST Login,200,OK,Laporan 2-12,text,true,,21080,1887,20,98,http://127.0.0.1:8000/dashboard,2898,0,0
+1797708011832,2917,POST Login-0,302,Found,Laporan 2-12,text,true,,1630,1029,20,98,http://127.0.0.1:8000/login,2898,0,0
+1797708014749,1866,POST Login-1,200,OK,Laporan 2-12,text,true,,19450,858,20,98,http://127.0.0.1:8000/dashboard,1850,0,0
+1797708009776,6844,POST Login,200,OK,Tulis 3-6,text,true,,32183,2751,10,98,http://127.0.0.1:8000/katalog,3811,0,0
+1797708009776,3847,POST Login-0,302,Found,Tulis 3-6,text,true,,1630,1037,10,98,http://127.0.0.1:8000/login,3811,0,0
+1797708013623,1374,POST Login-1,302,Found,Tulis 3-6,text,true,,1620,858,10,98,http://127.0.0.1:8000/dashboard,1349,0,0
+1797708014998,1622,POST Login-2,200,OK,Tulis 3-6,text,true,,28933,856,10,98,http://127.0.0.1:8000/katalog,1603,0,0
+1797708014133,2557,POST Login,200,OK,Baca 1-46,text,true,,21080,1887,68,98,http://127.0.0.1:8000/dashboard,1434,0,0
+1797708014133,1447,POST Login-0,302,Found,Baca 1-46,text,true,,1630,1029,68,98,http://127.0.0.1:8000/login,1434,0,0
+1797708015580,1110,POST Login-1,200,OK,Baca 1-46,text,true,,19450,858,68,98,http://127.0.0.1:8000/dashboard,1100,0,0
+1797708016195,911,GET Katalog,200,OK,Tulis 3-5,text,true,,28933,856,10,99,http://127.0.0.1:8000/katalog,902,0,0
+1797708006141,12571,POST Login,200,OK,Laporan 2-10,text,true,,21080,1887,20,100,http://127.0.0.1:8000/dashboard,3763,0,0
+1797708006141,3816,POST Login-0,302,Found,Laporan 2-10,text,true,,1630,1029,20,100,http://127.0.0.1:8000/login,3763,0,0
+1797708009958,8754,POST Login-1,200,OK,Laporan 2-10,text,true,,19450,858,20,100,http://127.0.0.1:8000/dashboard,8722,0,0
+1797708005306,13422,POST Login,200,OK,Baca 1-26,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,3735,0,0
+1797708005306,3755,POST Login-0,302,Found,Baca 1-26,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,3735,0,0
+1797708009061,9667,POST Login-1,200,OK,Baca 1-26,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,9631,0,0
+1797708005290,13456,POST Login,200,OK,Laporan 2-9,text,true,,21080,1887,20,100,http://127.0.0.1:8000/dashboard,3795,0,0
+1797708005290,3822,POST Login-0,302,Found,Laporan 2-9,text,true,,1630,1029,20,100,http://127.0.0.1:8000/login,3795,0,0
+1797708009112,9634,POST Login-1,200,OK,Laporan 2-9,text,true,,19450,858,20,100,http://127.0.0.1:8000/dashboard,9577,0,0
+1797708007383,11376,POST Login,200,OK,Baca 1-32,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,4086,0,0
+1797708007383,4101,POST Login-0,302,Found,Baca 1-32,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,4086,0,0
+1797708011485,7274,POST Login-1,200,OK,Baca 1-32,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,7238,0,0
+1797708006439,12334,POST Login,200,OK,Baca 1-30,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,4269,0,0
+1797708006439,4297,POST Login-0,302,Found,Baca 1-30,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,4269,0,0
+1797708010736,8037,POST Login-1,200,OK,Baca 1-30,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,8001,0,0
+1797708007377,11415,POST Login,200,OK,Baca 1-34,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,4127,0,0
+1797708007377,4156,POST Login-0,302,Found,Baca 1-34,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,4127,0,0
+1797708011534,7258,POST Login-1,200,OK,Baca 1-34,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,7213,0,0
+1797708008719,6168,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-3,,true,,62380,3847,10,100,null,0,4354,0
+1797708010381,3277,POST Tambah Keranjang,200,OK,Tulis 3-3,text,true,,30684,1970,9,88,http://127.0.0.1:8000/katalog,1862,0,0
+1797708010381,1876,POST Tambah Keranjang-0,302,Found,Tulis 3-3,text,true,,1620,1074,9,88,http://127.0.0.1:8000/keranjang/tambah/75520c0a-74da-4cbd-9ff5-ebbd5fbb794c,1862,0,0
+1797708012257,1401,POST Tambah Keranjang-1,200,OK,Tulis 3-3,text,true,,29064,896,9,88,http://127.0.0.1:8000/katalog,1393,0,0
+1797708016349,2891,POST Checkout,200,OK,Tulis 3-3,text,true,,31696,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1029,0,0
+1797708016349,1042,POST Checkout-0,302,Found,Tulis 3-3,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1029,0,0
+1797708017392,1848,POST Checkout-1,200,OK,Tulis 3-3,text,true,,30051,861,10,100,http://127.0.0.1:8000/pesanan-saya,1826,0,0
+1797708010564,9113,POST Login,200,OK,Baca 1-38,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,2878,0,0
+1797708010564,2884,POST Login-0,302,Found,Baca 1-38,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,2878,0,0
+1797708013449,6228,POST Login-1,200,OK,Baca 1-38,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,6218,0,0
+1797708007554,12336,POST Login,200,OK,Baca 1-36,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,4325,0,0
+1797708007554,4373,POST Login-0,302,Found,Baca 1-36,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,4325,0,0
+1797708011928,7962,POST Login-1,200,OK,Baca 1-36,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,7933,0,0
+1797708007101,12809,POST Login,200,OK,Baca 1-28,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,4357,0,0
+1797708007101,4379,POST Login-0,302,Found,Baca 1-28,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,4357,0,0
+1797708011480,8430,POST Login-1,200,OK,Baca 1-28,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,8400,0,0
+1797708018138,2498,GET Katalog,200,OK,Tulis 3-6,text,true,,28933,856,10,100,http://127.0.0.1:8000/katalog,2483,0,0
+1797708012057,5227,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-2,,true,,62377,3847,10,100,null,0,4094,0
+1797708014651,1783,POST Tambah Keranjang,200,OK,Tulis 3-2,text,true,,30693,1970,10,97,http://127.0.0.1:8000/katalog,775,0,0
+1797708014651,785,POST Tambah Keranjang-0,302,Found,Tulis 3-2,text,true,,1620,1074,10,97,http://127.0.0.1:8000/keranjang/tambah/f1f0e28e-ddc2-434c-afdc-8fcbc0826706,775,0,0
+1797708015437,997,POST Tambah Keranjang-1,200,OK,Tulis 3-2,text,true,,29073,896,10,97,http://127.0.0.1:8000/katalog,991,0,0
+1797708017933,3444,POST Checkout,200,OK,Tulis 3-2,text,true,,31684,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1704,0,0
+1797708017933,1721,POST Checkout-0,302,Found,Tulis 3-2,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1704,0,0
+1797708019654,1723,POST Checkout-1,200,OK,Tulis 3-2,text,true,,30039,861,10,100,http://127.0.0.1:8000/pesanan-saya,1707,0,0
+1797708011603,10532,POST Login,200,OK,Baca 1-40,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,2329,0,0
+1797708011603,2337,POST Login-0,302,Found,Baca 1-40,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,2329,0,0
+1797708013940,8195,POST Login-1,200,OK,Baca 1-40,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,8160,0,0
+1797708009160,13108,POST Login,200,OK,Laporan 2-11,text,true,,21080,1887,20,100,http://127.0.0.1:8000/dashboard,4602,0,0
+1797708009160,4619,POST Login-0,302,Found,Laporan 2-11,text,true,,1630,1029,20,100,http://127.0.0.1:8000/login,4602,0,0
+1797708013780,8488,POST Login-1,200,OK,Laporan 2-11,text,true,,19450,858,20,100,http://127.0.0.1:8000/dashboard,8472,0,0
+1797708013109,10614,POST Login,200,OK,Baca 1-42,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,2385,0,0
+1797708013109,2406,POST Login-0,302,Found,Baca 1-42,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,2385,0,0
+1797708015516,8207,POST Login-1,200,OK,Baca 1-42,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,8191,0,0
+1797708013633,10091,POST Login,200,OK,Laporan 2-13,text,true,,21080,1887,20,100,http://127.0.0.1:8000/dashboard,2102,0,0
+1797708013633,2134,POST Login-0,302,Found,Laporan 2-13,text,true,,1630,1029,20,100,http://127.0.0.1:8000/login,2102,0,0
+1797708015767,7957,POST Login-1,200,OK,Laporan 2-13,text,true,,19450,858,20,100,http://127.0.0.1:8000/dashboard,7940,0,0
+1797708013886,6591,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-4,,true,,71710,3847,10,100,null,0,3463,0
+1797708016004,3941,POST Tambah Keranjang,200,OK,Tulis 3-4,text,true,,30693,1970,10,100,http://127.0.0.1:8000/katalog,1509,0,0
+1797708016004,1516,POST Tambah Keranjang-0,302,Found,Tulis 3-4,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/69d74b09-c904-4b97-b54c-ab425aa2506c,1509,0,0
+1797708017521,2424,POST Tambah Keranjang-1,200,OK,Tulis 3-4,text,true,,29073,896,10,100,http://127.0.0.1:8000/katalog,2408,0,0
+1797708021289,2650,POST Checkout,200,OK,Tulis 3-4,text,true,,41017,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1436,0,0
+1797708021289,1450,POST Checkout-0,302,Found,Tulis 3-4,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1436,0,0
+1797708022739,1200,POST Checkout-1,200,OK,Tulis 3-4,text,true,,39372,861,10,100,http://127.0.0.1:8000/pesanan-saya,1186,0,0
+1797708011784,7757,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62363,3847,10,100,null,0,4865,0
+1797708014750,3555,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30688,1970,10,100,http://127.0.0.1:8000/katalog,1465,0,0
+1797708014750,1474,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/08b89e51-e916-4e60-b82f-e39f332efd56,1465,0,0
+1797708016225,2080,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29068,896,10,100,http://127.0.0.1:8000/katalog,2058,0,0
+1797708020203,4202,POST Checkout,200,OK,Tulis 3-1,text,true,,31675,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2442,0,0
+1797708020203,2462,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2442,0,0
+1797708022666,1739,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30030,861,10,100,http://127.0.0.1:8000/pesanan-saya,1732,0,0
+1797708017107,5906,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-5,,true,,62439,3847,10,100,null,0,3067,0
+1797708019140,2670,POST Tambah Keranjang,200,OK,Tulis 3-5,text,true,,30687,1970,10,100,http://127.0.0.1:8000/katalog,1269,0,0
+1797708019140,1279,POST Tambah Keranjang-0,302,Found,Tulis 3-5,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/49e0f9a6-698c-4546-be28-077034a986a8,1269,0,0
+1797708020420,1390,POST Tambah Keranjang-1,200,OK,Tulis 3-5,text,true,,29067,896,10,100,http://127.0.0.1:8000/katalog,1380,0,0
+1797708022843,3236,POST Checkout,200,OK,Tulis 3-5,text,true,,31752,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1255,0,0
+1797708022843,1264,POST Checkout-0,302,Found,Tulis 3-5,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1255,0,0
+1797708024108,1971,POST Checkout-1,200,OK,Tulis 3-5,text,true,,30107,861,10,100,http://127.0.0.1:8000/pesanan-saya,1945,0,0
+1797708014823,12019,POST Login,200,OK,Laporan 2-14,text,true,,21080,1887,20,100,http://127.0.0.1:8000/dashboard,3265,0,0
+1797708014823,3305,POST Login-0,302,Found,Laporan 2-14,text,true,,1630,1029,20,100,http://127.0.0.1:8000/login,3265,0,0
+1797708018128,8714,POST Login-1,200,OK,Laporan 2-14,text,true,,19450,858,20,100,http://127.0.0.1:8000/dashboard,8695,0,0
+1797708015361,11605,POST Login,200,OK,Baca 1-44,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,2468,0,0
+1797708015361,2507,POST Login-0,302,Found,Baca 1-44,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,2468,0,0
+1797708017869,9097,POST Login-1,200,OK,Baca 1-44,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,9053,0,0
+1797708019242,7639,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-3,,true,,62365,3847,10,100,null,0,3853,0
+1797708021617,2051,POST Tambah Keranjang,200,OK,Tulis 3-3,text,true,,30684,1970,10,100,http://127.0.0.1:8000/katalog,928,0,0
+1797708021617,931,POST Tambah Keranjang-0,302,Found,Tulis 3-3,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/9da03b3e-7c37-4df0-9832-bd81e139ae0c,928,0,0
+1797708022549,1119,POST Tambah Keranjang-1,200,OK,Tulis 3-3,text,true,,29064,896,10,100,http://127.0.0.1:8000/katalog,1114,0,0
+1797708025145,5588,POST Checkout,200,OK,Tulis 3-3,text,true,,31681,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2538,0,0
+1797708025145,2609,POST Checkout-0,302,Found,Tulis 3-3,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2538,0,0
+1797708027755,2978,POST Checkout-1,200,OK,Tulis 3-3,text,true,,30036,861,10,100,http://127.0.0.1:8000/pesanan-saya,2955,0,0
+1797708021379,7199,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-2,,true,,62372,3847,10,100,null,0,3297,0
+1797708022415,2127,POST Tambah Keranjang,200,OK,Tulis 3-2,text,true,,30688,1970,10,100,http://127.0.0.1:8000/katalog,988,0,0
+1797708022415,1000,POST Tambah Keranjang-0,302,Found,Tulis 3-2,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/9ab85fed-0268-419f-a827-dc587ebe24e3,988,0,0
+1797708023415,1127,POST Tambah Keranjang-1,200,OK,Tulis 3-2,text,true,,29068,896,10,100,http://127.0.0.1:8000/katalog,1111,0,0
+1797708026802,5072,POST Checkout,200,OK,Tulis 3-2,text,true,,31684,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2531,0,0
+1797708026802,2558,POST Checkout-0,302,Found,Tulis 3-2,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2531,0,0
+1797708029360,2514,POST Checkout-1,200,OK,Tulis 3-2,text,true,,30039,861,10,100,http://127.0.0.1:8000/pesanan-saya,2491,0,0
+1797708020637,8956,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-6,,true,,65148,3847,10,100,null,0,4547,0
+1797708023182,3518,POST Tambah Keranjang,200,OK,Tulis 3-6,text,true,,30685,1970,10,100,http://127.0.0.1:8000/katalog,1186,0,0
+1797708023182,1198,POST Tambah Keranjang-0,302,Found,Tulis 3-6,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/4791f64d-40cd-4c34-98cf-e8ee7fa64070,1186,0,0
+1797708024381,2319,POST Tambah Keranjang-1,200,OK,Tulis 3-6,text,true,,29065,896,10,100,http://127.0.0.1:8000/katalog,2296,0,0
+1797708028701,5438,POST Checkout,200,OK,Tulis 3-6,text,true,,34463,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2786,0,0
+1797708028701,2802,POST Checkout-0,302,Found,Tulis 3-6,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2786,0,0
+1797708031504,2635,POST Checkout-1,200,OK,Tulis 3-6,text,true,,32818,861,10,100,http://127.0.0.1:8000/pesanan-saya,2602,0,0
+1797708024406,9831,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62363,3847,10,100,null,0,2297,0
+1797708025644,5497,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30689,1970,10,100,http://127.0.0.1:8000/katalog,2630,0,0
+1797708025644,2645,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/61c1b9ee-c0c8-49eb-944d-23c4dcf8c1c1,2630,0,0
+1797708028289,2852,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29069,896,10,100,http://127.0.0.1:8000/katalog,2838,0,0
+1797708032199,4334,POST Checkout,200,OK,Tulis 3-1,text,true,,31674,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2840,0,0
+1797708032199,2849,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2840,0,0
+1797708035049,1484,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30029,861,10,100,http://127.0.0.1:8000/pesanan-saya,1474,0,0
+1797708023941,9148,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-4,,true,,70684,3847,10,100,null,0,3603,0
+1797708025505,5239,POST Tambah Keranjang,200,OK,Tulis 3-4,text,true,,30685,1970,10,100,http://127.0.0.1:8000/katalog,2644,0,0
+1797708025505,2667,POST Tambah Keranjang-0,302,Found,Tulis 3-4,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/6f4570f0-610d-40df-bdd3-549a8332509a,2644,0,0
+1797708028172,2572,POST Tambah Keranjang-1,200,OK,Tulis 3-4,text,true,,29065,896,10,100,http://127.0.0.1:8000/katalog,2543,0,0
+1797708032782,3909,POST Checkout,200,OK,Tulis 3-4,text,true,,39999,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2470,0,0
+1797708032782,2490,POST Checkout-0,302,Found,Tulis 3-4,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2470,0,0
+1797708035272,1419,POST Checkout-1,200,OK,Tulis 3-4,text,true,,38354,861,10,100,http://127.0.0.1:8000/pesanan-saya,1411,0,0
+1797708026080,7170,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-5,,true,,62445,3847,10,100,null,0,4801,0
+1797708028408,4599,POST Tambah Keranjang,200,OK,Tulis 3-5,text,true,,30690,1970,10,100,http://127.0.0.1:8000/katalog,2149,0,0
+1797708028408,2180,POST Tambah Keranjang-0,302,Found,Tulis 3-5,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/2d1124c0-0968-4aed-87e4-32d7bf9d499c,2149,0,0
+1797708030589,2418,POST Tambah Keranjang-1,200,OK,Tulis 3-5,text,true,,29070,896,10,100,http://127.0.0.1:8000/katalog,2399,0,0
+1797708035480,2571,POST Checkout,200,OK,Tulis 3-5,text,true,,31755,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1299,0,0
+1797708035480,1305,POST Checkout-0,302,Found,Tulis 3-5,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1299,0,0
+1797708036785,1266,POST Checkout-1,200,OK,Tulis 3-5,text,true,,30110,861,10,100,http://127.0.0.1:8000/pesanan-saya,1254,0,0
+1797708016616,24241,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-12,,true,,31978,870,20,100,null,0,1772,0
+1797708018387,24241,GET Report,200,OK,Laporan 2-12,text,true,,31978,870,20,100,http://127.0.0.1:8000/reports?month=2026-01,24213,0,0
+1797708031876,7657,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-2,,true,,62387,3847,10,100,null,0,3793,0
+1797708033462,2970,POST Tambah Keranjang,200,OK,Tulis 3-2,text,true,,30695,1970,10,100,http://127.0.0.1:8000/katalog,1833,0,0
+1797708033462,1841,POST Tambah Keranjang-0,302,Found,Tulis 3-2,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/17aeae3d-dc8f-4feb-b452-1b57d2d45d86,1833,0,0
+1797708035303,1129,POST Tambah Keranjang-1,200,OK,Tulis 3-2,text,true,,29075,896,10,100,http://127.0.0.1:8000/katalog,1117,0,0
+1797708038638,4687,POST Checkout,200,OK,Tulis 3-2,text,true,,31692,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2419,0,0
+1797708038638,2443,POST Checkout-0,302,Found,Tulis 3-2,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2419,0,0
+1797708041081,2244,POST Checkout-1,200,OK,Tulis 3-2,text,true,,30047,861,10,100,http://127.0.0.1:8000/pesanan-saya,2220,0,0
+1797708030756,8509,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-3,,true,,62379,3847,10,100,null,0,4645,0
+1797708033403,3370,POST Tambah Keranjang,200,OK,Tulis 3-3,text,true,,30691,1970,10,100,http://127.0.0.1:8000/katalog,2189,0,0
+1797708033403,2205,POST Tambah Keranjang-0,302,Found,Tulis 3-3,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/19149aee-196c-42e4-8f0a-108eff078efa,2189,0,0
+1797708035609,1164,POST Tambah Keranjang-1,200,OK,Tulis 3-3,text,true,,29071,896,10,100,http://127.0.0.1:8000/katalog,1151,0,0
+1797708038770,5139,POST Checkout,200,OK,Tulis 3-3,text,true,,31688,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2830,0,0
+1797708038770,2847,POST Checkout-0,302,Found,Tulis 3-3,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2830,0,0
+1797708041617,2292,POST Checkout-1,200,OK,Tulis 3-3,text,true,,30043,861,10,100,http://127.0.0.1:8000/pesanan-saya,2275,0,0
+1797708007153,35890,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-7,,true,,31640,870,20,100,null,0,2419,0
+1797708009571,35890,GET Report,200,OK,Laporan 2-7,text,true,,31640,870,20,100,http://127.0.0.1:8000/reports?month=2026-06,35876,0,0
+1797708018713,25763,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-10,,true,,31975,870,20,100,null,0,1994,0
+1797708020706,25763,GET Report,200,OK,Laporan 2-10,text,true,,31975,870,20,100,http://127.0.0.1:8000/reports?month=2026-03,25754,0,0
+1797708034140,8093,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-6,,true,,63472,3847,10,100,null,0,4424,0
+1797708036805,3290,POST Tambah Keranjang,200,OK,Tulis 3-6,text,true,,30690,1970,10,100,http://127.0.0.1:8000/katalog,1277,0,0
+1797708036805,1283,POST Tambah Keranjang-0,302,Found,Tulis 3-6,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/09c0bfe9-5e8d-4e07-8090-ae59c8b3bf3c,1277,0,0
+1797708038089,2006,POST Tambah Keranjang-1,200,OK,Tulis 3-6,text,true,,29070,896,10,100,http://127.0.0.1:8000/katalog,1987,0,0
+1797708041854,4803,POST Checkout,200,OK,Tulis 3-6,text,true,,32782,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2712,0,0
+1797708041854,2732,POST Checkout-0,302,Found,Tulis 3-6,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2712,0,0
+1797708044586,2071,POST Checkout-1,200,OK,Tulis 3-6,text,true,,31137,861,10,100,http://127.0.0.1:8000/pesanan-saya,2057,0,0
+1797708022269,22337,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,30978,870,20,100,null,0,2668,0
+1797708024936,22337,GET Report,200,OK,Laporan 2-11,text,true,,30978,870,20,100,http://127.0.0.1:8000/reports?month=2026-02,22318,0,0
+1797708018747,26759,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-9,,true,,31641,870,20,100,null,0,2194,0
+1797708020940,26759,GET Report,200,OK,Laporan 2-9,text,true,,31641,870,20,100,http://127.0.0.1:8000/reports?month=2026-04,26746,0,0
+1797708036693,8055,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-4,,true,,69061,3847,10,100,null,0,3018,0
+1797708038179,4356,POST Tambah Keranjang,200,OK,Tulis 3-4,text,true,,30702,1970,10,100,http://127.0.0.1:8000/katalog,1749,0,0
+1797708038179,1779,POST Tambah Keranjang-0,302,Found,Tulis 3-4,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/7dcb58b5-3854-4391-8075-7117548947aa,1749,0,0
+1797708039958,2577,POST Tambah Keranjang-1,200,OK,Tulis 3-4,text,true,,29082,896,10,100,http://127.0.0.1:8000/katalog,2550,0,0
+1797708044066,3699,POST Checkout,200,OK,Tulis 3-4,text,true,,38359,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2343,0,0
+1797708044066,2356,POST Checkout-0,302,Found,Tulis 3-4,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2343,0,0
+1797708046422,1343,POST Checkout-1,200,OK,Tulis 3-4,text,true,,36714,861,10,100,http://127.0.0.1:8000/pesanan-saya,1333,0,0
+1797708045464,1273,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-7,,true,,31975,870,20,100,null,0,1046,0
+1797708046509,1273,GET Report,200,OK,Laporan 2-7,text,true,,31975,870,20,100,http://127.0.0.1:8000/reports?month=2026-03,1255,0,0
+1797708006574,40538,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-6,,true,,31974,870,20,100,null,0,1571,0
+1797708008144,40538,GET Report,200,OK,Laporan 2-6,text,true,,31974,870,20,100,http://127.0.0.1:8000/reports?month=2026-07,40533,0,0
+1797708038052,6402,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-5,,true,,62426,3847,10,100,null,0,4541,0
+1797708040255,4131,POST Tambah Keranjang,200,OK,Tulis 3-5,text,true,,30684,1970,10,100,http://127.0.0.1:8000/katalog,1980,0,0
+1797708040255,1994,POST Tambah Keranjang-0,302,Found,Tulis 3-5,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/75520c0a-74da-4cbd-9ff5-ebbd5fbb794c,1980,0,0
+1797708042249,2137,POST Tambah Keranjang-1,200,OK,Tulis 3-5,text,true,,29064,896,10,100,http://127.0.0.1:8000/katalog,2114,0,0
+1797708046723,2271,POST Checkout,200,OK,Tulis 3-5,text,true,,31742,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1176,0,0
+1797708046723,1188,POST Checkout-0,302,Found,Tulis 3-5,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1176,0,0
+1797708047911,1083,POST Checkout-1,200,OK,Tulis 3-5,text,true,,30097,861,10,100,http://127.0.0.1:8000/pesanan-saya,1072,0,0
+1797708000078,47294,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-5,,true,,31980,870,20,100,null,0,1684,0
+1797708001761,47294,GET Report,200,OK,Laporan 2-5,text,true,,31980,870,20,100,http://127.0.0.1:8000/reports?month=2026-08,47279,0,0
+1797708036535,7899,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62368,3847,10,100,null,0,4647,0
+1797708038887,4976,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30691,1970,10,100,http://127.0.0.1:8000/katalog,2432,0,0
+1797708038887,2457,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/c3099a78-6b97-4c47-b388-19ffaeb1bcae,2432,0,0
+1797708041344,2519,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29071,896,10,100,http://127.0.0.1:8000/katalog,2509,0,0
+1797708046157,2923,POST Checkout,200,OK,Tulis 3-1,text,true,,31677,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1447,0,0
+1797708046157,1457,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1447,0,0
+1797708047614,1466,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30032,861,10,100,http://127.0.0.1:8000/pesanan-saya,1453,0,0
+1797708046473,1088,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-10,,true,,30978,870,20,100,null,0,2189,0
+1797708048662,1088,GET Report,200,OK,Laporan 2-10,text,true,,30978,870,20,100,http://127.0.0.1:8000/reports?month=2026-02,1081,0,0
+1797708047275,2271,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,31978,870,20,100,null,0,2326,0
+1797708049600,2271,GET Report,200,OK,Laporan 2-11,text,true,,31978,870,20,100,http://127.0.0.1:8000/reports?month=2026-01,2245,0,0
+1797707996504,54097,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,26353,870,20,100,null,0,1751,0
+1797707998255,54097,GET Report,200,OK,Laporan 2-1,text,true,,26353,870,20,100,http://127.0.0.1:8000/reports?month=2026-12,54068,0,0
+1797708015969,33652,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,31971,870,20,100,null,0,2844,0
+1797708018812,33652,GET Report,200,OK,Laporan 2-8,text,true,,31971,870,20,100,http://127.0.0.1:8000/reports?month=2026-05,33631,0,0
+1797707997868,53129,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-4,,true,,31650,870,20,100,null,0,1470,0
+1797707999339,53129,GET Report,200,OK,Laporan 2-4,text,true,,31650,870,20,100,http://127.0.0.1:8000/reports?month=2026-09,53085,0,0
+1797708049752,2172,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-10,,true,,31980,870,20,100,null,0,1053,0
+1797708050805,2172,GET Report,200,OK,Laporan 2-10,text,true,,31980,870,20,100,http://127.0.0.1:8000/reports?month=2026-08,2147,0,0
+1797708049056,1653,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-5,,true,,31650,870,20,100,null,0,2463,0
+1797708051518,1653,GET Report,200,OK,Laporan 2-5,text,true,,31650,870,20,100,http://127.0.0.1:8000/reports?month=2026-09,1646,0,0
+1797708008641,45146,GET Login,200,OK,Baca 1-43,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,45137,0,1
+1797708043911,5474,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-3,,true,,62369,3847,10,100,null,0,4428,0
+1797708046732,1991,POST Tambah Keranjang,200,OK,Tulis 3-3,text,true,,30687,1970,10,100,http://127.0.0.1:8000/katalog,907,0,0
+1797708046732,912,POST Tambah Keranjang-0,302,Found,Tulis 3-3,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/49e0f9a6-698c-4546-be28-077034a986a8,907,0,0
+1797708047644,1079,POST Tambah Keranjang-1,200,OK,Tulis 3-3,text,true,,29067,896,10,100,http://127.0.0.1:8000/katalog,1073,0,0
+1797708050330,3483,POST Checkout,200,OK,Tulis 3-3,text,true,,31682,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2464,0,0
+1797708050330,2473,POST Checkout-0,302,Found,Tulis 3-3,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2464,0,0
+1797708052803,1010,POST Checkout-1,200,OK,Tulis 3-3,text,true,,30037,861,10,100,http://127.0.0.1:8000/pesanan-saya,1004,0,0
+1797708008894,45284,GET Login,200,OK,Tulis 3-7,text,true,,17626,124,10,100,http://127.0.0.1:8000/login,45266,0,2
+1797708051873,1305,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,31974,870,20,100,null,0,1191,0
+1797708053063,1305,GET Report,200,OK,Laporan 2-11,text,true,,31974,870,20,100,http://127.0.0.1:8000/reports?month=2026-07,1289,0,0
+1797708009140,45506,GET Login,200,OK,Baca 1-48,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,45498,0,2
+1797708010247,42956,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-23,,true,,21151,911,70,100,null,0,1519,0
+1797708013079,40488,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-29,,true,,21949,911,70,100,null,0,1155,0
+1797708014234,40488,GET Order Items,200,OK,Baca 1-29,text,true,,21949,911,70,100,http://127.0.0.1:8000/order-items?search=8d01863e-f9fc-489a-88fe-a9592b27cd85&page=1,40477,0,0
+1797708011766,42956,GET Order Items,200,OK,Baca 1-23,text,true,,21151,911,70,100,http://127.0.0.1:8000/order-items?search=608d0cc9-9050-41c8-86cc-ea1315629900&page=1,42947,0,0
+1797708012095,41140,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-27,,true,,20293,911,70,100,null,0,1510,0
+1797708013605,41140,GET Order Items,200,OK,Baca 1-27,text,true,,20293,911,70,100,http://127.0.0.1:8000/order-items?search=683d78da-bb36-4462-aa26-a6a5632350bc&page=1,41118,0,0
+1797708013912,38462,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-41,,true,,21547,911,70,100,null,0,2376,0
+1797708016287,38462,GET Order Items,200,OK,Baca 1-41,text,true,,21547,911,70,100,http://127.0.0.1:8000/order-items?search=4e4e20b1-1a17-455f-bd6a-8af05dccc5db&page=1,38451,0,0
+1797708007924,44118,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-25,,true,,21149,911,70,100,null,0,2711,0
+1797708010635,44118,GET Order Items,200,OK,Baca 1-25,text,true,,21149,911,70,100,http://127.0.0.1:8000/order-items?search=a6c1ee4f-3eea-47ea-b473-c68b3560ec21&page=1,44100,0,0
+1797708052466,1108,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,31971,870,20,100,null,0,1577,0
+1797708054042,1108,GET Report,200,OK,Laporan 2-8,text,true,,31971,870,20,100,http://127.0.0.1:8000/reports?month=2026-05,1099,0,0
+1797708052978,1135,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-10,,true,,31975,870,20,100,null,0,1233,0
+1797708054210,1135,GET Report,200,OK,Laporan 2-10,text,true,,31975,870,20,100,http://127.0.0.1:8000/reports?month=2026-03,1122,0,0
+1797708053173,1085,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-5,,true,,30978,870,20,100,null,0,1653,0
+1797708054825,1085,GET Report,200,OK,Laporan 2-5,text,true,,30978,870,20,100,http://127.0.0.1:8000/reports?month=2026-02,1073,0,0
+1797708009503,46510,GET Login,200,OK,Baca 1-45,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,46502,0,1
+1797708013478,41051,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-31,,true,,21553,911,70,100,null,0,1635,0
+1797708015112,41051,GET Order Items,200,OK,Baca 1-31,text,true,,21553,911,70,100,http://127.0.0.1:8000/order-items?search=a1ce48dd-2ee5-4f62-9a72-26d5a12d8501&page=1,41039,0,0
+1797708014377,38857,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-33,,true,,21553,911,70,100,null,0,2931,0
+1797708017308,38857,GET Order Items,200,OK,Baca 1-33,text,true,,21553,911,70,100,http://127.0.0.1:8000/order-items?search=6b142fab-702c-4c84-91b9-76a1efd88011&page=1,38841,0,0
+1797708014474,40066,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-37,,true,,21142,911,70,100,null,0,1629,0
+1797708016103,40066,GET Order Items,200,OK,Baca 1-37,text,true,,21142,911,70,100,http://127.0.0.1:8000/order-items?search=5531ee95-7d18-461e-a0a3-abc4dbb7ca1d&page=1,40048,0,0
+1797708016690,38029,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-46,,true,,21684,911,70,100,null,0,1466,0
+1797708018156,38029,GET Order Items,200,OK,Baca 1-46,text,true,,21684,911,70,100,http://127.0.0.1:8000/order-items?search=ab759cff-cbd2-45a9-85e0-cd1f132e0842&page=1,38007,0,0
+1797708015933,37300,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-24,,true,,20854,911,70,100,null,0,2957,0
+1797708018890,37300,GET Order Items,200,OK,Baca 1-24,text,true,,20854,911,70,100,http://127.0.0.1:8000/order-items?search=9ec038b3-a0cc-4b6b-a400-36497b841edc&page=1,37281,0,0
+1797708014959,39962,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-39,,true,,21128,911,70,100,null,0,1272,0
+1797708016231,39962,GET Order Items,200,OK,Baca 1-39,text,true,,21128,911,70,100,http://127.0.0.1:8000/order-items?search=03657d61-4166-49ee-b695-060cb5c204cf&page=1,39944,0,0
+1797708046659,6154,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-6,,true,,62458,3847,10,100,null,0,3893,0
+1797708048509,3709,POST Tambah Keranjang,200,OK,Tulis 3-6,text,true,,30685,1970,10,100,http://127.0.0.1:8000/katalog,1289,0,0
+1797708048509,1296,POST Tambah Keranjang-0,302,Found,Tulis 3-6,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/4791f64d-40cd-4c34-98cf-e8ee7fa64070,1289,0,0
+1797708049805,2413,POST Tambah Keranjang-1,200,OK,Tulis 3-6,text,true,,29065,896,10,100,http://127.0.0.1:8000/katalog,2400,0,0
+1797708054261,2445,POST Checkout,200,OK,Tulis 3-6,text,true,,31773,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1195,0,0
+1797708054261,1202,POST Checkout-0,302,Found,Tulis 3-6,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1195,0,0
+1797708055463,1243,POST Checkout-1,200,OK,Tulis 3-6,text,true,,30128,861,10,100,http://127.0.0.1:8000/pesanan-saya,1235,0,0
+1797708054370,1515,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,31978,870,20,100,null,0,2017,0
+1797708056386,1515,GET Report,200,OK,Laporan 2-11,text,true,,31978,870,20,100,http://127.0.0.1:8000/reports?month=2026-01,1493,0,0
+1797708009783,49442,GET Login,200,OK,Baca 1-49,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,49412,0,1
+1797708055152,2390,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,26353,870,20,100,null,0,2024,0
+1797708057175,2390,GET Report,200,OK,Laporan 2-8,text,true,,26353,870,20,100,http://127.0.0.1:8000/reports?month=2026-12,2374,0,0
+1797708047766,7215,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-4,,true,,67386,3847,10,100,null,0,4647,0
+1797708050012,3593,POST Tambah Keranjang,200,OK,Tulis 3-4,text,true,,30694,1970,10,100,http://127.0.0.1:8000/katalog,2303,0,0
+1797708050012,2318,POST Tambah Keranjang-0,302,Found,Tulis 3-4,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/43655917-dc68-45c4-97cc-ffa8201e2e4d,2303,0,0
+1797708052330,1275,POST Tambah Keranjang-1,200,OK,Tulis 3-4,text,true,,29074,896,10,100,http://127.0.0.1:8000/katalog,1258,0,0
+1797708056005,3622,POST Checkout,200,OK,Tulis 3-4,text,true,,36692,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1454,0,0
+1797708056005,1475,POST Checkout-0,302,Found,Tulis 3-4,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1454,0,0
+1797708057481,2146,POST Checkout-1,200,OK,Tulis 3-4,text,true,,35047,861,10,100,http://127.0.0.1:8000/pesanan-saya,2122,0,0
+1797708018794,40425,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-34,,true,,21259,911,70,100,null,0,1256,0
+1797708020050,40425,GET Order Items,200,OK,Baca 1-34,text,true,,21259,911,70,100,http://127.0.0.1:8000/order-items?search=fa5dc647-d6d7-45c1-8693-a71e089c1463&page=1,40396,0,0
+1797708016304,41903,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-35,,true,,21959,911,70,100,null,0,2443,0
+1797708018746,41903,GET Order Items,200,OK,Baca 1-35,text,true,,21959,911,70,100,http://127.0.0.1:8000/order-items?search=5b24e0f5-a3fb-49b2-a8c9-6714b86f8dd5&page=1,41886,0,0
+1797708010087,50628,GET Login,200,OK,Baca 1-47,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,50611,0,1
+1797708048995,7645,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-5,,true,,62439,3847,10,100,null,0,4078,0
+1797708050267,3252,POST Tambah Keranjang,200,OK,Tulis 3-5,text,true,,30693,1970,10,100,http://127.0.0.1:8000/katalog,1875,0,0
+1797708050267,1890,POST Tambah Keranjang-0,302,Found,Tulis 3-5,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/400d96b5-dd98-48dd-a29b-63c8be88e93c,1875,0,0
+1797708052158,1361,POST Tambah Keranjang-1,200,OK,Tulis 3-5,text,true,,29073,896,10,100,http://127.0.0.1:8000/katalog,1352,0,0
+1797708056323,4393,POST Checkout,200,OK,Tulis 3-5,text,true,,31746,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1972,0,0
+1797708056323,1987,POST Checkout-0,302,Found,Tulis 3-5,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1972,0,0
+1797708058310,2406,POST Checkout-1,200,OK,Tulis 3-5,text,true,,30101,861,10,100,http://127.0.0.1:8000/pesanan-saya,2396,0,0
+1797708019678,40801,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-38,,true,,20854,911,70,100,null,0,1408,0
+1797708021085,40801,GET Order Items,200,OK,Baca 1-38,text,true,,20854,911,70,100,http://127.0.0.1:8000/order-items?search=9e1ee176-732a-43cc-b566-e5598d1c3e7f&page=1,40786,0,0
+1797708018760,40765,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-32,,true,,20850,911,70,100,null,0,2390,0
+1797708021149,40765,GET Order Items,200,OK,Baca 1-32,text,true,,20850,911,70,100,http://127.0.0.1:8000/order-items?search=c7c9c1f7-ae90-41e4-8900-a2e91295d562&page=1,40738,0,0
+1797708018774,40621,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-30,,true,,21259,911,70,100,null,0,2553,0
+1797708021326,40621,GET Order Items,200,OK,Baca 1-30,text,true,,21259,911,70,100,http://127.0.0.1:8000/order-items?search=9e0b0643-db9d-4446-bdf5-d2c06f9c2cc8&page=1,40593,0,0
+1797708018729,40998,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-26,,true,,21246,911,70,100,null,0,2307,0
+1797708021035,40998,GET Order Items,200,OK,Baca 1-26,text,true,,21246,911,70,100,http://127.0.0.1:8000/order-items?search=5036e53d-fcf0-462b-9c7c-cbc8e3d6b1d7&page=1,40972,0,0
+1797708055916,6389,POST Login,200,OK,Baca 1-43,text,true,,20945,1893,70,100,http://127.0.0.1:8000/dashboard,3017,0,0
+1797708055916,3060,POST Login-0,302,Found,Baca 1-43,text,true,,1630,1035,70,100,http://127.0.0.1:8000/login,3017,0,0
+1797708058975,3330,POST Login-1,200,OK,Baca 1-43,text,true,,19315,858,70,100,http://127.0.0.1:8000/dashboard,3303,0,0
+1797708057903,3369,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,31650,870,20,100,null,0,2082,0
+1797708059984,3369,GET Report,200,OK,Laporan 2-11,text,true,,31650,870,20,100,http://127.0.0.1:8000/reports?month=2026-09,3341,0,0
+1797708010346,53121,GET Login,200,OK,Baca 1-51,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,53104,0,2
+1797708010400,53582,GET Login,200,OK,Tulis 3-8,text,true,,17626,124,10,100,http://127.0.0.1:8000/login,53563,0,1
+1797708010841,53494,GET Login,200,OK,Baca 1-50,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,53478,0,2
+1797707997371,64796,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-3,,true,,31983,870,20,100,null,0,2953,0
+1797708000324,64796,GET Report,200,OK,Laporan 2-3,text,true,,31983,870,20,100,http://127.0.0.1:8000/reports?month=2026-10,64782,0,0
+1797708011191,54430,GET Login,200,OK,Laporan 2-15,text,true,,17626,124,20,100,http://127.0.0.1:8000/login,54413,0,1
+1797708011366,54780,GET Login,200,OK,Baca 1-53,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,54749,0,2
+1797708012190,54198,GET Login,200,OK,Laporan 2-16,text,true,,17626,124,20,100,http://127.0.0.1:8000/login,54172,0,1
+1797708057976,8664,POST Login,200,OK,Baca 1-45,text,true,,20945,1893,70,100,http://127.0.0.1:8000/dashboard,4664,0,0
+1797708057976,4710,POST Login-0,302,Found,Baca 1-45,text,true,,1630,1035,70,100,http://127.0.0.1:8000/login,4664,0,0
+1797708062686,3954,POST Login-1,200,OK,Baca 1-45,text,true,,19315,858,70,100,http://127.0.0.1:8000/dashboard,3939,0,0
+1797708056957,10196,POST Login,200,OK,Tulis 3-7,text,true,,32183,2751,10,100,http://127.0.0.1:8000/katalog,4466,0,0
+1797708056957,4528,POST Login-0,302,Found,Tulis 3-7,text,true,,1630,1037,10,100,http://127.0.0.1:8000/login,4466,0,0
+1797708061485,3102,POST Login-1,302,Found,Tulis 3-7,text,true,,1620,858,10,100,http://127.0.0.1:8000/dashboard,3065,0,0
+1797708064588,2566,POST Login-2,200,OK,Tulis 3-7,text,true,,28933,856,10,100,http://127.0.0.1:8000/katalog,2547,0,0
+1797708060782,6750,POST Login,200,OK,Baca 1-49,text,true,,20945,1893,70,100,http://127.0.0.1:8000/dashboard,3593,0,0
+1797708060782,3618,POST Login-0,302,Found,Baca 1-49,text,true,,1630,1035,70,100,http://127.0.0.1:8000/login,3593,0,0
+1797708064401,3131,POST Login-1,200,OK,Baca 1-49,text,true,,19315,858,70,100,http://127.0.0.1:8000/dashboard,3113,0,0
+1797708063356,2406,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,31974,870,20,100,null,0,2019,0
+1797708065374,2406,GET Report,200,OK,Laporan 2-11,text,true,,31974,870,20,100,http://127.0.0.1:8000/reports?month=2026-07,2390,0,0
+1797708012352,55713,GET Login,200,OK,Baca 1-52,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,55690,0,1
+1797708012454,56718,GET Login,200,OK,Baca 1-55,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,56696,0,1
+1797708019891,48334,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-36,,true,,21693,911,70,100,null,0,1475,0
+1797708021365,48334,GET Order Items,200,OK,Baca 1-36,text,true,,21693,911,70,100,http://127.0.0.1:8000/order-items?search=cdce65e5-3978-4154-bbdc-79706156b0ef&page=1,48313,0,0
+1797708056141,13621,POST Login,200,OK,Baca 1-48,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,3148,0,0
+1797708056141,3187,POST Login-0,302,Found,Baca 1-48,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,3148,0,0
+1797708059328,10434,POST Login-1,200,OK,Baca 1-48,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,10416,0,0
+1797708012945,58320,GET Login,200,OK,Tulis 3-9,text,true,,17626,124,10,100,http://127.0.0.1:8000/login,58296,0,2
+1797708063323,8060,POST Login,200,OK,Baca 1-47,text,true,,20945,1893,70,100,http://127.0.0.1:8000/dashboard,3993,0,0
+1797708063323,4037,POST Login-0,302,Found,Baca 1-47,text,true,,1630,1035,70,100,http://127.0.0.1:8000/login,3993,0,0
+1797708067360,4023,POST Login-1,200,OK,Baca 1-47,text,true,,19315,858,70,100,http://127.0.0.1:8000/dashboard,3986,0,0
+1797708013252,58478,GET Login,200,OK,Baca 1-54,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,58457,0,1
+1797708067018,5026,POST Login,200,OK,Baca 1-50,text,true,,21080,1887,70,100,http://127.0.0.1:8000/dashboard,3067,0,0
+1797708067018,3083,POST Login-0,302,Found,Baca 1-50,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,3067,0,0
+1797708070101,1943,POST Login-1,200,OK,Baca 1-50,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,1924,0,0
+1797708013376,58748,GET Login,200,OK,Baca 1-58,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,58723,0,2
+1797708013555,58670,GET Login,200,OK,Baca 1-57,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,58659,0,1
+1797708022135,48334,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-40,,true,,20838,911,70,100,null,0,2215,0
+1797708024349,48334,GET Order Items,200,OK,Baca 1-40,text,true,,20838,911,70,100,http://127.0.0.1:8000/order-items?search=ed976e16-a6b1-4e82-95ac-0a3d3fcc6c51&page=1,48322,0,0
+1797708019911,49873,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-28,,true,,21243,911,70,100,null,0,2947,0
+1797708022858,49873,GET Order Items,200,OK,Baca 1-28,text,true,,21243,911,70,100,http://127.0.0.1:8000/order-items?search=ab6a23b0-d866-4a74-a342-8a3792d6591d&page=1,49843,0,0
+1797708023723,46595,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-42,,true,,21254,911,70,100,null,0,2414,0
+1797708026136,46595,GET Order Items,200,OK,Baca 1-42,text,true,,21254,911,70,100,http://127.0.0.1:8000/order-items?search=7585c59f-c621-4537-b3d8-9d9ddc66932e&page=1,46576,0,0
+1797708013775,59113,GET Login,200,OK,Baca 1-59,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,59087,0,2
+1797708014649,58680,GET Login,200,OK,Laporan 2-17,text,true,,17626,124,20,100,http://127.0.0.1:8000/login,58672,0,1
+1797708065389,8009,POST Login,200,OK,Baca 1-51,text,true,,20945,1893,70,100,http://127.0.0.1:8000/dashboard,3938,0,0
+1797708065389,3963,POST Login-0,302,Found,Baca 1-51,text,true,,1630,1035,70,100,http://127.0.0.1:8000/login,3938,0,0
+1797708069352,4046,POST Login-1,200,OK,Baca 1-51,text,true,,19315,858,70,100,http://127.0.0.1:8000/dashboard,4026,0,0
+1797707997262,73923,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31713,870,20,100,null,0,2421,0
+1797707999683,73923,GET Report,200,OK,Laporan 2-2,text,true,,31713,870,20,100,http://127.0.0.1:8000/reports?month=2026-11,73906,0,0
+1797708067452,6311,POST Login,200,OK,Laporan 2-16,text,true,,21080,1887,20,100,http://127.0.0.1:8000/dashboard,3641,0,0
+1797708067452,3682,POST Login-0,302,Found,Laporan 2-16,text,true,,1630,1029,20,100,http://127.0.0.1:8000/login,3641,0,0
+1797708071135,2628,POST Login-1,200,OK,Laporan 2-16,text,true,,19450,858,20,100,http://127.0.0.1:8000/dashboard,2582,0,0
+1797708013869,60136,GET Login,200,OK,Baca 1-56,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,60119,0,2
+1797708016186,59120,GET Login,200,OK,Tulis 3-10,text,true,,17626,124,10,100,http://127.0.0.1:8000/login,59113,0,0
+1797708016477,58989,GET Login,200,OK,Baca 1-63,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,58975,0,2
+1797708015648,59844,GET Login,200,OK,Baca 1-61,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,59821,0,2
+1797708015141,60574,GET Login,200,OK,Laporan 2-18,text,true,,17626,124,20,100,http://127.0.0.1:8000/login,60548,0,2
+1797708017533,58440,GET Login,200,OK,Baca 1-64,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,58434,0,2
+1797708026967,47256,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-44,,true,,21249,911,70,100,null,0,1764,0
+1797708028730,47256,GET Order Items,200,OK,Baca 1-44,text,true,,21249,911,70,100,http://127.0.0.1:8000/order-items?search=7e76112f-060c-4f42-9328-15e9004f9559&page=1,47241,0,0
+1797708015019,60981,GET Login,200,OK,Baca 1-60,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,60954,0,1
+1797708016963,59139,GET Login,200,OK,Baca 1-65,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,59121,0,1
+1797708016244,59973,GET Login,200,OK,Laporan 2-19,text,true,,17626,124,20,100,http://127.0.0.1:8000/login,59955,0,1
+1797708015134,61111,GET Login,200,OK,Baca 1-62,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,61092,0,1
+1797708018023,58891,GET Login,200,OK,Baca 1-66,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,58866,0,1
+1797708019390,57848,GET Login,200,OK,Laporan 2-20,text,true,,17626,124,20,100,http://127.0.0.1:8000/login,57835,0,2
+1797708017853,59682,GET Login,200,OK,Baca 1-67,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,59667,0,2
+1797708018470,59067,GET Login,200,OK,Baca 1-69,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,59056,0,1
+1797708017844,59780,GET Login,200,OK,Baca 1-68,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,59755,0,1
+1797708020465,57263,GET Login,200,OK,Baca 1-70,text,true,,17626,124,70,100,http://127.0.0.1:8000/login,57242,0,2
+1797708052354,22834,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31641,870,20,100,null,0,2733,1
+1797708055086,22834,GET Report,200,OK,Laporan 2-1,text,true,,31641,870,20,100,http://127.0.0.1:8000/reports?month=2026-06,22825,0,1
+1797708043326,29474,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-2,,true,,62388,3847,10,100,null,0,5195,0
+1797708045835,2161,POST Tambah Keranjang,200,OK,Tulis 3-2,text,true,,30693,1970,10,100,http://127.0.0.1:8000/katalog,1050,0,0
+1797708045835,1065,POST Tambah Keranjang-0,302,Found,Tulis 3-2,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/69d74b09-c904-4b97-b54c-ab425aa2506c,1050,0,0
+1797708046901,1095,POST Tambah Keranjang-1,200,OK,Tulis 3-2,text,true,,29073,896,10,100,http://127.0.0.1:8000/katalog,1084,0,0
+1797708050681,27313,POST Checkout,200,OK,Tulis 3-2,text,true,,31695,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2135,0,0
+1797708050681,2145,POST Checkout-0,302,Found,Tulis 3-2,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2135,0,0
+1797708052827,25167,POST Checkout-1,200,OK,Tulis 3-2,text,true,,30050,861,10,100,http://127.0.0.1:8000/pesanan-saya,25142,0,1
+1797708052469,24366,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-4,,true,,31642,870,20,100,null,0,1324,1
+1797708053792,24366,GET Report,200,OK,Laporan 2-4,text,true,,31642,870,20,100,http://127.0.0.1:8000/reports?month=2026-04,24353,0,1
+1797708055912,20001,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-5,,true,,31984,870,20,100,null,0,2756,1
+1797708058667,20001,GET Report,200,OK,Laporan 2-5,text,true,,31984,870,20,100,http://127.0.0.1:8000/reports?month=2026-10,19985,0,1
+1797708059566,17613,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,31981,870,20,100,null,0,2109,2
+1797708061674,17613,GET Report,200,OK,Laporan 2-8,text,true,,31981,870,20,100,http://127.0.0.1:8000/reports?month=2026-08,17598,0,2
+1797708065121,13569,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-3,,true,,31641,870,20,100,null,0,1919,1
+1797708067040,13569,GET Report,200,OK,Laporan 2-3,text,true,,31641,870,20,100,http://127.0.0.1:8000/reports?month=2026-06,13549,0,1
+1797708077924,1481,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31975,870,20,100,null,0,1768,0
+1797708079690,1481,GET Report,200,OK,Laporan 2-1,text,true,,31975,870,20,100,http://127.0.0.1:8000/reports?month=2026-03,1470,0,0
+1797708023724,55936,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-13,,true,,26353,870,20,100,null,0,1588,0
+1797708025311,55936,GET Report,200,OK,Laporan 2-13,text,true,,26353,870,20,100,http://127.0.0.1:8000/reports?month=2026-12,55928,0,0
+1797708069247,12427,GET Katalog,200,OK,Tulis 3-7,text,true,,28934,856,10,100,http://127.0.0.1:8000/katalog,12394,0,2
+1797708078160,1799,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-4,,true,,30978,870,20,100,null,0,2278,0
+1797708080437,1799,GET Report,200,OK,Laporan 2-4,text,true,,30978,870,20,100,http://127.0.0.1:8000/reports?month=2026-02,1791,0,0
+1797708067783,12203,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,31972,870,20,100,null,0,2326,2
+1797708070108,12203,GET Report,200,OK,Laporan 2-11,text,true,,31972,870,20,100,http://127.0.0.1:8000/reports?month=2026-05,12186,0,2
+1797708056707,21557,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-6,,true,,62475,3847,10,100,null,0,4472,2
+1797708059352,4667,POST Tambah Keranjang,200,OK,Tulis 3-6,text,true,,30693,1970,10,100,http://127.0.0.1:8000/katalog,2254,0,0
+1797708059352,2276,POST Tambah Keranjang-0,302,Found,Tulis 3-6,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/f1f0e28e-ddc2-434c-afdc-8fcbc0826706,2254,0,0
+1797708061628,2391,POST Tambah Keranjang-1,200,OK,Tulis 3-6,text,true,,29073,896,10,100,http://127.0.0.1:8000/katalog,2370,0,0
+1797708065845,16890,POST Checkout,200,OK,Tulis 3-6,text,true,,31782,1877,10,100,http://127.0.0.1:8000/pesanan-saya,14375,0,2
+1797708065845,14401,POST Checkout-0,302,Found,Tulis 3-6,text,true,,1646,1016,10,100,http://127.0.0.1:8000/checkout,14375,0,2
+1797708080247,2488,POST Checkout-1,200,OK,Tulis 3-6,text,true,,30136,861,10,100,http://127.0.0.1:8000/pesanan-saya,2471,0,0
+1797708053813,25197,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-3,,true,,62378,3847,10,100,null,0,4111,0
+1797708055849,22425,POST Tambah Keranjang,200,OK,Tulis 3-3,text,true,,30691,1970,10,100,http://127.0.0.1:8000/katalog,1247,0,0
+1797708055849,1269,POST Tambah Keranjang-0,302,Found,Tulis 3-3,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/07c933ac-5660-42ee-9bd4-66ee99cc620b,1247,0,0
+1797708057118,21156,POST Tambah Keranjang-1,200,OK,Tulis 3-3,text,true,,29071,896,10,100,http://127.0.0.1:8000/katalog,21145,0,2
+1797708080349,2772,POST Checkout,200,OK,Tulis 3-3,text,true,,31687,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1415,0,0
+1797708080349,1421,POST Checkout-0,302,Found,Tulis 3-3,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1415,0,0
+1797708081771,1350,POST Checkout-1,200,OK,Tulis 3-3,text,true,,30042,861,10,100,http://127.0.0.1:8000/pesanan-saya,1334,0,0
+1797708079292,1323,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,26353,870,20,100,null,0,2524,0
+1797708081815,1323,GET Report,200,OK,Laporan 2-8,text,true,,26353,870,20,100,http://127.0.0.1:8000/reports?month=2026-12,1311,0,0
+1797708078671,2338,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-5,,true,,31978,870,20,100,null,0,2748,0
+1797708081419,2338,GET Report,200,OK,Laporan 2-5,text,true,,31978,870,20,100,http://127.0.0.1:8000/reports?month=2026-01,2331,0,0
+1797708042630,39956,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-12,,true,,31641,870,20,100,null,0,1837,0
+1797708044466,39956,GET Report,200,OK,Laporan 2-12,text,true,,31641,870,20,100,http://127.0.0.1:8000/reports?month=2026-04,39940,0,0
+1797708080611,1519,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-3,,true,,31713,870,20,100,null,0,2482,0
+1797708083093,1519,GET Report,200,OK,Laporan 2-3,text,true,,31713,870,20,100,http://127.0.0.1:8000/reports?month=2026-11,1497,0,0
+1797708049081,31939,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62362,3847,10,100,null,0,4101,0
+1797708050251,28153,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30689,1970,10,100,http://127.0.0.1:8000/katalog,2698,0,0
+1797708050251,2720,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/08b89e51-e916-4e60-b82f-e39f332efd56,2698,0,0
+1797708052971,25433,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29069,896,10,100,http://127.0.0.1:8000/katalog,25426,0,2
+1797708081334,3786,POST Checkout,200,OK,Tulis 3-1,text,true,,31673,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1971,0,0
+1797708081334,1987,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1971,0,0
+1797708083321,1799,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30028,861,10,100,http://127.0.0.1:8000/pesanan-saya,1781,0,0
+1797708082239,1616,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-4,,true,,31980,870,20,100,null,0,1343,0
+1797708083582,1616,GET Report,200,OK,Laporan 2-4,text,true,,31980,870,20,100,http://127.0.0.1:8000/reports?month=2026-08,1607,0,0
+1797708081173,1269,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31983,870,20,100,null,0,2885,0
+1797708084057,1269,GET Report,200,OK,Laporan 2-1,text,true,,31983,870,20,100,http://127.0.0.1:8000/reports?month=2026-10,1256,0,0
+1797707996972,87722,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-8,,true,,21681,911,70,100,null,0,1095,0
+1797707998068,87722,GET Order Items,200,OK,Baca 1-8,text,true,,21681,911,70,100,http://127.0.0.1:8000/order-items?search=0cbfb2c1-a5d3-4660-b555-ac1fa209db45&page=1,87708,0,0
+1797707996538,87891,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20407,911,70,100,null,0,1451,0
+1797707997989,87891,GET Order Items,200,OK,Baca 1-4,text,true,,20407,911,70,100,http://127.0.0.1:8000/order-items?search=2d384f5e-7bcb-4b87-8223-2cb5d8d7874c&page=1,87866,0,0
+1797707995094,89201,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,21132,911,70,100,null,0,1640,0
+1797707996734,89201,GET Order Items,200,OK,Baca 1-3,text,true,,21132,911,70,100,http://127.0.0.1:8000/order-items?search=bcd5d28b-0675-41aa-99d5-fd7417445fbd&page=1,89180,0,0
+1797708083140,1272,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,31640,870,20,100,null,0,2078,0
+1797708085217,1272,GET Report,200,OK,Laporan 2-8,text,true,,31640,870,20,100,http://127.0.0.1:8000/reports?month=2026-06,1268,0,0
+1797708082314,2291,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,31974,870,20,100,null,0,1915,0
+1797708084228,2291,GET Report,200,OK,Laporan 2-11,text,true,,31974,870,20,100,http://127.0.0.1:8000/reports?month=2026-07,2277,0,0
+1797708060717,22451,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-5,,true,,62427,3847,10,100,null,0,4554,2
+1797708062587,18703,POST Tambah Keranjang,200,OK,Tulis 3-5,text,true,,30685,1970,10,100,http://127.0.0.1:8000/katalog,17017,0,2
+1797708062587,17027,POST Tambah Keranjang-0,302,Found,Tulis 3-5,text,true,,1621,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/9da03b3e-7c37-4df0-9832-bd81e139ae0c,17017,0,2
+1797708079615,1675,POST Tambah Keranjang-1,200,OK,Tulis 3-5,text,true,,29064,896,10,100,http://127.0.0.1:8000/katalog,1656,0,0
+1797708083974,3748,POST Checkout,200,OK,Tulis 3-5,text,true,,31742,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1932,0,0
+1797708083974,1953,POST Checkout-0,302,Found,Tulis 3-5,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1932,0,0
+1797708085927,1795,POST Checkout-1,200,OK,Tulis 3-5,text,true,,30097,861,10,100,http://127.0.0.1:8000/pesanan-saya,1774,0,0
+1797708083759,1981,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-5,,true,,31971,870,20,100,null,0,2085,0
+1797708085843,1981,GET Report,200,OK,Laporan 2-5,text,true,,31971,870,20,100,http://127.0.0.1:8000/reports?month=2026-05,1965,0,0
+1797707996625,89624,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21553,911,70,100,null,0,1839,0
+1797707998464,89624,GET Order Items,200,OK,Baca 1-5,text,true,,21553,911,70,100,http://127.0.0.1:8000/order-items?search=53e7ae9c-0d64-4cca-bfea-92bde53880e0&page=1,89619,0,0
+1797708001854,84360,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-10,,true,,19996,911,70,100,null,0,1890,0
+1797708003742,84360,GET Order Items,200,OK,Baca 1-10,text,true,,19996,911,70,100,http://127.0.0.1:8000/order-items?search=34b94709-9747-4fc2-80bf-a1cefbfc000f&page=1,84340,0,0
+1797707998291,87797,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-9,,true,,20725,911,70,100,null,0,2031,0
+1797708000321,87797,GET Order Items,200,OK,Baca 1-9,text,true,,20725,911,70,100,http://127.0.0.1:8000/order-items?search=278ad3da-dc07-44ba-bd76-dc2fb40cf7a5&page=1,87788,0,0
+1797707996501,90450,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21685,911,70,100,null,0,1196,0
+1797707997696,90450,GET Order Items,200,OK,Baca 1-6,text,true,,21685,911,70,100,http://127.0.0.1:8000/order-items?search=6fb764ee-9249-40fa-b411-0c49ffc2fd62&page=1,90420,0,0
+1797707995432,91025,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21134,911,70,100,null,0,1752,0
+1797707997184,91025,GET Order Items,200,OK,Baca 1-1,text,true,,21134,911,70,100,http://127.0.0.1:8000/order-items?search=d2f6f514-719a-49a0-bea9-f2bd15dacb06&page=1,90990,0,0
+1797707997258,89616,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21267,911,70,100,null,0,1354,0
+1797707998612,89616,GET Order Items,200,OK,Baca 1-2,text,true,,21267,911,70,100,http://127.0.0.1:8000/order-items?search=02b727d1-87ac-4187-91ba-500ba217a227&page=1,89581,0,0
+1797708086493,1174,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,26353,870,20,100,null,0,1055,0
+1797708087547,1174,GET Report,200,OK,Laporan 2-8,text,true,,26353,870,20,100,http://127.0.0.1:8000/reports?month=2026-12,1167,0,0
+1797708085328,1156,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31978,870,20,100,null,0,2399,0
+1797708087726,1156,GET Report,200,OK,Laporan 2-1,text,true,,31978,870,20,100,http://127.0.0.1:8000/reports?month=2026-01,1145,0,0
+1797708084614,1994,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-3,,true,,31975,870,20,100,null,0,2358,0
+1797708086972,1994,GET Report,200,OK,Laporan 2-3,text,true,,31975,870,20,100,http://127.0.0.1:8000/reports?month=2026-03,1981,0,0
+1797708059627,25837,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-4,,true,,66397,3847,10,100,null,0,3529,2
+1797708061433,20955,POST Tambah Keranjang,200,OK,Tulis 3-4,text,true,,30698,1970,10,100,http://127.0.0.1:8000/katalog,18312,0,2
+1797708061433,18348,POST Tambah Keranjang-0,302,Found,Tulis 3-4,text,true,,1621,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/d22e367a-cc08-44db-a251-fecdcd585c60,18312,0,2
+1797708079783,2605,POST Tambah Keranjang-1,200,OK,Tulis 3-4,text,true,,29077,896,10,100,http://127.0.0.1:8000/katalog,2573,0,0
+1797708084112,4882,POST Checkout,200,OK,Tulis 3-4,text,true,,35699,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2522,0,0
+1797708084112,2529,POST Checkout-0,302,Found,Tulis 3-4,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2522,0,0
+1797708086642,2352,POST Checkout-1,200,OK,Tulis 3-4,text,true,,34054,861,10,100,http://127.0.0.1:8000/pesanan-saya,2335,0,0
+1797708085200,1925,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-4,,true,,30978,870,20,100,null,0,2013,0
+1797708087213,1925,GET Report,200,OK,Laporan 2-4,text,true,,30978,870,20,100,http://127.0.0.1:8000/reports?month=2026-02,1914,0,0
+1797708065256,23907,POST Login,200,OK,Tulis 3-8,text,true,,32184,2751,10,100,http://127.0.0.1:8000/katalog,3635,0,0
+1797708065256,3685,POST Login-0,302,Found,Tulis 3-8,text,true,,1630,1037,10,100,http://127.0.0.1:8000/login,3635,0,0
+1797708068942,2684,POST Login-1,302,Found,Tulis 3-8,text,true,,1620,858,10,100,http://127.0.0.1:8000/dashboard,2665,0,0
+1797708071626,17537,POST Login-2,200,OK,Tulis 3-8,text,true,,28934,856,10,100,http://127.0.0.1:8000/katalog,17512,0,2
+1797708069016,20228,POST Login,200,OK,Baca 1-53,text,true,,20946,1893,70,100,http://127.0.0.1:8000/dashboard,4363,0,0
+1797708069016,4391,POST Login-0,302,Found,Baca 1-53,text,true,,1630,1035,70,100,http://127.0.0.1:8000/login,4363,0,0
+1797708073408,15836,POST Login-1,200,OK,Baca 1-53,text,true,,19316,858,70,100,http://127.0.0.1:8000/dashboard,15828,0,2
+1797708086522,2074,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,31713,870,20,100,null,0,1564,0
+1797708088085,2074,GET Report,200,OK,Laporan 2-11,text,true,,31713,870,20,100,http://127.0.0.1:8000/reports?month=2026-11,2053,0,0
+1797707997453,90493,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21563,911,70,100,null,0,2451,0
+1797707999905,90493,GET Order Items,200,OK,Baca 1-7,text,true,,21563,911,70,100,http://127.0.0.1:8000/order-items?search=9d5c24db-7244-4887-8136-3992fc8e6329&page=1,90480,0,0
+1797708000470,88118,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-14,,true,,20431,911,70,100,null,0,1840,0
+1797708002309,88118,GET Order Items,200,OK,Baca 1-14,text,true,,20431,911,70,100,http://127.0.0.1:8000/order-items?search=a76dbeb0-ad89-4d37-83d0-7ed836ed0b9f&page=1,88103,0,0
+1797708000799,88425,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-16,,true,,20428,911,70,100,null,0,1234,0
+1797708002032,88425,GET Order Items,200,OK,Baca 1-16,text,true,,20428,911,70,100,http://127.0.0.1:8000/order-items?search=d5ea4ed6-b8ae-4176-a8c8-058f41453711&page=1,88414,0,0
+1797708077996,9214,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-2,,true,,62386,3847,10,100,null,0,4024,0
+1797708079682,4691,POST Tambah Keranjang,200,OK,Tulis 3-2,text,true,,30688,1970,10,100,http://127.0.0.1:8000/katalog,2516,0,0
+1797708079682,2532,POST Tambah Keranjang-0,302,Found,Tulis 3-2,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/9ab85fed-0268-419f-a827-dc587ebe24e3,2516,0,0
+1797708082214,2159,POST Tambah Keranjang-1,200,OK,Tulis 3-2,text,true,,29068,896,10,100,http://127.0.0.1:8000/katalog,2137,0,0
+1797708086710,4523,POST Checkout,200,OK,Tulis 3-2,text,true,,31698,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2289,0,0
+1797708086710,2313,POST Checkout-0,302,Found,Tulis 3-2,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2289,0,0
+1797708089023,2210,POST Checkout-1,200,OK,Tulis 3-2,text,true,,30053,861,10,100,http://127.0.0.1:8000/pesanan-saya,2191,0,0
+1797708006601,83077,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-19,,true,,20721,911,70,100,null,0,1818,0
+1797708008418,83077,GET Order Items,200,OK,Baca 1-19,text,true,,20721,911,70,100,http://127.0.0.1:8000/order-items?search=7a0cec9c-3e16-4e42-8bf8-84f23f5e11de&page=1,83064,0,0
+1797708004991,85281,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-15,,true,,20298,911,70,100,null,0,1230,0
+1797708006220,85281,GET Order Items,200,OK,Baca 1-15,text,true,,20298,911,70,100,http://127.0.0.1:8000/order-items?search=d2b530f4-22b3-46f0-9389-c3b8909e2d4f&page=1,85269,0,0
+1797708005917,83158,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-21,,true,,20711,911,70,100,null,0,2496,0
+1797708008412,83158,GET Order Items,200,OK,Baca 1-21,text,true,,20711,911,70,100,http://127.0.0.1:8000/order-items?search=ebadf5e4-22fc-4a78-ba3b-856d09496f1b&page=1,83146,0,0
+1797708088724,1126,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,31650,870,20,100,null,0,2241,0
+1797708090965,1126,GET Report,200,OK,Laporan 2-8,text,true,,31650,870,20,100,http://127.0.0.1:8000/reports?month=2026-09,1119,0,0
+1797708083122,5113,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-3,,true,,62374,3847,10,100,null,0,3994,0
+1797708085113,2514,POST Tambah Keranjang,200,OK,Tulis 3-3,text,true,,30689,1970,10,100,http://127.0.0.1:8000/katalog,1186,0,0
+1797708085113,1196,POST Tambah Keranjang-0,302,Found,Tulis 3-3,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/61c1b9ee-c0c8-49eb-944d-23c4dcf8c1c1,1186,0,0
+1797708086309,1318,POST Tambah Keranjang-1,200,OK,Tulis 3-3,text,true,,29069,896,10,100,http://127.0.0.1:8000/katalog,1304,0,0
+1797708089629,2599,POST Checkout,200,OK,Tulis 3-3,text,true,,31685,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1420,0,0
+1797708089629,1436,POST Checkout-0,302,Found,Tulis 3-3,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1420,0,0
+1797708091065,1163,POST Checkout-1,200,OK,Tulis 3-3,text,true,,30040,861,10,100,http://127.0.0.1:8000/pesanan-saya,1157,0,0
+1797708088884,974,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31980,870,20,100,null,0,2447,0
+1797708091331,974,GET Report,200,OK,Laporan 2-1,text,true,,31980,870,20,100,http://127.0.0.1:8000/reports?month=2026-08,966,0,0
+1797708087826,2447,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-5,,true,,31983,870,20,100,null,0,2521,0
+1797708090346,2447,GET Report,200,OK,Laporan 2-5,text,true,,31983,870,20,100,http://127.0.0.1:8000/reports?month=2026-10,2427,0,0
+1797708088968,1840,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-3,,true,,31974,870,20,100,null,0,2549,0
+1797708091517,1840,GET Report,200,OK,Laporan 2-3,text,true,,31974,870,20,100,http://127.0.0.1:8000/reports?month=2026-07,1815,0,0
+1797708089140,2104,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-4,,true,,31640,870,20,100,null,0,2307,0
+1797708091447,2104,GET Report,200,OK,Laporan 2-4,text,true,,31640,870,20,100,http://127.0.0.1:8000/reports?month=2026-06,2086,0,0
+1797708091867,2673,GET Katalog,200,OK,Tulis 3-8,text,true,,28933,856,10,100,http://127.0.0.1:8000/katalog,2649,0,0
+1797708092307,1080,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31975,870,20,100,null,0,1400,0
+1797708093706,1080,GET Report,200,OK,Laporan 2-1,text,true,,31975,870,20,100,http://127.0.0.1:8000/reports?month=2026-03,1070,0,0
+1797707999627,92416,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-11,,true,,21982,911,70,100,null,0,2889,0
+1797708002515,92416,GET Order Items,200,OK,Baca 1-11,text,true,,21982,911,70,100,http://127.0.0.1:8000/order-items?search=a0560ee2-6d92-48d3-8cdf-ebff35215a1d&page=1,92398,0,0
+1797708071120,23827,POST Login,200,OK,Baca 1-55,text,true,,20946,1893,70,100,http://127.0.0.1:8000/dashboard,3828,0,0
+1797708071120,3856,POST Login-0,302,Found,Baca 1-55,text,true,,1630,1035,70,100,http://127.0.0.1:8000/login,3828,0,0
+1797708074977,19970,POST Login-1,200,OK,Baca 1-55,text,true,,19316,858,70,100,http://127.0.0.1:8000/dashboard,19951,0,2
+1797708081674,9573,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-7,,true,,70649,3847,10,100,null,0,3882,0
+1797708084105,4436,POST Tambah Keranjang,200,OK,Tulis 3-7,text,true,,30694,1970,10,100,http://127.0.0.1:8000/katalog,2153,0,0
+1797708084105,2171,POST Tambah Keranjang-0,302,Found,Tulis 3-7,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/43655917-dc68-45c4-97cc-ffa8201e2e4d,2153,0,0
+1797708086276,2265,POST Tambah Keranjang-1,200,OK,Tulis 3-7,text,true,,29074,896,10,100,http://127.0.0.1:8000/katalog,2239,0,0
+1797708089991,5137,POST Checkout,200,OK,Tulis 3-7,text,true,,39955,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2251,0,0
+1797708089991,2278,POST Checkout-0,302,Found,Tulis 3-7,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2251,0,0
+1797708092270,2858,POST Checkout-1,200,OK,Tulis 3-7,text,true,,38310,861,10,100,http://127.0.0.1:8000/pesanan-saya,2837,0,0
+1797708092093,1117,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,31641,870,20,100,null,0,2426,0
+1797708094519,1117,GET Report,200,OK,Laporan 2-8,text,true,,31641,870,20,100,http://127.0.0.1:8000/reports?month=2026-04,1104,0,0
+1797708073609,19939,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31642,870,20,100,null,0,2114,1
+1797708075722,19939,GET Report,200,OK,Laporan 2-2,text,true,,31642,870,20,100,http://127.0.0.1:8000/reports?month=2026-04,19905,0,1
+1797708085121,7584,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62360,3847,10,100,null,0,2958,0
+1797708086214,3419,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30690,1970,10,100,http://127.0.0.1:8000/katalog,1661,0,0
+1797708086214,1671,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/2d1124c0-0968-4aed-87e4-32d7bf9d499c,1661,0,0
+1797708087886,1747,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29070,896,10,100,http://127.0.0.1:8000/katalog,1728,0,0
+1797708091498,4165,POST Checkout,200,OK,Tulis 3-1,text,true,,31670,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2314,0,0
+1797708091498,2325,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2314,0,0
+1797708093823,1840,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30025,861,10,100,http://127.0.0.1:8000/pesanan-saya,1824,0,0
+1797708092795,1646,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-5,,true,,30978,870,20,100,null,0,1535,0
+1797708094329,1646,GET Report,200,OK,Laporan 2-5,text,true,,30978,870,20,100,http://127.0.0.1:8000/reports?month=2026-02,1628,0,0
+1797708090181,2941,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,31971,870,20,100,null,0,2874,0
+1797708093055,2941,GET Report,200,OK,Laporan 2-11,text,true,,31971,870,20,100,http://127.0.0.1:8000/reports?month=2026-05,2927,0,0
+1797708082736,8714,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-6,,true,,62461,3847,10,100,null,0,4746,0
+1797708084807,3762,POST Tambah Keranjang,200,OK,Tulis 3-6,text,true,,30685,1970,10,100,http://127.0.0.1:8000/katalog,1754,0,0
+1797708084807,1773,POST Tambah Keranjang-0,302,Found,Tulis 3-6,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/6f4570f0-610d-40df-bdd3-549a8332509a,1754,0,0
+1797708086580,1989,POST Tambah Keranjang-1,200,OK,Tulis 3-6,text,true,,29065,896,10,100,http://127.0.0.1:8000/katalog,1974,0,0
+1797708091243,4952,POST Checkout,200,OK,Tulis 3-6,text,true,,31776,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2765,0,0
+1797708091243,2783,POST Checkout-0,302,Found,Tulis 3-6,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2765,0,0
+1797708094027,2168,POST Checkout-1,200,OK,Tulis 3-6,text,true,,30131,861,10,100,http://127.0.0.1:8000/pesanan-saya,2152,0,0
+1797708093359,1639,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-3,,true,,31978,870,20,100,null,0,1589,0
+1797708094948,1639,GET Report,200,OK,Laporan 2-3,text,true,,31978,870,20,100,http://127.0.0.1:8000/reports?month=2026-01,1630,0,0
+1797708093554,1378,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-4,,true,,26353,870,20,100,null,0,1733,0
+1797708095286,1378,GET Report,200,OK,Laporan 2-4,text,true,,26353,870,20,100,http://127.0.0.1:8000/reports?month=2026-12,1370,0,0
+1797708073979,22876,POST Login,200,OK,Baca 1-57,text,true,,20946,1893,70,100,http://127.0.0.1:8000/dashboard,18774,0,1
+1797708073979,18800,POST Login-0,302,Found,Baca 1-57,text,true,,1631,1035,70,100,http://127.0.0.1:8000/login,18774,0,1
+1797708092778,4077,POST Login-1,200,OK,Baca 1-57,text,true,,19315,858,70,100,http://127.0.0.1:8000/dashboard,4061,0,0
+1797708066947,30117,POST Login,200,OK,Laporan 2-15,text,true,,21081,1887,20,100,http://127.0.0.1:8000/dashboard,4238,0,0
+1797708066947,4272,POST Login-0,302,Found,Laporan 2-15,text,true,,1630,1029,20,100,http://127.0.0.1:8000/login,4238,0,0
+1797708071219,25845,POST Login-1,200,OK,Laporan 2-15,text,true,,19451,858,20,100,http://127.0.0.1:8000/dashboard,25821,0,1
+1797708095638,1124,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,31983,870,20,100,null,0,1010,0
+1797708096648,1124,GET Report,200,OK,Laporan 2-8,text,true,,31983,870,20,100,http://127.0.0.1:8000/reports?month=2026-10,1118,0,0
+1797708094788,1112,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31713,870,20,100,null,0,2844,0
+1797708097631,1112,GET Report,200,OK,Laporan 2-1,text,true,,31713,870,20,100,http://127.0.0.1:8000/reports?month=2026-11,1096,0,0
+1797708095977,1637,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-5,,true,,31980,870,20,100,null,0,1192,0
+1797708097169,1637,GET Report,200,OK,Laporan 2-5,text,true,,31980,870,20,100,http://127.0.0.1:8000/reports?month=2026-08,1630,0,0
+1797708069599,29367,POST Login,200,OK,Baca 1-52,text,true,,21081,1887,70,100,http://127.0.0.1:8000/dashboard,4083,0,0
+1797708069599,4102,POST Login-0,302,Found,Baca 1-52,text,true,,1630,1029,70,100,http://127.0.0.1:8000/login,4083,0,0
+1797708073703,25263,POST Login-1,200,OK,Baca 1-52,text,true,,19451,858,70,100,http://127.0.0.1:8000/dashboard,25254,0,1
+1797708095663,1914,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31650,870,20,100,null,0,1792,0
+1797708097454,1914,GET Report,200,OK,Laporan 2-2,text,true,,31650,870,20,100,http://127.0.0.1:8000/reports?month=2026-09,1887,0,0
+1797708096589,1678,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-3,,true,,31640,870,20,100,null,0,1222,0
+1797708097811,1678,GET Report,200,OK,Laporan 2-3,text,true,,31640,870,20,100,http://127.0.0.1:8000/reports?month=2026-06,1664,0,0
+1797708075438,25262,POST Login,200,OK,Baca 1-59,text,true,,20946,1893,70,100,http://127.0.0.1:8000/dashboard,21803,0,1
+1797708075438,21822,POST Login-0,302,Found,Baca 1-59,text,true,,1631,1035,70,100,http://127.0.0.1:8000/login,21803,0,1
+1797708097259,3441,POST Login-1,200,OK,Baca 1-59,text,true,,19315,858,70,100,http://127.0.0.1:8000/dashboard,3409,0,0
+1797708087723,8522,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-5,,true,,62437,3847,10,100,null,0,4668,0
+1797708089525,4098,POST Tambah Keranjang,200,OK,Tulis 3-5,text,true,,30691,1970,10,100,http://127.0.0.1:8000/katalog,1705,0,0
+1797708089525,1727,POST Tambah Keranjang-0,302,Found,Tulis 3-5,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/19149aee-196c-42e4-8f0a-108eff078efa,1705,0,0
+1797708091253,2370,POST Tambah Keranjang-1,200,OK,Tulis 3-5,text,true,,29071,896,10,100,http://127.0.0.1:8000/katalog,2353,0,0
+1797708096488,4424,POST Checkout,200,OK,Tulis 3-5,text,true,,31746,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1834,0,0
+1797708096488,1857,POST Checkout-0,302,Found,Tulis 3-5,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1834,0,0
+1797708098346,2566,POST Checkout-1,200,OK,Tulis 3-5,text,true,,30101,861,10,100,http://127.0.0.1:8000/pesanan-saya,2544,0,0
+1797708096666,1961,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-4,,true,,31971,870,20,100,null,0,2439,0
+1797708099104,1961,GET Report,200,OK,Laporan 2-4,text,true,,31971,870,20,100,http://127.0.0.1:8000/reports?month=2026-05,1913,0,0
+1797708095998,2319,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,31974,870,20,100,null,0,2778,0
+1797708098776,2319,GET Report,200,OK,Laporan 2-11,text,true,,31974,870,20,100,http://127.0.0.1:8000/reports?month=2026-07,2291,0,0
+1797708073724,27387,POST Login,200,OK,Baca 1-54,text,true,,21081,1887,70,100,http://127.0.0.1:8000/dashboard,17353,0,1
+1797708073724,17386,POST Login-0,302,Found,Baca 1-54,text,true,,1631,1029,70,100,http://127.0.0.1:8000/login,17353,0,1
+1797708091110,10001,POST Login-1,200,OK,Baca 1-54,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,9990,0,0
+1797708092230,4528,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-3,,true,,62382,3847,10,100,null,0,4505,0
+1797708094028,2072,POST Tambah Keranjang,200,OK,Tulis 3-3,text,true,,30691,1970,10,100,http://127.0.0.1:8000/katalog,1028,0,0
+1797708094028,1034,POST Tambah Keranjang-0,302,Found,Tulis 3-3,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/c3099a78-6b97-4c47-b388-19ffaeb1bcae,1028,0,0
+1797708095063,1037,POST Tambah Keranjang-1,200,OK,Tulis 3-3,text,true,,29071,896,10,100,http://127.0.0.1:8000/katalog,1027,0,0
+1797708098807,2456,POST Checkout,200,OK,Tulis 3-3,text,true,,31691,1877,10,100,http://127.0.0.1:8000/pesanan-saya,1177,0,0
+1797708098807,1196,POST Checkout-0,302,Found,Tulis 3-3,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,1177,0,0
+1797708100004,1259,POST Checkout-1,200,OK,Tulis 3-3,text,true,,30046,861,10,100,http://127.0.0.1:8000/pesanan-saya,1251,0,0
+1797708097774,1179,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,31641,870,20,100,null,0,2434,0
+1797708100208,1179,GET Report,200,OK,Laporan 2-8,text,true,,31641,870,20,100,http://127.0.0.1:8000/reports?month=2026-04,1173,0,0
+1797708097065,2336,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-15,,true,,31983,870,20,100,null,0,2214,0
+1797708099278,2336,GET Report,200,OK,Laporan 2-15,text,true,,31983,870,20,100,http://127.0.0.1:8000/reports?month=2026-10,2321,0,0
+1797708098808,1787,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-5,,true,,30978,870,20,100,null,0,1830,0
+1797708100638,1787,GET Report,200,OK,Laporan 2-5,text,true,,30978,870,20,100,http://127.0.0.1:8000/reports?month=2026-02,1769,0,0
+1797708098745,1058,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31975,870,20,100,null,0,2713,0
+1797708101458,1058,GET Report,200,OK,Laporan 2-1,text,true,,31975,870,20,100,http://127.0.0.1:8000/reports?month=2026-03,1051,0,0
+1797708075362,27267,POST Login,200,OK,Baca 1-56,text,true,,21081,1887,70,100,http://127.0.0.1:8000/dashboard,18286,0,1
+1797708075362,18296,POST Login-0,302,Found,Baca 1-56,text,true,,1631,1029,70,100,http://127.0.0.1:8000/login,18286,0,1
+1797708093657,8972,POST Login-1,200,OK,Baca 1-56,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,8965,0,0
+1797708074360,28349,POST Login,200,OK,Baca 1-58,text,true,,21081,1887,70,100,http://127.0.0.1:8000/dashboard,19261,0,2
+1797708074360,19296,POST Login-0,302,Found,Baca 1-58,text,true,,1631,1029,70,100,http://127.0.0.1:8000/login,19261,0,2
+1797708093655,9054,POST Login-1,200,OK,Baca 1-58,text,true,,19450,858,70,100,http://127.0.0.1:8000/dashboard,9015,0,0
+1797708088995,9990,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-4,,true,,66067,3847,10,100,null,0,3761,0
+1797708091190,4673,POST Tambah Keranjang,200,OK,Tulis 3-4,text,true,,30695,1970,10,100,http://127.0.0.1:8000/katalog,1757,0,0
+1797708091190,1775,POST Tambah Keranjang-0,302,Found,Tulis 3-4,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/17aeae3d-dc8f-4feb-b452-1b57d2d45d86,1757,0,0
+1797708092965,2898,POST Tambah Keranjang-1,200,OK,Tulis 3-4,text,true,,29075,896,10,100,http://127.0.0.1:8000/katalog,2872,0,0
+1797708097428,5317,POST Checkout,200,OK,Tulis 3-4,text,true,,35372,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2548,0,0
+1797708097428,2598,POST Checkout-0,302,Found,Tulis 3-4,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2548,0,0
+1797708100027,2718,POST Checkout-1,200,OK,Tulis 3-4,text,true,,33727,861,10,100,http://127.0.0.1:8000/pesanan-saya,2696,0,0
+1797708099370,1591,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31978,870,20,100,null,0,1968,0
+1797708101337,1591,GET Report,200,OK,Laporan 2-2,text,true,,31978,870,20,100,http://127.0.0.1:8000/reports?month=2026-01,1579,0,0
+1797708099492,1567,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-3,,true,,26353,870,20,100,null,0,2232,0
+1797708101723,1567,GET Report,200,OK,Laporan 2-3,text,true,,26353,870,20,100,http://127.0.0.1:8000/reports?month=2026-12,1540,0,0
+1797708101389,1102,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,31650,870,20,100,null,0,1269,0
+1797708102657,1102,GET Report,200,OK,Laporan 2-8,text,true,,31650,870,20,100,http://127.0.0.1:8000/reports?month=2026-09,1095,0,0
+1797708101067,1561,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-4,,true,,31713,870,20,100,null,0,2527,0
+1797708103594,1561,GET Report,200,OK,Laporan 2-4,text,true,,31713,870,20,100,http://127.0.0.1:8000/reports?month=2026-11,1537,0,0
+1797708001149,101650,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-12,,true,,20416,911,70,100,null,0,2407,0
+1797708003554,101650,GET Order Items,200,OK,Baca 1-12,text,true,,20416,911,70,100,http://127.0.0.1:8000/order-items?search=00570288-09da-4b67-93c9-62f7467fb12e&page=1,101640,0,0
+1797708006385,97803,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-20,,true,,20863,911,70,100,null,0,1039,0
+1797708007423,97803,GET Order Items,200,OK,Baca 1-20,text,true,,20863,911,70,100,http://127.0.0.1:8000/order-items?search=2904b7a2-02cb-464e-8b1d-cffc26eb9ea7&page=1,97792,0,0
+1797708004124,98309,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-18,,true,,20866,911,70,100,null,0,2801,0
+1797708006925,98309,GET Order Items,200,OK,Baca 1-18,text,true,,20866,911,70,100,http://127.0.0.1:8000/order-items?search=0d252a34-5dc8-4c1d-b9d4-e5f5a3eb685e&page=1,98297,0,0
+1797708005288,97658,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-22,,true,,21255,911,70,100,null,0,2294,0
+1797708007582,97658,GET Order Items,200,OK,Baca 1-22,text,true,,21255,911,70,100,http://127.0.0.1:8000/order-items?search=f2f9704d-5be9-46a3-94fc-c89783851ccc&page=1,97640,0,0
+1797708001900,100625,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-17,,true,,21988,911,70,100,null,0,2727,0
+1797708004626,100625,GET Order Items,200,OK,Baca 1-17,text,true,,21988,911,70,100,http://127.0.0.1:8000/order-items?search=709da001-c445-4693-a1f9-eb71c819fd05&page=1,100596,0,0
+1797708101097,2309,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-11,,true,,31983,870,20,100,null,0,1997,0
+1797708103093,2309,GET Report,200,OK,Laporan 2-11,text,true,,31983,870,20,100,http://127.0.0.1:8000/reports?month=2026-10,2299,0,0
+1797708091234,10621,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-2,,true,,62383,3847,10,100,null,0,3818,0
+1797708092939,4919,POST Tambah Keranjang,200,OK,Tulis 3-2,text,true,,30690,1970,10,100,http://127.0.0.1:8000/katalog,2715,0,0
+1797708092939,2737,POST Tambah Keranjang-0,302,Found,Tulis 3-2,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/09c0bfe9-5e8d-4e07-8090-ae59c8b3bf3c,2715,0,0
+1797708095677,2181,POST Tambah Keranjang-1,200,OK,Tulis 3-2,text,true,,29070,896,10,100,http://127.0.0.1:8000/katalog,2151,0,0
+1797708099971,5702,POST Checkout,200,OK,Tulis 3-2,text,true,,31693,1877,10,100,http://127.0.0.1:8000/pesanan-saya,2334,0,0
+1797708099971,2357,POST Checkout-0,302,Found,Tulis 3-2,text,true,,1645,1016,10,100,http://127.0.0.1:8000/checkout,2334,0,0
+1797708102328,3345,POST Checkout-1,200,OK,Tulis 3-2,text,true,,30048,861,10,100,http://127.0.0.1:8000/pesanan-saya,3326,0,0
+1797708102518,1144,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31640,870,20,100,null,0,2620,0
+1797708105138,1144,GET Report,200,OK,Laporan 2-1,text,true,,31640,870,20,100,http://127.0.0.1:8000/reports?month=2026-06,1132,0,0
+1797708106285,0,Laporan Bulanan,,,Laporan 2-1,,true,,0,0,20,100,null,0,0,0
+1797708102930,1803,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31971,870,19,99,null,0,1758,0
+1797708104687,1803,GET Report,200,OK,Laporan 2-2,text,true,,31971,870,19,99,http://127.0.0.1:8000/reports?month=2026-05,1790,0,0
+1797708106493,0,Laporan Bulanan,,,Laporan 2-2,,true,,0,0,19,99,null,0,0,0
+1797708101617,2396,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-15,,true,,31980,870,18,98,null,0,2578,0
+1797708104195,2396,GET Report,200,OK,Laporan 2-15,text,true,,31980,870,18,98,http://127.0.0.1:8000/reports?month=2026-08,2364,0,0
+1797708106593,0,Laporan Bulanan,,,Laporan 2-15,,true,,0,0,18,98,null,0,0,0
+1797708094541,9572,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-8,,true,,68231,3847,10,97,null,0,2621,0
+1797708095645,4429,POST Tambah Keranjang,200,OK,Tulis 3-8,text,true,,30693,1970,10,100,http://127.0.0.1:8000/katalog,2092,0,0
+1797708095645,2110,POST Tambah Keranjang-0,302,Found,Tulis 3-8,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/400d96b5-dd98-48dd-a29b-63c8be88e93c,2092,0,0
+1797708097756,2318,POST Tambah Keranjang-1,200,OK,Tulis 3-8,text,true,,29073,896,10,100,http://127.0.0.1:8000/katalog,2288,0,0
+1797708101590,5143,POST Checkout,200,OK,Tulis 3-8,text,true,,37538,1877,10,97,http://127.0.0.1:8000/pesanan-saya,2251,0,0
+1797708101590,2285,POST Checkout-0,302,Found,Tulis 3-8,text,true,,1645,1016,10,97,http://127.0.0.1:8000/checkout,2251,0,0
+1797708103875,2858,POST Checkout-1,200,OK,Tulis 3-8,text,true,,35893,861,10,97,http://127.0.0.1:8000/pesanan-saya,2849,0,0
+1797708106734,0,Checkout,,,Tulis 3-8,,true,,0,0,10,97,null,0,0,0
+1797708004009,101527,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-13,,true,,21155,911,70,96,null,0,1221,0
+1797708005230,101527,GET Order Items,200,OK,Baca 1-13,text,true,,21155,911,70,96,http://127.0.0.1:8000/order-items?search=29495bdb-6aa0-44e6-a0e3-acb17ec31d74&page=1,101516,0,0
+1797708106757,0,Cari Order Items,,,Baca 1-13,,true,,0,0,70,96,null,0,0,0
+1797708102427,1786,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-5,,true,,31974,870,17,95,null,0,2825,0
+1797708105252,1786,GET Report,200,OK,Laporan 2-5,text,true,,31974,870,17,95,http://127.0.0.1:8000/reports?month=2026-07,1768,0,0
+1797708107039,0,Laporan Bulanan,,,Laporan 2-5,,true,,0,0,17,95,null,0,0,0
+1797708103761,1769,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-8,,true,,31975,870,16,94,null,0,2086,0
+1797708105846,1769,GET Report,200,OK,Laporan 2-8,text,true,,31975,870,16,94,http://127.0.0.1:8000/reports?month=2026-03,1742,0,0
+1797708107617,0,Laporan Bulanan,,,Laporan 2-8,,true,,0,0,16,94,null,0,0,0
+1797708103292,5005,Laporan Bulanan,200,,Laporan 2-3,,true,,31641,870,15,93,null,0,0,0
+1797708106131,2166,GET Report,200,OK,Laporan 2-3,text,true,,31641,870,15,93,http://127.0.0.1:8000/reports?month=2026-04,2145,0,0
+1797708096196,12167,Checkout,200,,Tulis 3-6,,true,,62463,3847,9,92,null,0,0,0
+1797708098805,3794,POST Tambah Keranjang,200,OK,Tulis 3-6,text,true,,30693,1970,10,100,http://127.0.0.1:8000/katalog,1561,0,0
+1797708098805,1585,POST Tambah Keranjang-0,302,Found,Tulis 3-6,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/69d74b09-c904-4b97-b54c-ab425aa2506c,1561,0,0
+1797708100391,2208,POST Tambah Keranjang-1,200,OK,Tulis 3-6,text,true,,29073,896,10,100,http://127.0.0.1:8000/katalog,2199,0,0
+1797708104126,4237,POST Checkout,200,OK,Tulis 3-6,text,true,,31770,1877,9,92,http://127.0.0.1:8000/pesanan-saya,1960,0,0
+1797708104126,1978,POST Checkout-0,302,Found,Tulis 3-6,text,true,,1645,1016,9,92,http://127.0.0.1:8000/checkout,1960,0,0
+1797708106104,2259,POST Checkout-1,200,OK,Tulis 3-6,text,true,,30125,861,9,92,http://127.0.0.1:8000/pesanan-saya,2244,0,0
+1797708102746,5669,Checkout,200,,Tulis 3-4,,true,,30694,1970,8,91,null,0,0,0
+1797708103865,4550,POST Tambah Keranjang,200,OK,Tulis 3-4,text,true,,30694,1970,8,91,http://127.0.0.1:8000/katalog,2317,0,0
+1797708103865,2333,POST Tambah Keranjang-0,302,Found,Tulis 3-4,text,true,,1620,1074,8,91,http://127.0.0.1:8000/keranjang/tambah/43655917-dc68-45c4-97cc-ffa8201e2e4d,2317,0,0
+1797708106199,2216,POST Tambah Keranjang-1,200,OK,Tulis 3-4,text,true,,29074,896,8,91,http://127.0.0.1:8000/katalog,2190,0,0
+1797708095663,12772,Checkout,200,,Tulis 3-1,,true,,62350,3847,7,90,null,0,0,0
+1797708097748,3446,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30684,1970,10,100,http://127.0.0.1:8000/katalog,1476,0,0
+1797708097748,1507,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/75520c0a-74da-4cbd-9ff5-ebbd5fbb794c,1476,0,0
+1797708099255,1939,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29064,896,10,100,http://127.0.0.1:8000/katalog,1922,0,0
+1797708104195,4240,POST Checkout,200,OK,Tulis 3-1,text,true,,31666,1877,7,90,http://127.0.0.1:8000/pesanan-saya,1944,0,0
+1797708104195,1959,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,7,90,http://127.0.0.1:8000/checkout,1944,0,0
+1797708106155,2280,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30021,861,7,90,http://127.0.0.1:8000/pesanan-saya,2267,0,0
+1797708073765,34920,Laporan Bulanan,200,,Laporan 2-16,,true,,31651,870,14,89,null,0,0,0
+1797708076352,32333,GET Report,200,OK,Laporan 2-16,text,true,,31651,870,14,89,http://127.0.0.1:8000/reports?month=2026-09,32316,0,1
+1797708095129,13633,Checkout,200,,Tulis 3-7,,true,,69765,3847,6,88,null,0,0,0
+1797708097401,4366,POST Tambah Keranjang,200,OK,Tulis 3-7,text,true,,30702,1970,10,100,http://127.0.0.1:8000/katalog,1969,0,0
+1797708097401,1980,POST Tambah Keranjang-0,302,Found,Tulis 3-7,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/7dcb58b5-3854-4391-8075-7117548947aa,1969,0,0
+1797708099381,2386,POST Tambah Keranjang-1,200,OK,Tulis 3-7,text,true,,29082,896,10,100,http://127.0.0.1:8000/katalog,2368,0,0
+1797708104036,4726,POST Checkout,200,OK,Tulis 3-7,text,true,,39063,1877,6,88,http://127.0.0.1:8000/pesanan-saya,2535,0,0
+1797708104036,2563,POST Checkout-0,302,Found,Tulis 3-7,text,true,,1645,1016,6,88,http://127.0.0.1:8000/checkout,2535,0,0
+1797708106600,2162,POST Checkout-1,200,OK,Tulis 3-7,text,true,,37418,861,6,88,http://127.0.0.1:8000/pesanan-saya,2141,0,0
+1797708105157,3933,Laporan Bulanan,200,,Laporan 2-4,,true,,30978,870,13,87,null,0,0,0
+1797708106813,2277,GET Report,200,OK,Laporan 2-4,text,true,,30978,870,13,87,http://127.0.0.1:8000/reports?month=2026-02,2257,0,0
+1797708105404,4251,Laporan Bulanan,200,,Laporan 2-11,,true,,31978,870,12,86,null,0,0,0
+1797708107271,2384,GET Report,200,OK,Laporan 2-11,text,true,,31978,870,12,86,http://127.0.0.1:8000/reports?month=2026-01,2363,0,0
+1797708054754,55242,Cari Order Items,200,,Baca 1-25,,true,,20298,911,69,85,null,0,0,0
+1797708057190,52806,GET Order Items,200,OK,Baca 1-25,text,true,,20298,911,69,85,http://127.0.0.1:8000/order-items?search=0744055f-5e69-4057-8150-419fc4b33b09&page=1,52780,0,0
+1797708056166,53831,Cari Order Items,200,,Baca 1-33,,true,,21122,911,69,85,null,0,0,0
+1797708058695,51301,GET Order Items,200,OK,Baca 1-33,text,true,,21122,911,69,85,http://127.0.0.1:8000/order-items?search=9f6d0a6b-54bc-4b16-80ae-078c101bdec4&page=1,51274,0,0
+1797708054750,55251,Cari Order Items,200,,Baca 1-41,,true,,21552,911,67,83,null,0,0,0
+1797708056084,53917,GET Order Items,200,OK,Baca 1-41,text,true,,21552,911,67,83,http://127.0.0.1:8000/order-items?search=55bef085-cb68-41a2-8673-375176cdc12a&page=1,53892,0,0
+1797708054746,55259,Cari Order Items,200,,Baca 1-27,,true,,21159,911,66,82,null,0,0,0
+1797708056096,53909,GET Order Items,200,OK,Baca 1-27,text,true,,21159,911,66,82,http://127.0.0.1:8000/order-items?search=4375f4d5-bfc0-4467-ad83-a199f468b999&page=1,53874,0,0
+1797708054723,55287,Cari Order Items,200,,Baca 1-23,,true,,20712,911,65,81,null,0,0,0
+1797708055900,54110,GET Order Items,200,OK,Baca 1-23,text,true,,20712,911,65,81,http://127.0.0.1:8000/order-items?search=3bed24ea-7502-428b-a5fe-b9624d1dc3cc&page=1,54091,0,0
+1797708056194,53849,Cari Order Items,200,,Baca 1-39,,true,,20719,911,64,80,null,0,0,0
+1797708058721,51321,GET Order Items,200,OK,Baca 1-39,text,true,,20719,911,64,80,http://127.0.0.1:8000/order-items?search=6e085f55-1d70-483d-92d0-7c6e3ef8b8e5&page=1,51307,0,0
+1797708072929,37357,POST Login,200,OK,Tulis 3-9,text,true,,32184,2754,5,79,http://127.0.0.1:8000/katalog,3269,0,0
+1797708072929,3288,POST Login-0,302,Found,Tulis 3-9,text,true,,1630,1040,5,79,http://127.0.0.1:8000/login,3269,0,0
+1797708076219,32018,POST Login-1,302,Found,Tulis 3-9,text,true,,1621,858,5,79,http://127.0.0.1:8000/dashboard,32006,0,1
+1797708108237,2048,POST Login-2,200,OK,Tulis 3-9,text,true,,28933,856,5,79,http://127.0.0.1:8000/katalog,2036,0,0
+1797708075625,35005,POST Login,200,OK,Laporan 2-17,text,true,,21081,1887,11,78,http://127.0.0.1:8000/dashboard,22046,0,1
+1797708075625,22080,POST Login-0,302,Found,Laporan 2-17,text,true,,1631,1029,11,78,http://127.0.0.1:8000/login,22046,0,1
+1797708097705,12925,POST Login-1,200,OK,Laporan 2-17,text,true,,19450,858,11,78,http://127.0.0.1:8000/dashboard,12899,0,0
+1797708101264,9616,Checkout,200,,Tulis 3-3,,true,,62368,3847,4,77,null,0,0,0
+1797708102753,2069,POST Tambah Keranjang,200,OK,Tulis 3-3,text,true,,30685,1970,10,100,http://127.0.0.1:8000/katalog,1062,0,0
+1797708102753,1069,POST Tambah Keranjang-0,302,Found,Tulis 3-3,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/4791f64d-40cd-4c34-98cf-e8ee7fa64070,1062,0,0
+1797708103822,1000,POST Tambah Keranjang-1,200,OK,Tulis 3-3,text,true,,29065,896,10,100,http://127.0.0.1:8000/katalog,994,0,0
+1797708106397,4483,POST Checkout,200,OK,Tulis 3-3,text,true,,31683,1877,4,77,http://127.0.0.1:8000/pesanan-saya,2386,0,0
+1797708106397,2406,POST Checkout-0,302,Found,Tulis 3-3,text,true,,1645,1016,4,77,http://127.0.0.1:8000/checkout,2386,0,0
+1797708108803,2077,POST Checkout-1,200,OK,Tulis 3-3,text,true,,30038,861,4,77,http://127.0.0.1:8000/pesanan-saya,2059,0,0
+1797708081250,30076,Laporan Bulanan,200,,Laporan 2-13,,true,,31651,870,10,76,null,0,0,0
+1797708082519,28807,GET Report,200,OK,Laporan 2-13,text,true,,31651,870,10,76,http://127.0.0.1:8000/reports?month=2026-09,28786,0,1
+1797708105674,5746,Checkout,200,,Tulis 3-2,,true,,30693,1970,3,75,null,0,0,0
+1797708106953,4467,POST Tambah Keranjang,200,OK,Tulis 3-2,text,true,,30693,1970,3,75,http://127.0.0.1:8000/katalog,2029,0,0
+1797708106953,2051,POST Tambah Keranjang-0,302,Found,Tulis 3-2,text,true,,1620,1074,3,75,http://127.0.0.1:8000/keranjang/tambah/400d96b5-dd98-48dd-a29b-63c8be88e93c,2029,0,0
+1797708109004,2416,POST Tambah Keranjang-1,200,OK,Tulis 3-2,text,true,,29073,896,3,75,http://127.0.0.1:8000/katalog,2389,0,0
+1797708079976,31752,POST Login,200,OK,Baca 1-70,text,true,,21081,1887,63,74,http://127.0.0.1:8000/dashboard,3962,0,0
+1797708079976,3991,POST Login-0,302,Found,Baca 1-70,text,true,,1630,1029,63,74,http://127.0.0.1:8000/login,3962,0,0
+1797708083967,27761,POST Login-1,200,OK,Baca 1-70,text,true,,19451,858,63,74,http://127.0.0.1:8000/dashboard,27738,0,2
+1797708100913,10949,Checkout,200,,Tulis 3-5,,true,,62430,3847,2,73,null,0,0,0
+1797708102918,2813,POST Tambah Keranjang,200,OK,Tulis 3-5,text,true,,30687,1970,10,100,http://127.0.0.1:8000/katalog,1130,0,0
+1797708102918,1149,POST Tambah Keranjang-0,302,Found,Tulis 3-5,text,true,,1620,1074,10,100,http://127.0.0.1:8000/keranjang/tambah/49e0f9a6-698c-4546-be28-077034a986a8,1130,0,0
+1797708104068,1663,POST Tambah Keranjang-1,200,OK,Tulis 3-5,text,true,,29067,896,10,100,http://127.0.0.1:8000/katalog,1648,0,0
+1797708107032,4830,POST Checkout,200,OK,Tulis 3-5,text,true,,31743,1877,2,73,http://127.0.0.1:8000/pesanan-saya,2537,0,0
+1797708107032,2553,POST Checkout-0,302,Found,Tulis 3-5,text,true,,1645,1016,2,73,http://127.0.0.1:8000/checkout,2537,0,0
+1797708109586,2276,POST Checkout-1,200,OK,Tulis 3-5,text,true,,30098,861,2,73,http://127.0.0.1:8000/pesanan-saya,2254,0,0
+1797708084424,28231,Laporan Bulanan,200,,Laporan 2-12,,true,,31642,870,9,72,null,0,0,0
+1797708086930,25725,GET Report,200,OK,Laporan 2-12,text,true,,31642,870,9,72,http://127.0.0.1:8000/reports?month=2026-04,25690,0,1
+1797708077760,35356,POST Login,200,OK,Laporan 2-19,text,true,,21081,1887,8,71,http://127.0.0.1:8000/dashboard,32718,0,1
+1797708077760,32739,POST Login-0,302,Found,Laporan 2-19,text,true,,1631,1029,8,71,http://127.0.0.1:8000/login,32718,0,1
+1797708110498,2618,POST Login-1,200,OK,Laporan 2-19,text,true,,19450,858,8,71,http://127.0.0.1:8000/dashboard,2605,0,0
+1797708047702,65545,Laporan Bulanan,200,,Laporan 2-9,,true,,26353,870,7,70,null,0,0,0
+1797708048947,64300,GET Report,200,OK,Laporan 2-9,text,true,,26353,870,7,70,http://127.0.0.1:8000/reports?month=2026-12,64273,0,0
+1797708078039,35642,POST Login,200,OK,Baca 1-64,text,true,,21081,1887,62,69,http://127.0.0.1:8000/dashboard,32650,0,1
+1797708078039,32668,POST Login-0,302,Found,Baca 1-64,text,true,,1631,1029,62,69,http://127.0.0.1:8000/login,32650,0,1
+1797708110707,2974,POST Login-1,200,OK,Baca 1-64,text,true,,19450,858,62,69,http://127.0.0.1:8000/dashboard,2951,0,0
+1797708078085,35843,POST Login,200,OK,Baca 1-60,text,true,,21081,1887,61,68,http://127.0.0.1:8000/dashboard,32962,0,1
+1797708078085,32979,POST Login-0,302,Found,Baca 1-60,text,true,,1631,1029,61,68,http://127.0.0.1:8000/login,32962,0,1
+1797708111064,2864,POST Login-1,200,OK,Baca 1-60,text,true,,19450,858,61,68,http://127.0.0.1:8000/dashboard,2846,0,0
+1797708076961,37042,POST Login,200,OK,Baca 1-61,text,true,,20946,1893,60,67,http://127.0.0.1:8000/dashboard,33352,0,2
+1797708076961,33363,POST Login-0,302,Found,Baca 1-61,text,true,,1631,1035,60,67,http://127.0.0.1:8000/login,33352,0,2
+1797708110323,3680,POST Login-1,200,OK,Baca 1-61,text,true,,19315,858,60,67,http://127.0.0.1:8000/dashboard,3661,0,0
+1797708078578,35445,POST Login,200,OK,Baca 1-66,text,true,,21081,1887,59,66,http://127.0.0.1:8000/dashboard,32673,0,1
+1797708078578,32699,POST Login-0,302,Found,Baca 1-66,text,true,,1631,1029,59,66,http://127.0.0.1:8000/login,32673,0,1
+1797708111277,2746,POST Login-1,200,OK,Baca 1-66,text,true,,19450,858,59,66,http://127.0.0.1:8000/dashboard,2735,0,0
+1797708076587,37488,POST Login,200,OK,Baca 1-63,text,true,,20946,1893,58,65,http://127.0.0.1:8000/dashboard,33818,0,1
+1797708076587,33846,POST Login-0,302,Found,Baca 1-63,text,true,,1631,1035,58,65,http://127.0.0.1:8000/login,33818,0,1
+1797708110432,3643,POST Login-1,200,OK,Baca 1-63,text,true,,19315,858,58,65,http://127.0.0.1:8000/dashboard,3610,0,0
+1797708056191,57893,Cari Order Items,200,,Baca 1-24,,true,,20833,911,57,64,null,0,0,0
+1797708057596,56488,GET Order Items,200,OK,Baca 1-24,text,true,,20833,911,57,64,http://127.0.0.1:8000/order-items?search=f898249e-4d91-4896-99ec-ce627ae32627&page=1,56477,0,0
+1797708056187,57932,Cari Order Items,200,,Baca 1-46,,true,,21256,911,56,63,null,0,0,0
+1797708057883,56236,GET Order Items,200,OK,Baca 1-46,text,true,,21256,911,56,63,http://127.0.0.1:8000/order-items?search=964f5e20-cb7a-4244-bb15-6d89c63bad20&page=1,56222,0,0
+1797708056164,57970,Cari Order Items,200,,Baca 1-31,,true,,21127,911,55,62,null,0,0,0
+1797708059076,55057,GET Order Items,200,OK,Baca 1-31,text,true,,21127,911,55,62,http://127.0.0.1:8000/order-items?search=250a6790-0ccc-4a7d-9b68-a17b4ef2f0b7&page=1,55037,0,0
+1797708054723,59446,Cari Order Items,200,,Baca 1-29,,true,,21131,911,54,61,null,0,0,0
+1797708057321,56848,GET Order Items,200,OK,Baca 1-29,text,true,,21131,911,54,61,http://127.0.0.1:8000/order-items?search=c6807106-29af-44af-a6d8-f4333d0d76c6&page=1,56825,0,0
+1797708056169,58005,Cari Order Items,200,,Baca 1-37,,true,,20293,911,53,60,null,0,0,0
+1797708058139,56034,GET Order Items,200,OK,Baca 1-37,text,true,,20293,911,53,60,http://127.0.0.1:8000/order-items?search=1b843674-d001-42be-9010-2b86de39d790&page=1,56012,0,0
+1797708078460,36066,POST Login,200,OK,Baca 1-62,text,true,,21081,1887,52,59,http://127.0.0.1:8000/dashboard,32847,0,2
+1797708078460,32887,POST Login-0,302,Found,Baca 1-62,text,true,,1631,1029,52,59,http://127.0.0.1:8000/login,32847,0,2
+1797708111348,3178,POST Login-1,200,OK,Baca 1-62,text,true,,19450,858,52,59,http://127.0.0.1:8000/dashboard,3147,0,0
+1797708080110,34552,POST Login,200,OK,Laporan 2-20,text,true,,21081,1887,6,58,http://127.0.0.1:8000/dashboard,32157,0,1
+1797708080110,32187,POST Login-0,302,Found,Laporan 2-20,text,true,,1631,1029,6,58,http://127.0.0.1:8000/login,32157,0,1
+1797708112297,2365,POST Login-1,200,OK,Laporan 2-20,text,true,,19450,858,6,58,http://127.0.0.1:8000/dashboard,2353,0,0
+1797708078482,36271,POST Login,200,OK,Laporan 2-18,text,true,,21081,1887,5,57,http://127.0.0.1:8000/dashboard,33304,0,1
+1797708078482,33325,POST Login-0,302,Found,Laporan 2-18,text,true,,1631,1029,5,57,http://127.0.0.1:8000/login,33304,0,1
+1797708111808,2945,POST Login-1,200,OK,Laporan 2-18,text,true,,19450,858,5,57,http://127.0.0.1:8000/dashboard,2920,0,0
+1797708079411,35964,POST Login,200,OK,Baca 1-68,text,true,,21081,1887,51,56,http://127.0.0.1:8000/dashboard,32937,0,1
+1797708079411,32979,POST Login-0,302,Found,Baca 1-68,text,true,,1631,1029,51,56,http://127.0.0.1:8000/login,32937,0,1
+1797708112390,2985,POST Login-1,200,OK,Baca 1-68,text,true,,19450,858,51,56,http://127.0.0.1:8000/dashboard,2969,0,0
+1797708076884,38590,POST Login,200,OK,Tulis 3-10,text,true,,32184,2749,1,55,http://127.0.0.1:8000/katalog,33467,0,1
+1797708076884,33492,POST Login-0,302,Found,Tulis 3-10,text,true,,1631,1035,1,55,http://127.0.0.1:8000/login,33467,0,1
+1797708110376,2823,POST Login-1,302,Found,Tulis 3-10,text,true,,1620,858,1,55,http://127.0.0.1:8000/dashboard,2800,0,0
+1797708113199,2274,POST Login-2,200,OK,Tulis 3-10,text,true,,28933,856,1,55,http://127.0.0.1:8000/katalog,2265,0,0
+1797708079203,37122,POST Login,200,OK,Baca 1-69,text,true,,20946,1893,50,54,http://127.0.0.1:8000/dashboard,33181,0,1
+1797708079203,33213,POST Login-0,302,Found,Baca 1-69,text,true,,1631,1035,50,54,http://127.0.0.1:8000/login,33181,0,1
+1797708112416,3909,POST Login-1,200,OK,Baca 1-69,text,true,,19315,858,50,54,http://127.0.0.1:8000/dashboard,3891,0,0
+1797708079007,37340,POST Login,200,OK,Baca 1-65,text,true,,20946,1893,49,53,http://127.0.0.1:8000/dashboard,33398,0,1
+1797708079007,33428,POST Login-0,302,Found,Baca 1-65,text,true,,1631,1035,49,53,http://127.0.0.1:8000/login,33398,0,1
+1797708112435,3912,POST Login-1,200,OK,Baca 1-65,text,true,,19315,858,49,53,http://127.0.0.1:8000/dashboard,3895,0,0
+1797708079032,37332,POST Login,200,OK,Baca 1-67,text,true,,20946,1893,48,52,http://127.0.0.1:8000/dashboard,33561,0,1
+1797708079032,33587,POST Login-0,302,Found,Baca 1-67,text,true,,1631,1035,48,52,http://127.0.0.1:8000/login,33561,0,1
+1797708112619,3745,POST Login-1,200,OK,Baca 1-67,text,true,,19315,858,48,52,http://127.0.0.1:8000/dashboard,3724,0,0
+1797708048684,70279,Laporan Bulanan,200,,Laporan 2-6,,true,,31983,870,4,51,null,0,0,0
+1797708051145,67818,GET Report,200,OK,Laporan 2-6,text,true,,31983,870,4,51,http://127.0.0.1:8000/reports?month=2026-10,67802,0,0
+1797708060650,58366,Cari Order Items,200,,Baca 1-35,,true,,21561,911,47,50,null,0,0,0
+1797708061809,57207,GET Order Items,200,OK,Baca 1-35,text,true,,21561,911,47,50,http://127.0.0.1:8000/order-items?search=005a1bb1-31bd-4a4c-a21c-345a17dc0b4f&page=1,57197,0,0
+1797708061886,57152,Cari Order Items,200,,Baca 1-38,,true,,20831,911,46,49,null,0,0,0
+1797708063768,55271,GET Order Items,200,OK,Baca 1-38,text,true,,20831,911,46,49,http://127.0.0.1:8000/order-items?search=e1da5d03-a649-4b85-9714-f075a406d508&page=1,55257,0,0
+1797708060483,58555,Cari Order Items,200,,Baca 1-34,,true,,21667,911,46,49,null,0,0,0
+1797708062760,56278,GET Order Items,200,OK,Baca 1-34,text,true,,21667,911,46,49,http://127.0.0.1:8000/order-items?search=b9be7217-dd97-47c7-801d-2249cf7464e3&page=1,56268,0,0
+1797708062306,56749,Cari Order Items,200,,Baca 1-43,,true,,20292,911,44,47,null,0,0,0
+1797708063811,55245,GET Order Items,200,OK,Baca 1-43,text,true,,20292,911,44,47,http://127.0.0.1:8000/order-items?search=0ebf32c4-4d86-4c42-89a9-0ec6600570be&page=1,55224,0,0
+1797708067533,56578,Cari Order Items,200,,Baca 1-49,,true,,20728,911,43,46,null,0,0,0
+1797708069511,54600,GET Order Items,200,OK,Baca 1-49,text,true,,20728,911,43,46,http://127.0.0.1:8000/order-items?search=0940d7f9-3392-4eab-8bff-1cab8ff063fd&page=1,54592,0,0
+1797708062035,62080,Cari Order Items,200,,Baca 1-26,,true,,20001,911,42,45,null,0,0,0
+1797708064248,59868,GET Order Items,200,OK,Baca 1-26,text,true,,20001,911,42,45,http://127.0.0.1:8000/order-items?search=834f1967-eff7-471b-a3fe-1aa74819a7d4&page=1,59859,0,2
+1797708061947,62174,Cari Order Items,200,,Baca 1-30,,true,,21258,911,41,44,null,0,0,0
+1797708063655,60467,GET Order Items,200,OK,Baca 1-30,text,true,,21258,911,41,44,http://127.0.0.1:8000/order-items?search=ee2af1bb-4b51-4a65-add9-7e7bb6200b95&page=1,60452,0,2
+1797708066642,57494,Cari Order Items,200,,Baca 1-45,,true,,20281,911,40,43,null,0,0,0
+1797708069629,54507,GET Order Items,200,OK,Baca 1-45,text,true,,20281,911,40,43,http://127.0.0.1:8000/order-items?search=5cdc5e8e-08e2-481a-9b9d-0d97c20cbd60&page=1,54497,0,2
+1797708061915,62254,Cari Order Items,200,,Baca 1-32,,true,,20420,911,39,42,null,0,0,0
+1797708064094,60076,GET Order Items,200,OK,Baca 1-32,text,true,,20420,911,39,42,http://127.0.0.1:8000/order-items?search=d5223309-69a2-4e57-ad17-271c7bf88f40&page=1,60062,0,2
+1797708069700,56883,Cari Order Items,200,,Baca 1-36,,true,,20422,911,38,41,null,0,0,0
+1797708070827,55756,GET Order Items,200,OK,Baca 1-36,text,true,,20422,911,38,41,http://127.0.0.1:8000/order-items?search=f2990378-ddc4-4435-bf3a-a4c841e92e54&page=1,55740,0,2
+1797708069764,56821,Cari Order Items,200,,Baca 1-48,,true,,20841,911,37,40,null,0,0,0
+1797708070827,55758,GET Order Items,200,OK,Baca 1-48,text,true,,20841,911,37,40,http://127.0.0.1:8000/order-items?search=5d1f6a6e-7bb6-4913-88a3-a4c9047fd75d&page=1,55749,0,2
+1797708072732,55196,Cari Order Items,200,,Baca 1-28,,true,,20422,911,36,39,null,0,0,0
+1797708073769,54160,GET Order Items,200,OK,Baca 1-28,text,true,,20422,911,36,39,http://127.0.0.1:8000/order-items?search=ce0e7cb7-9a07-4fd4-9e94-7c61dbf2be37&page=1,54144,0,1
+1797708071384,56573,Cari Order Items,200,,Baca 1-47,,true,,20741,911,35,38,null,0,0,0
+1797708074157,53801,GET Order Items,200,OK,Baca 1-47,text,true,,20741,911,35,38,http://127.0.0.1:8000/order-items?search=520c7b56-57ab-4fa3-a69e-3369b28789c2&page=1,53787,0,2
+1797708089243,38731,Cari Order Items,200,,Baca 1-53,,true,,21127,911,34,37,null,0,0,0
+1797708090783,37191,GET Order Items,200,OK,Baca 1-53,text,true,,21127,911,34,37,http://127.0.0.1:8000/order-items?search=32d333fa-73da-488e-898c-50a60c48c4a3&page=1,37175,0,0
+1797708072045,55934,Cari Order Items,200,,Baca 1-50,,true,,20837,911,33,36,null,0,0,0
+1797708074175,53805,GET Order Items,200,OK,Baca 1-50,text,true,,20837,911,33,36,http://127.0.0.1:8000/order-items?search=4f6f3eb2-c79b-4eaa-a76d-527383aa9f67&page=1,53790,0,2
+1797708026843,101205,Laporan Bulanan,200,,Laporan 2-14,,true,,31713,870,3,35,null,0,0,0
+1797708028254,99794,GET Report,200,OK,Laporan 2-14,text,true,,31713,870,3,35,http://127.0.0.1:8000/reports?month=2026-11,99778,0,0
+1797708072685,55822,Cari Order Items,200,,Baca 1-40,,true,,20838,911,32,34,null,0,0,0
+1797708074742,53766,GET Order Items,200,OK,Baca 1-40,text,true,,20838,911,32,34,http://127.0.0.1:8000/order-items?search=5ca31216-7f62-4b28-bca8-472465aca990&page=1,53752,0,1
+1797708072733,60068,Cari Order Items,200,,Baca 1-42,,true,,20849,911,31,33,null,0,0,0
+1797708075553,57249,GET Order Items,200,OK,Baca 1-42,text,true,,20849,911,31,33,http://127.0.0.1:8000/order-items?search=f06c1c3f-ded5-4f8f-9506-fa647ad7f1b4&page=1,57242,0,3
+1797708094947,37869,Cari Order Items,200,,Baca 1-55,,true,,21562,911,30,32,null,0,0,0
+1797708096524,36292,GET Order Items,200,OK,Baca 1-55,text,true,,21562,911,30,32,http://127.0.0.1:8000/order-items?search=11aeb0a8-ec0a-45c7-94ab-27d594152e20&page=1,36277,0,0
+1797708102629,31475,Cari Order Items,200,,Baca 1-56,,true,,20845,911,29,31,null,0,0,0
+1797708104356,29748,GET Order Items,200,OK,Baca 1-56,text,true,,20845,911,29,31,http://127.0.0.1:8000/order-items?search=3372db3e-fcde-4eb5-842f-352b51b76148&page=1,29740,0,0
+1797708047784,86324,Laporan Bulanan,200,,Laporan 2-7,,true,,31713,870,2,30,null,0,0,0
+1797708050058,84050,GET Report,200,OK,Laporan 2-7,text,true,,31713,870,2,30,http://127.0.0.1:8000/reports?month=2026-11,84028,0,0
+1797708096856,37265,Cari Order Items,200,,Baca 1-57,,true,,21133,911,28,29,null,0,0,0
+1797708099093,35028,GET Order Items,200,OK,Baca 1-57,text,true,,21133,911,28,29,http://127.0.0.1:8000/order-items?search=05ab9875-854a-47be-9853-db9a65ee6749&page=1,35016,0,0
+1797708100701,33421,Cari Order Items,200,,Baca 1-59,,true,,20300,911,27,28,null,0,0,0
+1797708103032,31090,GET Order Items,200,OK,Baca 1-59,text,true,,20300,911,27,28,http://127.0.0.1:8000/order-items?search=d6806fe0-7bdb-47ee-8263-0646962403dc&page=1,31079,0,0
+1797708102710,31417,Cari Order Items,200,,Baca 1-58,,true,,20427,911,26,27,null,0,0,0
+1797708104484,29643,GET Order Items,200,OK,Baca 1-58,text,true,,20427,911,26,27,http://127.0.0.1:8000/order-items?search=66a52a0c-4270-4b28-b632-f38df68ff4d3&page=1,29629,0,0
+1797708101111,33021,Cari Order Items,200,,Baca 1-54,,true,,20848,911,25,26,null,0,0,0
+1797708103401,30731,GET Order Items,200,OK,Baca 1-54,text,true,,20848,911,25,26,http://127.0.0.1:8000/order-items?search=f4f7b327-1ff7-4350-be55-6344535d6c6d&page=1,30715,0,0
+1797708073400,60768,Cari Order Items,200,,Baca 1-51,,true,,21586,911,24,25,null,0,0,0
+1797708075738,58430,GET Order Items,200,OK,Baca 1-51,text,true,,21586,911,24,25,http://127.0.0.1:8000/order-items?search=e2cac7ae-451f-4277-bee1-f363bfc0f092&page=1,58422,0,1
+1797708098965,35211,Cari Order Items,200,,Baca 1-52,,true,,21694,911,23,24,null,0,0,0
+1797708100493,33683,GET Order Items,200,OK,Baca 1-52,text,true,,21694,911,23,24,http://127.0.0.1:8000/order-items?search=2c20e6a4-fef8-4ded-b0d0-98de6b964007&page=1,33664,0,0
+1797708105236,30068,Cari Order Items,200,,Baca 1-18,,true,,20839,911,22,23,null,0,0,0
+1797708106676,28628,GET Order Items,200,OK,Baca 1-18,text,true,,20839,911,22,23,http://127.0.0.1:8000/order-items?search=7adebca1-9d3a-479d-a9c6-55c92896fbcb&page=1,28619,0,2
+1797708088104,47201,Cari Order Items,200,,Baca 1-10,,true,,19998,911,21,22,null,0,0,0
+1797708089437,45868,GET Order Items,200,OK,Baca 1-10,text,true,,19998,911,21,22,http://127.0.0.1:8000/order-items?search=ada8adf3-22ba-46c6-8130-18b98f63cbd0&page=1,45858,0,2
+1797708091497,43826,Cari Order Items,200,,Baca 1-19,,true,,20303,911,20,21,null,0,0,0
+1797708093554,41769,GET Order Items,200,OK,Baca 1-19,text,true,,20303,911,20,21,http://127.0.0.1:8000/order-items?search=13040b68-e080-492a-8d05-948acf66fdd3&page=1,41760,0,1
+1797708085880,49454,Cari Order Items,200,,Baca 1-4,,true,,20849,911,19,20,null,0,0,0
+1797708087468,47866,GET Order Items,200,OK,Baca 1-4,text,true,,20849,911,19,20,http://127.0.0.1:8000/order-items?search=ff110a86-b46a-466d-94bf-e31be63d208f&page=1,47848,0,1
+1797708088229,47109,Cari Order Items,200,,Baca 1-2,,true,,20429,911,18,19,null,0,0,0
+1797708089232,46106,GET Order Items,200,OK,Baca 1-2,text,true,,20429,911,18,19,http://127.0.0.1:8000/order-items?search=39dc8edb-2298-4582-8f9c-10e72907c9ff&page=1,46089,0,1
+1797708090397,44950,Cari Order Items,200,,Baca 1-7,,true,,21549,911,17,18,null,0,0,0
+1797708105240,30107,Cari Order Items,200,,Baca 1-22,,true,,21279,911,17,18,null,0,0,0
+1797708091999,43348,GET Order Items,200,OK,Baca 1-7,text,true,,21549,911,17,18,http://127.0.0.1:8000/order-items?search=dd8c7b6a-4a0e-4850-9603-64705808e85f&page=1,43333,0,1
+1797708106453,28894,GET Order Items,200,OK,Baca 1-22,text,true,,21279,911,17,18,http://127.0.0.1:8000/order-items?search=ee7e5de1-93f7-4fad-a297-e08698927613&page=1,28879,0,2
+1797708088118,47234,Cari Order Items,200,,Baca 1-9,,true,,21133,911,15,16,null,0,0,0
+1797708089353,45999,GET Order Items,200,OK,Baca 1-9,text,true,,21133,911,15,16,http://127.0.0.1:8000/order-items?search=46dfbefa-7c50-402a-8186-8599d264e3bd&page=1,45985,0,1
+1797708090429,44927,Cari Order Items,200,,Baca 1-14,,true,,20846,911,14,15,null,0,0,0
+1797708091437,43919,GET Order Items,200,OK,Baca 1-14,text,true,,20846,911,14,15,http://127.0.0.1:8000/order-items?search=054918bd-4755-4d53-b07e-11a91df8d872&page=1,43886,0,1
+1797708090457,44902,Cari Order Items,200,,Baca 1-16,,true,,20420,911,13,14,null,0,0,0
+1797708092843,42516,GET Order Items,200,OK,Baca 1-16,text,true,,20420,911,13,14,http://127.0.0.1:8000/order-items?search=3a1e2e22-c69f-424b-85a9-10facab8d09f&page=1,42490,0,1
+1797708094931,40445,Cari Order Items,200,,Baca 1-11,,true,,20738,911,12,13,null,0,0,0
+1797708097639,37737,GET Order Items,200,OK,Baca 1-11,text,true,,20738,911,12,13,http://127.0.0.1:8000/order-items?search=8d0963c0-3c09-480c-8ac8-69aca3f87613&page=1,37727,0,1
+1797708091502,43879,Cari Order Items,200,,Baca 1-15,,true,,21126,911,11,12,null,0,0,0
+1797708085937,49444,Cari Order Items,200,,Baca 1-3,,true,,20312,911,11,12,null,0,0,0
+1797708093562,41819,GET Order Items,200,OK,Baca 1-15,text,true,,21126,911,11,12,http://127.0.0.1:8000/order-items?search=dfb4c98c-583e-4f12-a2cc-269c5c012ad6&page=1,41805,0,1
+1797708088049,47332,GET Order Items,200,OK,Baca 1-3,text,true,,20312,911,11,12,http://127.0.0.1:8000/order-items?search=fe6c8142-62f3-43cb-bc7a-1888e720a94e&page=1,47317,0,1
+1797708091572,43827,Cari Order Items,200,,Baca 1-21,,true,,21557,911,9,10,null,0,0,0
+1797708093760,41639,GET Order Items,200,OK,Baca 1-21,text,true,,21557,911,9,10,http://127.0.0.1:8000/order-items?search=e00f4c2d-52da-4ec4-ac68-865a07f87a5d&page=1,41629,0,1
+1797708105206,30194,Cari Order Items,200,,Baca 1-12,,true,,20419,911,8,9,null,0,0,0
+1797708106597,28803,GET Order Items,200,OK,Baca 1-12,text,true,,20419,911,9,10,http://127.0.0.1:8000/order-items?search=caf9b75d-26fc-4f98-b4e2-0e40cb082d56&page=1,28790,0,1
+1797708088210,47193,Cari Order Items,200,,Baca 1-1,,true,,20717,911,7,8,null,0,0,0
+1797708090241,45162,GET Order Items,200,OK,Baca 1-1,text,true,,20717,911,7,8,http://127.0.0.1:8000/order-items?search=c6661f57-a855-47f4-baa1-43f275cc8226&page=1,45146,0,1
+1797708088148,47262,Cari Order Items,200,,Baca 1-6,,true,,21254,911,6,7,null,0,0,0
+1797708090962,44448,GET Order Items,200,OK,Baca 1-6,text,true,,21254,911,6,7,http://127.0.0.1:8000/order-items?search=21a208e9-baed-42e2-905d-ff4686e8cf52&page=1,44442,0,1
+1797708085791,49621,Cari Order Items,200,,Baca 1-8,,true,,21267,911,5,6,null,0,0,0
+1797708087399,48013,GET Order Items,200,OK,Baca 1-8,text,true,,21267,911,5,6,http://127.0.0.1:8000/order-items?search=cd815382-3e67-4b51-a28e-594122ddb10e&page=1,48003,0,1
+1797708075989,59425,Cari Order Items,200,,Baca 1-44,,true,,21257,911,5,6,null,0,0,0
+1797708078058,57355,GET Order Items,200,OK,Baca 1-44,text,true,,21257,911,5,6,http://127.0.0.1:8000/order-items?search=a85f67c4-1e97-4213-962d-62981bf319f4&page=1,57346,0,1
+1797708088088,47335,Cari Order Items,200,,Baca 1-5,,true,,21117,911,3,4,null,0,0,0
+1797708089957,45466,GET Order Items,200,OK,Baca 1-5,text,true,,21117,911,3,4,http://127.0.0.1:8000/order-items?search=b1a9f9b1-5c0a-4da9-a430-8cc2436d8aff&page=1,45460,0,1
+1797708105253,31357,Cari Order Items,200,,Baca 1-17,,true,,20284,911,2,3,null,0,0,0
+1797708107670,28940,GET Order Items,200,OK,Baca 1-17,text,true,,20284,911,2,3,http://127.0.0.1:8000/order-items?search=b447e4a8-0b3c-41ed-86b1-b7b132be5f63&page=1,28935,0,2
+1797708055347,82105,Laporan Bulanan,200,,Laporan 2-10,,true,,31713,870,1,2,null,0,0,0
+1797708057457,79995,GET Report,200,OK,Laporan 2-10,text,true,,31713,870,1,2,http://127.0.0.1:8000/reports?month=2026-11,79989,0,0
+1797708105227,32439,Cari Order Items,200,,Baca 1-20,,true,,20837,911,1,1,null,0,0,0
+1797708107210,30456,GET Order Items,200,OK,Baca 1-20,text,true,,20837,911,1,1,http://127.0.0.1:8000/order-items?search=8b1fa3f0-3f47-4140-98e8-7b703be9c278&page=1,30452,0,2

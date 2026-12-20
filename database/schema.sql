@@ -162,6 +162,7 @@ CREATE INDEX idx_products_stock ON products(stock);
 
 CREATE INDEX idx_orders_status_date ON orders(order_status, order_purchase_timestamp);
 CREATE INDEX idx_orders_customer_date ON orders(customer_id, order_purchase_timestamp);
+CREATE INDEX idx_orders_date_status ON orders (order_purchase_timestamp, order_status);
 
 CREATE INDEX idx_order_items_price ON order_items(price);
 CREATE INDEX idx_order_items_shipping ON order_items(shipping_limit_date);
