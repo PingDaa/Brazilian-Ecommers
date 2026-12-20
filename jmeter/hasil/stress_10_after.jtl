@@ -1,0 +1,796 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797726243820,688,GET Login,200,OK,Baca 1-1,text,true,,17626,124,1,3,http://127.0.0.1:8000/login,686,0,38
+1797726244286,640,GET Login,200,OK,Laporan 2-1,text,true,,17626,124,1,3,http://127.0.0.1:8000/login,635,0,1
+1797726245614,644,GET Login,200,OK,Tulis 3-1,text,true,,17626,124,1,3,http://127.0.0.1:8000/login,639,0,1
+1797726245821,2032,POST Login,200,OK,Baca 1-1,text,true,,20945,1893,2,4,http://127.0.0.1:8000/dashboard,1086,0,0
+1797726245821,1092,POST Login-0,302,Found,Baca 1-1,text,true,,1630,1035,2,4,http://127.0.0.1:8000/login,1086,0,0
+1797726246915,938,POST Login-1,200,OK,Baca 1-1,text,true,,19315,858,2,4,http://127.0.0.1:8000/dashboard,933,0,0
+1797726248236,686,GET Login,200,OK,Baca 1-2,text,true,,17626,124,2,4,http://127.0.0.1:8000/login,681,0,2
+1797726246333,3264,POST Login,200,OK,Laporan 2-1,text,true,,21080,1887,1,4,http://127.0.0.1:8000/dashboard,1058,0,0
+1797726246333,1064,POST Login-0,302,Found,Laporan 2-1,text,true,,1630,1029,1,4,http://127.0.0.1:8000/login,1058,0,0
+1797726247399,2198,POST Login-1,200,OK,Laporan 2-1,text,true,,19450,858,1,4,http://127.0.0.1:8000/dashboard,2193,0,0
+1797726247856,738,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21134,911,2,4,null,0,1714,0
+1797726249569,738,GET Order Items,200,OK,Baca 1-1,text,true,,21134,911,2,4,http://127.0.0.1:8000/order-items?search=d2f6f514-719a-49a0-bea9-f2bd15dacb06&page=1,733,0,0
+1797726248095,2434,POST Login,200,OK,Tulis 3-1,text,true,,32183,2751,1,4,http://127.0.0.1:8000/katalog,1092,0,0
+1797726248095,1098,POST Login-0,302,Found,Tulis 3-1,text,true,,1630,1037,1,4,http://127.0.0.1:8000/login,1092,0,0
+1797726249194,715,POST Login-1,302,Found,Tulis 3-1,text,true,,1620,858,1,4,http://127.0.0.1:8000/dashboard,711,0,0
+1797726249910,619,POST Login-2,200,OK,Tulis 3-1,text,true,,28933,856,1,4,http://127.0.0.1:8000/katalog,615,0,0
+1797726251681,615,GET Katalog,200,OK,Tulis 3-1,text,true,,28933,856,1,5,http://127.0.0.1:8000/katalog,610,0,0
+1797726250473,1874,POST Login,200,OK,Baca 1-2,text,true,,21080,1887,3,5,http://127.0.0.1:8000/dashboard,1117,0,0
+1797726250473,1123,POST Login-0,302,Found,Baca 1-2,text,true,,1630,1029,3,5,http://127.0.0.1:8000/login,1117,0,0
+1797726251597,750,POST Login-1,200,OK,Baca 1-2,text,true,,19450,858,3,5,http://127.0.0.1:8000/dashboard,744,0,0
+1797726250312,579,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21132,911,3,5,null,0,2187,0
+1797726252497,579,GET Order Items,200,OK,Baca 1-1,text,true,,21132,911,3,5,http://127.0.0.1:8000/order-items?search=bcd5d28b-0675-41aa-99d5-fd7417445fbd&page=1,574,0,0
+1797726253308,686,GET Login,200,OK,Baca 1-3,text,true,,17626,124,3,5,http://127.0.0.1:8000/login,679,0,1
+1797726252348,656,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21267,911,4,6,null,0,2945,0
+1797726255291,656,GET Order Items,200,OK,Baca 1-2,text,true,,21267,911,4,6,http://127.0.0.1:8000/order-items?search=02b727d1-87ac-4187-91ba-500ba217a227&page=1,650,0,0
+1797726253078,595,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21553,911,4,6,null,0,2554,0
+1797726255631,595,GET Order Items,200,OK,Baca 1-1,text,true,,21553,911,4,6,http://127.0.0.1:8000/order-items?search=53e7ae9c-0d64-4cca-bfea-92bde53880e0&page=1,590,0,0
+1797726255282,1972,POST Login,200,OK,Baca 1-3,text,true,,21080,1887,4,6,http://127.0.0.1:8000/dashboard,1176,0,0
+1797726255282,1183,POST Login-0,302,Found,Baca 1-3,text,true,,1630,1029,4,6,http://127.0.0.1:8000/login,1176,0,0
+1797726256466,788,POST Login-1,200,OK,Baca 1-3,text,true,,19450,858,4,6,http://127.0.0.1:8000/dashboard,783,0,0
+1797726252298,2764,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62384,3847,1,7,null,0,3044,0
+1797726254015,1197,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30691,1970,1,5,http://127.0.0.1:8000/katalog,557,0,0
+1797726254015,562,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,5,http://127.0.0.1:8000/keranjang/tambah/c3099a78-6b97-4c47-b388-19ffaeb1bcae,557,0,0
+1797726254579,633,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29071,896,1,5,http://127.0.0.1:8000/katalog,628,0,0
+1797726256537,1567,POST Checkout,200,OK,Tulis 3-1,text,true,,31693,1877,1,7,http://127.0.0.1:8000/pesanan-saya,736,0,0
+1797726256537,743,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,7,http://127.0.0.1:8000/checkout,736,0,0
+1797726257281,823,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30048,861,1,7,http://127.0.0.1:8000/pesanan-saya,818,0,0
+1797726257889,649,GET Login,200,OK,Baca 1-4,text,true,,17626,124,4,7,http://127.0.0.1:8000/login,645,0,1
+1797726255951,324,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21272,911,4,7,null,0,2925,0
+1797726258875,324,GET Order Items,200,OK,Baca 1-2,text,true,,21272,911,4,7,http://127.0.0.1:8000/order-items?search=9d5c24db-7244-4887-8136-3992fc8e6329&page=1,321,0,0
+1797726256228,327,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21972,911,4,7,null,0,2703,0
+1797726258931,327,GET Order Items,200,OK,Baca 1-1,text,true,,21972,911,4,7,http://127.0.0.1:8000/order-items?search=0cbfb2c1-a5d3-4660-b555-ac1fa209db45&page=1,324,0,0
+1797726259971,416,GET Login,200,OK,Laporan 2-2,text,true,,17626,124,2,8,http://127.0.0.1:8000/login,411,0,1
+1797726257256,390,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20407,911,5,8,null,0,2970,0
+1797726260225,390,GET Order Items,200,OK,Baca 1-3,text,true,,20407,911,5,8,http://127.0.0.1:8000/order-items?search=2d384f5e-7bcb-4b87-8223-2cb5d8d7874c&page=1,384,0,0
+1797726259259,370,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20287,911,5,8,null,0,1374,0
+1797726260633,370,GET Order Items,200,OK,Baca 1-1,text,true,,20287,911,5,8,http://127.0.0.1:8000/order-items?search=34b94709-9747-4fc2-80bf-a1cefbfc000f&page=1,366,0,0
+1797726259201,358,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20434,911,5,8,null,0,1566,0
+1797726260767,358,GET Order Items,200,OK,Baca 1-2,text,true,,20434,911,5,8,http://127.0.0.1:8000/order-items?search=278ad3da-dc07-44ba-bd76-dc2fb40cf7a5&page=1,355,0,0
+1797726249600,9575,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,26686,870,2,8,null,0,2319,0
+1797726251918,9575,GET Report,200,OK,Laporan 2-1,text,true,,26686,870,2,8,http://127.0.0.1:8000/reports?month=2026-12,9571,0,0
+1797726259950,2210,POST Login,200,OK,Baca 1-4,text,true,,21080,1887,5,8,http://127.0.0.1:8000/dashboard,661,0,0
+1797726259950,667,POST Login-0,302,Found,Baca 1-4,text,true,,1630,1029,5,8,http://127.0.0.1:8000/login,661,0,0
+1797726260618,1542,POST Login-1,200,OK,Baca 1-4,text,true,,19450,858,5,8,http://127.0.0.1:8000/dashboard,1538,0,0
+1797726261126,597,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20431,911,5,8,null,0,1130,0
+1797726262255,597,GET Order Items,200,OK,Baca 1-2,text,true,,20431,911,5,8,http://127.0.0.1:8000/order-items?search=a76dbeb0-ad89-4d37-83d0-7ed836ed0b9f&page=1,592,0,0
+1797726262303,701,GET Login,200,OK,Baca 1-5,text,true,,17626,124,5,8,http://127.0.0.1:8000/login,695,0,2
+1797726261736,1479,POST Login,200,OK,Laporan 2-2,text,true,,21080,1887,2,8,http://127.0.0.1:8000/dashboard,701,0,0
+1797726261736,707,POST Login-0,302,Found,Laporan 2-2,text,true,,1630,1029,2,8,http://127.0.0.1:8000/login,701,0,0
+1797726262443,772,POST Login-1,200,OK,Laporan 2-2,text,true,,19450,858,2,8,http://127.0.0.1:8000/dashboard,767,0,0
+1797726260616,630,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20416,911,5,8,null,0,2656,0
+1797726263271,630,GET Order Items,200,OK,Baca 1-3,text,true,,20416,911,5,8,http://127.0.0.1:8000/order-items?search=00570288-09da-4b67-93c9-62f7467fb12e&page=1,625,0,0
+1797726258107,2272,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62395,3847,1,9,null,0,3997,0
+1797726260352,756,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30702,1970,1,8,http://127.0.0.1:8000/katalog,386,0,0
+1797726260352,389,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,8,http://127.0.0.1:8000/keranjang/tambah/7dcb58b5-3854-4391-8075-7117548947aa,386,0,0
+1797726260742,366,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29082,896,1,8,http://127.0.0.1:8000/katalog,363,0,0
+1797726262859,1516,POST Checkout,200,OK,Tulis 3-1,text,true,,31693,1877,1,9,http://127.0.0.1:8000/pesanan-saya,685,0,0
+1797726262859,692,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,9,http://127.0.0.1:8000/checkout,685,0,0
+1797726263552,823,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30048,861,1,9,http://127.0.0.1:8000/pesanan-saya,818,0,0
+1797726262160,613,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,21685,911,6,9,null,0,1633,0
+1797726263792,613,GET Order Items,200,OK,Baca 1-4,text,true,,21685,911,6,9,http://127.0.0.1:8000/order-items?search=6fb764ee-9249-40fa-b411-0c49ffc2fd62&page=1,608,0,0
+1797726261005,603,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21155,911,6,9,null,0,2917,0
+1797726263921,603,GET Order Items,200,OK,Baca 1-1,text,true,,21155,911,6,9,http://127.0.0.1:8000/order-items?search=29495bdb-6aa0-44e6-a0e3-acb17ec31d74&page=1,599,0,0
+1797726262854,576,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20007,911,6,9,null,0,1707,0
+1797726264560,576,GET Order Items,200,OK,Baca 1-2,text,true,,20007,911,6,9,http://127.0.0.1:8000/order-items?search=d2b530f4-22b3-46f0-9389-c3b8909e2d4f&page=1,571,0,0
+1797726264527,583,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20721,911,6,9,null,0,1357,0
+1797726265883,583,GET Order Items,200,OK,Baca 1-1,text,true,,20721,911,6,9,http://127.0.0.1:8000/order-items?search=7a0cec9c-3e16-4e42-8bf8-84f23f5e11de&page=1,578,0,0
+1797726265844,667,GET Login,200,OK,Baca 1-6,text,true,,17626,124,6,9,http://127.0.0.1:8000/login,661,0,1
+1797726263903,607,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20428,911,6,9,null,0,2118,0
+1797726266020,607,GET Order Items,200,OK,Baca 1-3,text,true,,20428,911,6,9,http://127.0.0.1:8000/order-items?search=d5ea4ed6-b8ae-4176-a8c8-058f41453711&page=1,602,0,0
+1797726265330,2070,POST Login,200,OK,Baca 1-5,text,true,,20945,1893,6,9,http://127.0.0.1:8000/dashboard,1098,0,0
+1797726265330,1104,POST Login-0,302,Found,Baca 1-5,text,true,,1630,1035,6,9,http://127.0.0.1:8000/login,1098,0,0
+1797726266435,965,POST Login-1,200,OK,Baca 1-5,text,true,,19315,858,6,9,http://127.0.0.1:8000/dashboard,960,0,0
+1797726264407,619,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20866,911,6,9,null,0,2554,0
+1797726266960,619,GET Order Items,200,OK,Baca 1-4,text,true,,20866,911,6,9,http://127.0.0.1:8000/order-items?search=0d252a34-5dc8-4c1d-b9d4-e5f5a3eb685e&page=1,615,0,0
+1797726265138,636,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20863,911,6,9,null,0,1845,0
+1797726266982,636,GET Order Items,200,OK,Baca 1-2,text,true,,20863,911,6,9,http://127.0.0.1:8000/order-items?search=2904b7a2-02cb-464e-8b1d-cffc26eb9ea7&page=1,631,0,0
+1797726266468,462,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20711,911,7,10,null,0,1538,0
+1797726268005,462,GET Order Items,200,OK,Baca 1-1,text,true,,20711,911,7,10,http://127.0.0.1:8000/order-items?search=ebadf5e4-22fc-4a78-ba3b-856d09496f1b&page=1,459,0,0
+1797726266628,368,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,21255,911,7,10,null,0,1857,0
+1797726268484,368,GET Order Items,200,OK,Baca 1-3,text,true,,21255,911,7,10,http://127.0.0.1:8000/order-items?search=f2f9704d-5be9-46a3-94fc-c89783851ccc&page=1,366,0,0
+1797726267582,346,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20860,911,7,10,null,0,1038,0
+1797726268620,346,GET Order Items,200,OK,Baca 1-4,text,true,,20860,911,7,10,http://127.0.0.1:8000/order-items?search=608d0cc9-9050-41c8-86cc-ea1315629900&page=1,342,0,0
+1797726267401,342,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21982,911,7,10,null,0,1282,0
+1797726268682,342,GET Order Items,200,OK,Baca 1-5,text,true,,21982,911,7,10,http://127.0.0.1:8000/order-items?search=a0560ee2-6d92-48d3-8cdf-ebff35215a1d&page=1,338,0,0
+1797726267608,1514,POST Login,200,OK,Baca 1-6,text,true,,20945,1893,7,10,http://127.0.0.1:8000/dashboard,921,0,0
+1797726267608,925,POST Login-0,302,Found,Baca 1-6,text,true,,1630,1035,7,10,http://127.0.0.1:8000/login,921,0,0
+1797726268533,589,POST Login-1,200,OK,Baca 1-6,text,true,,19315,858,7,10,http://127.0.0.1:8000/dashboard,586,0,0
+1797726268469,345,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21537,911,7,10,null,0,1071,0
+1797726269539,345,GET Order Items,200,OK,Baca 1-1,text,true,,21537,911,7,10,http://127.0.0.1:8000/order-items?search=5036e53d-fcf0-462b-9c7c-cbc8e3d6b1d7&page=1,342,0,0
+1797726264377,2022,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62368,3847,1,10,null,0,3611,0
+1797726265615,1222,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30684,1970,1,9,http://127.0.0.1:8000/katalog,566,0,0
+1797726265615,571,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,9,http://127.0.0.1:8000/keranjang/tambah/75520c0a-74da-4cbd-9ff5-ebbd5fbb794c,566,0,0
+1797726266186,651,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29064,896,1,9,http://127.0.0.1:8000/katalog,645,0,0
+1797726269209,800,POST Checkout,200,OK,Tulis 3-1,text,true,,31684,1877,1,10,http://127.0.0.1:8000/pesanan-saya,410,0,0
+1797726269209,414,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,410,0,0
+1797726269623,386,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30039,861,1,10,http://127.0.0.1:8000/pesanan-saya,383,0,0
+1797726267619,415,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20854,911,7,10,null,0,2523,0
+1797726270141,415,GET Order Items,200,OK,Baca 1-2,text,true,,20854,911,7,10,http://127.0.0.1:8000/order-items?search=9ec038b3-a0cc-4b6b-a400-36497b841edc&page=1,412,0,0
+1797726269026,404,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21949,911,7,10,null,0,1375,0
+1797726270400,404,GET Order Items,200,OK,Baca 1-5,text,true,,21949,911,7,10,http://127.0.0.1:8000/order-items?search=8d01863e-f9fc-489a-88fe-a9592b27cd85&page=1,401,0,0
+1797726268967,339,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,21243,911,7,10,null,0,2173,0
+1797726271140,339,GET Order Items,200,OK,Baca 1-4,text,true,,21243,911,7,10,http://127.0.0.1:8000/order-items?search=ab6a23b0-d866-4a74-a342-8a3792d6591d&page=1,335,0,0
+1797726268854,345,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20002,911,7,10,null,0,2330,0
+1797726271183,345,GET Order Items,200,OK,Baca 1-3,text,true,,20002,911,7,10,http://127.0.0.1:8000/order-items?search=683d78da-bb36-4462-aa26-a6a5632350bc&page=1,342,0,0
+1797726269123,345,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21988,911,7,10,null,0,2174,0
+1797726271296,345,GET Order Items,200,OK,Baca 1-6,text,true,,21988,911,7,10,http://127.0.0.1:8000/order-items?search=709da001-c445-4693-a1f9-eb71c819fd05&page=1,342,0,0
+1797726271316,418,GET Login,200,OK,Baca 1-7,text,true,,17626,124,7,10,http://127.0.0.1:8000/login,414,0,1
+1797726269885,419,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21550,911,7,10,null,0,2100,0
+1797726271984,419,GET Order Items,200,OK,Baca 1-1,text,true,,21550,911,7,10,http://127.0.0.1:8000/order-items?search=9e0b0643-db9d-4446-bdf5-d2c06f9c2cc8&page=1,413,0,0
+1797726270558,499,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21262,911,7,10,null,0,1540,0
+1797726272097,499,GET Order Items,200,OK,Baca 1-2,text,true,,21262,911,7,10,http://127.0.0.1:8000/order-items?search=a1ce48dd-2ee5-4f62-9a72-26d5a12d8501&page=1,494,0,0
+1797726270805,618,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21141,911,7,10,null,0,1519,0
+1797726272323,618,GET Order Items,200,OK,Baca 1-5,text,true,,21141,911,7,10,http://127.0.0.1:8000/order-items?search=c7c9c1f7-ae90-41e4-8900-a2e91295d562&page=1,613,0,0
+1797726271529,612,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,21259,911,7,10,null,0,1291,0
+1797726272819,612,GET Order Items,200,OK,Baca 1-3,text,true,,21259,911,7,10,http://127.0.0.1:8000/order-items?search=fa5dc647-d6d7-45c1-8693-a71e089c1463&page=1,608,0,0
+1797726261494,10606,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31983,870,2,10,null,0,1345,0
+1797726262838,10606,GET Report,200,OK,Laporan 2-1,text,true,,31983,870,2,10,http://127.0.0.1:8000/reports?month=2026-10,10600,0,0
+1797726271480,593,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,21262,911,7,10,null,0,2122,0
+1797726273602,593,GET Order Items,200,OK,Baca 1-4,text,true,,21262,911,7,10,http://127.0.0.1:8000/order-items?search=6b142fab-702c-4c84-91b9-76a1efd88011&page=1,588,0,0
+1797726271643,589,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21959,911,7,10,null,0,2401,0
+1797726274043,589,GET Order Items,200,OK,Baca 1-6,text,true,,21959,911,7,10,http://127.0.0.1:8000/order-items?search=5b24e0f5-a3fb-49b2-a8c9-6714b86f8dd5&page=1,584,0,0
+1797726273335,2084,POST Login,200,OK,Baca 1-7,text,true,,20945,1893,7,10,http://127.0.0.1:8000/dashboard,1125,0,0
+1797726273335,1132,POST Login-0,302,Found,Baca 1-7,text,true,,1630,1035,7,10,http://127.0.0.1:8000/login,1125,0,0
+1797726274467,952,POST Login-1,200,OK,Baca 1-7,text,true,,19315,858,7,10,http://127.0.0.1:8000/dashboard,948,0,0
+1797726272405,613,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21984,911,7,10,null,0,2423,0
+1797726274827,613,GET Order Items,200,OK,Baca 1-1,text,true,,21984,911,7,10,http://127.0.0.1:8000/order-items?search=cdce65e5-3978-4154-bbdc-79706156b0ef&page=1,607,0,0
+1797726272599,598,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20851,911,7,10,null,0,2932,0
+1797726275530,598,GET Order Items,200,OK,Baca 1-2,text,true,,20851,911,7,10,http://127.0.0.1:8000/order-items?search=5531ee95-7d18-461e-a0a3-abc4dbb7ca1d&page=1,593,0,0
+1797726272942,601,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21145,911,7,10,null,0,2917,0
+1797726275858,601,GET Order Items,200,OK,Baca 1-5,text,true,,21145,911,7,10,http://127.0.0.1:8000/order-items?search=9e1ee176-732a-43cc-b566-e5598d1c3e7f&page=1,595,0,0
+1797726273434,597,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20837,911,7,10,null,0,2610,0
+1797726276044,597,GET Order Items,200,OK,Baca 1-3,text,true,,20837,911,7,10,http://127.0.0.1:8000/order-items?search=03657d61-4166-49ee-b695-060cb5c204cf&page=1,593,0,0
+1797726274635,628,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21547,911,7,10,null,0,1589,0
+1797726276223,628,GET Order Items,200,OK,Baca 1-6,text,true,,21547,911,7,10,http://127.0.0.1:8000/order-items?search=4e4e20b1-1a17-455f-bd6a-8af05dccc5db&page=1,622,0,0
+1797726274196,603,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20838,911,7,10,null,0,2264,0
+1797726276459,603,GET Order Items,200,OK,Baca 1-4,text,true,,20838,911,7,10,http://127.0.0.1:8000/order-items?search=ed976e16-a6b1-4e82-95ac-0a3d3fcc6c51&page=1,598,0,0
+1797726270011,2610,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62385,3847,1,10,null,0,4761,0
+1797726272689,1226,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30693,1970,1,10,http://127.0.0.1:8000/katalog,579,0,0
+1797726272689,584,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/69d74b09-c904-4b97-b54c-ab425aa2506c,579,0,0
+1797726273274,641,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29073,896,1,10,http://127.0.0.1:8000/katalog,636,0,0
+1797726275997,1384,POST Checkout,200,OK,Tulis 3-1,text,true,,31692,1877,1,10,http://127.0.0.1:8000/pesanan-saya,691,0,0
+1797726275997,698,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,691,0,0
+1797726276695,686,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30047,861,1,10,http://127.0.0.1:8000/pesanan-saya,680,0,0
+1797726275421,633,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21149,911,7,10,null,0,1598,0
+1797726277018,633,GET Order Items,200,OK,Baca 1-7,text,true,,21149,911,7,10,http://127.0.0.1:8000/order-items?search=a6c1ee4f-3eea-47ea-b473-c68b3560ec21&page=1,628,0,0
+1797726263216,13193,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31713,870,2,10,null,0,2111,0
+1797726265325,13193,GET Report,200,OK,Laporan 2-2,text,true,,31713,870,2,10,http://127.0.0.1:8000/reports?month=2026-11,13187,0,0
+1797726276460,604,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21540,911,7,10,null,0,1499,0
+1797726277959,604,GET Order Items,200,OK,Baca 1-5,text,true,,21540,911,7,10,http://127.0.0.1:8000/order-items?search=7e76112f-060c-4f42-9328-15e9004f9559&page=1,598,0,0
+1797726276643,595,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,19989,911,7,10,null,0,1377,0
+1797726278019,595,GET Order Items,200,OK,Baca 1-3,text,true,,19989,911,7,10,http://127.0.0.1:8000/order-items?search=5cdc5e8e-08e2-481a-9b9d-0d97c20cbd60&page=1,591,0,0
+1797726276852,594,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21975,911,7,10,null,0,1229,0
+1797726278080,594,GET Order Items,200,OK,Baca 1-6,text,true,,21975,911,7,10,http://127.0.0.1:8000/order-items?search=ab759cff-cbd2-45a9-85e0-cd1f132e0842&page=1,589,0,0
+1797726275442,599,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21545,911,7,10,null,0,2643,0
+1797726278084,599,GET Order Items,200,OK,Baca 1-1,text,true,,21545,911,7,10,http://127.0.0.1:8000/order-items?search=7585c59f-c621-4537-b3d8-9d9ddc66932e&page=1,594,0,0
+1797726277065,598,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20449,911,7,10,null,0,1074,0
+1797726278138,598,GET Order Items,200,OK,Baca 1-4,text,true,,20449,911,7,10,http://127.0.0.1:8000/order-items?search=520c7b56-57ab-4fa3-a69e-3369b28789c2&page=1,593,0,0
+1797726276131,610,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20001,911,7,10,null,0,2290,0
+1797726278420,610,GET Order Items,200,OK,Baca 1-2,text,true,,20001,911,7,10,http://127.0.0.1:8000/order-items?search=0ebf32c4-4d86-4c42-89a9-0ec6600570be&page=1,605,0,0
+1797726277652,618,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21131,911,7,10,null,0,1631,0
+1797726279282,618,GET Order Items,200,OK,Baca 1-7,text,true,,21131,911,7,10,http://127.0.0.1:8000/order-items?search=5d1f6a6e-7bb6-4913-88a3-a4c9047fd75d&page=1,614,0,0
+1797726278684,620,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21985,911,7,10,null,0,1613,0
+1797726280296,620,GET Order Items,200,OK,Baca 1-1,text,true,,21985,911,7,10,http://127.0.0.1:8000/order-items?search=2c20e6a4-fef8-4ded-b0d0-98de6b964007&page=1,615,0,0
+1797726278739,594,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20836,911,7,10,null,0,1807,0
+1797726280546,594,GET Order Items,200,OK,Baca 1-4,text,true,,20836,911,7,10,http://127.0.0.1:8000/order-items?search=32d333fa-73da-488e-898c-50a60c48c4a3&page=1,587,0,0
+1797726278616,616,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20836,911,7,10,null,0,2312,0
+1797726280928,616,GET Order Items,200,OK,Baca 1-3,text,true,,20836,911,7,10,http://127.0.0.1:8000/order-items?search=4f6f3eb2-c79b-4eaa-a76d-527383aa9f67&page=1,610,0,0
+1797726278677,608,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21585,911,7,10,null,0,2318,0
+1797726280994,608,GET Order Items,200,OK,Baca 1-6,text,true,,21585,911,7,10,http://127.0.0.1:8000/order-items?search=e2cac7ae-451f-4277-bee1-f363bfc0f092&page=1,603,0,0
+1797726278566,609,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,20728,911,7,10,null,0,2467,0
+1797726281032,609,GET Order Items,200,OK,Baca 1-5,text,true,,20728,911,7,10,http://127.0.0.1:8000/order-items?search=0940d7f9-3392-4eab-8bff-1cab8ff063fd&page=1,604,0,0
+1797726279032,628,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20848,911,7,10,null,0,2705,0
+1797726281736,628,GET Order Items,200,OK,Baca 1-2,text,true,,20848,911,7,10,http://127.0.0.1:8000/order-items?search=f4f7b327-1ff7-4350-be55-6344535d6c6d&page=1,622,0,0
+1797726277382,2622,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62373,3847,1,10,null,0,2657,0
+1797726278446,1232,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30687,1970,1,10,http://127.0.0.1:8000/katalog,603,0,0
+1797726278446,607,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/49e0f9a6-698c-4546-be28-077034a986a8,603,0,0
+1797726279053,625,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29067,896,1,10,http://127.0.0.1:8000/katalog,620,0,0
+1797726281270,1390,POST Checkout,200,OK,Tulis 3-1,text,true,,31686,1877,1,10,http://127.0.0.1:8000/pesanan-saya,711,0,0
+1797726281270,717,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,711,0,0
+1797726281987,673,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30041,861,1,10,http://127.0.0.1:8000/pesanan-saya,668,0,0
+1797726281643,647,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21955,911,7,10,null,0,1059,0
+1797726282701,647,GET Order Items,200,OK,Baca 1-5,text,true,,21955,911,7,10,http://127.0.0.1:8000/order-items?search=8baac268-bdc6-4dde-b00c-d708e039ebb9&page=1,642,0,0
+1797726279903,626,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21562,911,7,10,null,0,2952,0
+1797726282854,626,GET Order Items,200,OK,Baca 1-7,text,true,,21562,911,7,10,http://127.0.0.1:8000/order-items?search=11aeb0a8-ec0a-45c7-94ab-27d594152e20&page=1,621,0,0
+1797726280917,649,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21136,911,7,10,null,0,1950,0
+1797726282866,649,GET Order Items,200,OK,Baca 1-1,text,true,,21136,911,7,10,http://127.0.0.1:8000/order-items?search=3372db3e-fcde-4eb5-842f-352b51b76148&page=1,643,0,0
+1797726281605,629,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,20300,911,7,10,null,0,1992,0
+1797726283596,629,GET Order Items,200,OK,Baca 1-6,text,true,,20300,911,7,10,http://127.0.0.1:8000/order-items?search=d6806fe0-7bdb-47ee-8263-0646962403dc&page=1,624,0,0
+1797726281545,609,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20427,911,7,10,null,0,2137,0
+1797726283681,609,GET Order Items,200,OK,Baca 1-3,text,true,,20427,911,7,10,http://127.0.0.1:8000/order-items?search=66a52a0c-4270-4b28-b632-f38df68ff4d3&page=1,604,0,0
+1797726281142,630,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20842,911,7,10,null,0,2869,0
+1797726284011,630,GET Order Items,200,OK,Baca 1-4,text,true,,20842,911,7,10,http://127.0.0.1:8000/order-items?search=05ab9875-854a-47be-9853-db9a65ee6749&page=1,624,0,0
+1797726273446,9505,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31650,870,2,10,null,0,1911,0
+1797726275356,9505,GET Report,200,OK,Laporan 2-1,text,true,,31650,870,2,10,http://127.0.0.1:8000/reports?month=2026-09,9499,0,0
+1797726282367,602,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20847,911,7,10,null,0,2363,0
+1797726284730,602,GET Order Items,200,OK,Baca 1-2,text,true,,20847,911,7,10,http://127.0.0.1:8000/order-items?search=fdf54bc0-52e0-4c42-bbae-1b961b010e96&page=1,597,0,0
+1797726284291,595,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20423,911,7,10,null,0,1637,0
+1797726285927,595,GET Order Items,200,OK,Baca 1-3,text,true,,20423,911,7,10,http://127.0.0.1:8000/order-items?search=f500c9b5-ebf4-4d68-812b-64578e643690&page=1,591,0,0
+1797726283483,592,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,20711,911,7,10,null,0,2494,0
+1797726285976,592,GET Order Items,200,OK,Baca 1-7,text,true,,20711,911,7,10,http://127.0.0.1:8000/order-items?search=bbcf5d5c-c290-4028-85d8-f020b04df548&page=1,587,0,0
+1797726283516,595,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21129,911,7,10,null,0,2495,0
+1797726286010,595,GET Order Items,200,OK,Baca 1-1,text,true,,21129,911,7,10,http://127.0.0.1:8000/order-items?search=4999f8e5-086e-41e1-91e1-270b04213828&page=1,586,0,0
+1797726284227,597,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21161,911,7,10,null,0,1841,0
+1797726286068,597,GET Order Items,200,OK,Baca 1-6,text,true,,21161,911,7,10,http://127.0.0.1:8000/order-items?search=5b8941e9-79ce-4df8-a04f-a12c9cd218fc&page=1,593,0,0
+1797726283350,628,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,20696,911,7,10,null,0,2800,0
+1797726286149,628,GET Order Items,200,OK,Baca 1-5,text,true,,20696,911,7,10,http://127.0.0.1:8000/order-items?search=b3b4982d-7b0c-429f-bf6b-706616010944&page=1,622,0,0
+1797726285333,612,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21650,911,7,10,null,0,1684,0
+1797726287016,612,GET Order Items,200,OK,Baca 1-2,text,true,,21650,911,7,10,http://127.0.0.1:8000/order-items?search=b6b9a622-fd56-4d02-bf53-c4ad72a4485d&page=1,608,0,0
+1797726284643,641,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,21271,911,7,10,null,0,2405,0
+1797726287048,641,GET Order Items,200,OK,Baca 1-4,text,true,,21271,911,7,10,http://127.0.0.1:8000/order-items?search=f2c3af6d-802d-4250-a496-577a7cc32ec1&page=1,636,0,0
+1797726286607,639,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20712,911,7,10,null,0,1145,0
+1797726287753,639,GET Order Items,200,OK,Baca 1-1,text,true,,20712,911,7,10,http://127.0.0.1:8000/order-items?search=3bed24ea-7502-428b-a5fe-b9624d1dc3cc&page=1,634,0,0
+1797726278521,8450,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31980,870,2,10,null,0,1738,0
+1797726280258,8450,GET Report,200,OK,Laporan 2-2,text,true,,31980,870,2,10,http://127.0.0.1:8000/reports?month=2026-08,8445,0,0
+1797726286666,600,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21131,911,7,10,null,0,2445,0
+1797726289111,600,GET Order Items,200,OK,Baca 1-6,text,true,,21131,911,7,10,http://127.0.0.1:8000/order-items?search=c6807106-29af-44af-a6d8-f4333d0d76c6&page=1,595,0,0
+1797726286525,665,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20437,911,7,10,null,0,2784,0
+1797726289309,665,GET Order Items,200,OK,Baca 1-3,text,true,,20437,911,7,10,http://127.0.0.1:8000/order-items?search=a63f47d6-ec8c-408d-9c21-f6aeaebb3761&page=1,658,0,0
+1797726286570,659,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21114,911,7,10,null,0,2965,0
+1797726289535,659,GET Order Items,200,OK,Baca 1-7,text,true,,21114,911,7,10,http://127.0.0.1:8000/order-items?search=984c85b9-d388-43ce-a1d5-a554bae90cf8&page=1,654,0,0
+1797726286779,696,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21159,911,7,10,null,0,2741,0
+1797726289520,696,GET Order Items,200,OK,Baca 1-5,text,true,,21159,911,7,10,http://127.0.0.1:8000/order-items?search=4375f4d5-bfc0-4467-ad83-a199f468b999&page=1,691,0,0
+1797726282661,2587,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62366,3847,1,10,null,0,5096,0
+1797726285190,1213,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30685,1970,1,10,http://127.0.0.1:8000/katalog,582,0,0
+1797726285190,587,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/4791f64d-40cd-4c34-98cf-e8ee7fa64070,582,0,0
+1797726285777,626,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29065,896,1,10,http://127.0.0.1:8000/katalog,621,0,0
+1797726288970,1374,POST Checkout,200,OK,Tulis 3-1,text,true,,31681,1877,1,10,http://127.0.0.1:8000/pesanan-saya,680,0,0
+1797726288970,685,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,680,0,0
+1797726289655,689,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30036,861,1,10,http://127.0.0.1:8000/pesanan-saya,683,0,0
+1797726288393,641,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21127,911,7,10,null,0,1474,0
+1797726289867,641,GET Order Items,200,OK,Baca 1-1,text,true,,21127,911,7,10,http://127.0.0.1:8000/order-items?search=250a6790-0ccc-4a7d-9b68-a17b4ef2f0b7&page=1,636,0,0
+1797726287691,608,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20007,911,7,10,null,0,2615,0
+1797726290306,608,GET Order Items,200,OK,Baca 1-4,text,true,,20007,911,7,10,http://127.0.0.1:8000/order-items?search=0744055f-5e69-4057-8150-419fc4b33b09&page=1,603,0,0
+1797726287629,598,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21261,911,7,10,null,0,2860,0
+1797726290490,598,GET Order Items,200,OK,Baca 1-2,text,true,,21261,911,7,10,http://127.0.0.1:8000/order-items?search=55bef085-cb68-41a2-8673-375176cdc12a&page=1,594,0,0
+1797726290197,590,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21547,911,7,10,null,0,1044,0
+1797726291240,590,GET Order Items,200,OK,Baca 1-7,text,true,,21547,911,7,10,http://127.0.0.1:8000/order-items?search=964f5e20-cb7a-4244-bb15-6d89c63bad20&page=1,585,0,0
+1797726289714,630,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21122,911,7,10,null,0,1964,0
+1797726291677,630,GET Order Items,200,OK,Baca 1-6,text,true,,21122,911,7,10,http://127.0.0.1:8000/order-items?search=9f6d0a6b-54bc-4b16-80ae-078c101bdec4&page=1,625,0,0
+1797726291091,631,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21270,911,7,10,null,0,1315,0
+1797726292405,631,GET Order Items,200,OK,Baca 1-2,text,true,,21270,911,7,10,http://127.0.0.1:8000/order-items?search=005a1bb1-31bd-4a4c-a21c-345a17dc0b4f&page=1,626,0,0
+1797726289976,605,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20002,911,7,10,null,0,2650,0
+1797726292625,605,GET Order Items,200,OK,Baca 1-3,text,true,,20002,911,7,10,http://127.0.0.1:8000/order-items?search=1b843674-d001-42be-9010-2b86de39d790&page=1,600,0,0
+1797726290915,596,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,21667,911,7,10,null,0,1806,0
+1797726292719,596,GET Order Items,200,OK,Baca 1-4,text,true,,21667,911,7,10,http://127.0.0.1:8000/order-items?search=b9be7217-dd97-47c7-801d-2249cf7464e3&page=1,591,0,0
+1797726290217,615,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21124,911,7,10,null,0,2828,0
+1797726293043,615,GET Order Items,200,OK,Baca 1-5,text,true,,21124,911,7,10,http://127.0.0.1:8000/order-items?search=f898249e-4d91-4896-99ec-ce627ae32627&page=1,611,0,0
+1797726290510,644,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20719,911,7,10,null,0,2537,0
+1797726293045,644,GET Order Items,200,OK,Baca 1-1,text,true,,20719,911,7,10,http://127.0.0.1:8000/order-items?search=6e085f55-1d70-483d-92d0-7c6e3ef8b8e5&page=1,639,0,0
+1797726291831,644,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21122,911,7,10,null,0,1954,0
+1797726293783,644,GET Order Items,200,OK,Baca 1-7,text,true,,21122,911,7,10,http://127.0.0.1:8000/order-items?search=e1da5d03-a649-4b85-9714-f075a406d508&page=1,639,0,0
+1797726284864,7428,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31974,870,2,10,null,0,2179,0
+1797726287042,7428,GET Report,200,OK,Laporan 2-1,text,true,,31974,870,2,10,http://127.0.0.1:8000/reports?month=2026-07,7422,0,0
+1797726293036,604,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21257,911,7,10,null,0,1793,0
+1797726294828,604,GET Order Items,200,OK,Baca 1-2,text,true,,21257,911,7,10,http://127.0.0.1:8000/order-items?search=ee2af1bb-4b51-4a65-add9-7e7bb6200b95&page=1,599,0,0
+1797726292309,620,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,20710,911,7,10,null,0,2544,0
+1797726294851,620,GET Order Items,200,OK,Baca 1-6,text,true,,20710,911,7,10,http://127.0.0.1:8000/order-items?search=d5223309-69a2-4e57-ad17-271c7bf88f40&page=1,616,0,0
+1797726293661,607,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21128,911,7,10,null,0,1605,0
+1797726295266,607,GET Order Items,200,OK,Baca 1-5,text,true,,21128,911,7,10,http://127.0.0.1:8000/order-items?search=5ca31216-7f62-4b28-bca8-472465aca990&page=1,602,0,0
+1797726293316,613,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20421,911,7,10,null,0,2520,0
+1797726295835,613,GET Order Items,200,OK,Baca 1-4,text,true,,20421,911,7,10,http://127.0.0.1:8000/order-items?search=f2990378-ddc4-4435-bf3a-a4c841e92e54&page=1,608,0,0
+1797726293690,600,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20712,911,7,10,null,0,2240,0
+1797726295929,600,GET Order Items,200,OK,Baca 1-1,text,true,,20712,911,7,10,http://127.0.0.1:8000/order-items?search=ce0e7cb7-9a07-4fd4-9e94-7c61dbf2be37&page=1,595,0,0
+1797726293231,601,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20000,911,7,10,null,0,2812,0
+1797726296042,601,GET Order Items,200,OK,Baca 1-3,text,true,,20000,911,7,10,http://127.0.0.1:8000/order-items?search=834f1967-eff7-471b-a3fe-1aa74819a7d4&page=1,597,0,0
+1797726294429,614,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21139,911,7,10,null,0,1820,0
+1797726296248,614,GET Order Items,200,OK,Baca 1-7,text,true,,21139,911,7,10,http://127.0.0.1:8000/order-items?search=f06c1c3f-ded5-4f8f-9506-fa647ad7f1b4&page=1,609,0,0
+1797726295433,625,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21256,911,7,10,null,0,1605,0
+1797726297037,625,GET Order Items,200,OK,Baca 1-2,text,true,,21256,911,7,10,http://127.0.0.1:8000/order-items?search=a85f67c4-1e97-4213-962d-62981bf319f4&page=1,620,0,0
+1797726288712,6444,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31640,870,2,10,null,0,2519,0
+1797726291230,6444,GET Report,200,OK,Laporan 2-2,text,true,,31640,870,2,10,http://127.0.0.1:8000/reports?month=2026-06,6439,0,0
+1797726290346,2685,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62372,3847,1,10,null,0,5390,0
+1797726293013,1257,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30694,1970,1,10,http://127.0.0.1:8000/katalog,599,0,0
+1797726293013,604,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/43655917-dc68-45c4-97cc-ffa8201e2e4d,599,0,0
+1797726293617,653,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29074,896,1,10,http://127.0.0.1:8000/katalog,648,0,0
+1797726296992,1428,POST Checkout,200,OK,Tulis 3-1,text,true,,31678,1877,1,10,http://127.0.0.1:8000/pesanan-saya,717,0,0
+1797726296992,723,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,717,0,0
+1797726297717,703,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30033,861,1,10,http://127.0.0.1:8000/pesanan-saya,698,0,0
+1797726296450,639,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20020,911,7,10,null,0,1535,0
+1797726297986,639,GET Order Items,200,OK,Baca 1-4,text,true,,20020,911,7,10,http://127.0.0.1:8000/order-items?search=fe6c8142-62f3-43cb-bc7a-1888e720a94e&page=1,634,0,0
+1797726295474,636,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21557,911,7,10,null,0,2700,0
+1797726298174,636,GET Order Items,200,OK,Baca 1-6,text,true,,21557,911,7,10,http://127.0.0.1:8000/order-items?search=cd815382-3e67-4b51-a28e-594122ddb10e&page=1,631,0,0
+1797726295874,615,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21139,911,7,10,null,0,2351,0
+1797726298226,615,GET Order Items,200,OK,Baca 1-5,text,true,,21139,911,7,10,http://127.0.0.1:8000/order-items?search=ff110a86-b46a-466d-94bf-e31be63d208f&page=1,610,0,0
+1797726296863,670,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21132,911,7,10,null,0,1758,0
+1797726298621,670,GET Order Items,200,OK,Baca 1-7,text,true,,21132,911,7,10,http://127.0.0.1:8000/order-items?search=46dfbefa-7c50-402a-8186-8599d264e3bd&page=1,665,0,0
+1797726296530,633,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21116,911,7,10,null,0,2464,0
+1797726298994,633,GET Order Items,200,OK,Baca 1-1,text,true,,21116,911,7,10,http://127.0.0.1:8000/order-items?search=b1a9f9b1-5c0a-4da9-a430-8cc2436d8aff&page=1,628,0,0
+1797726296645,621,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,19997,911,7,10,null,0,2781,0
+1797726299426,621,GET Order Items,200,OK,Baca 1-3,text,true,,19997,911,7,10,http://127.0.0.1:8000/order-items?search=ada8adf3-22ba-46c6-8130-18b98f63cbd0&page=1,615,0,0
+1797726297664,609,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21253,911,7,10,null,0,2220,0
+1797726299884,609,GET Order Items,200,OK,Baca 1-2,text,true,,21253,911,7,10,http://127.0.0.1:8000/order-items?search=21a208e9-baed-42e2-905d-ff4686e8cf52&page=1,604,0,0
+1797726299293,649,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21136,911,7,10,null,0,1179,0
+1797726300471,649,GET Order Items,200,OK,Baca 1-7,text,true,,21136,911,7,10,http://127.0.0.1:8000/order-items?search=054918bd-4755-4d53-b07e-11a91df8d872&page=1,644,0,0
+1797726298626,651,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20425,911,7,10,null,0,1987,0
+1797726300612,651,GET Order Items,200,OK,Baca 1-4,text,true,,20425,911,7,10,http://127.0.0.1:8000/order-items?search=c6661f57-a855-47f4-baa1-43f275cc8226&page=1,646,0,0
+1797726298842,658,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21548,911,7,10,null,0,1919,0
+1797726300760,658,GET Order Items,200,OK,Baca 1-5,text,true,,21548,911,7,10,http://127.0.0.1:8000/order-items?search=dd8c7b6a-4a0e-4850-9603-64705808e85f&page=1,653,0,0
+1797726298812,622,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,20719,911,7,10,null,0,2195,0
+1797726301006,622,GET Order Items,200,OK,Baca 1-6,text,true,,20719,911,7,10,http://127.0.0.1:8000/order-items?search=39dc8edb-2298-4582-8f9c-10e72907c9ff&page=1,617,0,0
+1797726300051,634,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20011,911,7,10,null,0,1679,0
+1797726301729,634,GET Order Items,200,OK,Baca 1-3,text,true,,20011,911,7,10,http://127.0.0.1:8000/order-items?search=13040b68-e080-492a-8d05-948acf66fdd3&page=1,629,0,0
+1797726300495,613,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20834,911,7,10,null,0,1256,0
+1797726301751,613,GET Order Items,200,OK,Baca 1-2,text,true,,20834,911,7,10,http://127.0.0.1:8000/order-items?search=dfb4c98c-583e-4f12-a2cc-269c5c012ad6&page=1,608,0,0
+1797726299628,627,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20710,911,7,10,null,0,2407,0
+1797726302035,627,GET Order Items,200,OK,Baca 1-1,text,true,,20710,911,7,10,http://127.0.0.1:8000/order-items?search=3a1e2e22-c69f-424b-85a9-10facab8d09f&page=1,621,0,0
+1797726301421,615,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,20709,911,7,10,null,0,1195,0
+1797726302615,615,GET Order Items,200,OK,Baca 1-5,text,true,,20709,911,7,10,http://127.0.0.1:8000/order-items?search=caf9b75d-26fc-4f98-b4e2-0e40cb082d56&page=1,609,0,0
+1797726294472,6223,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31971,870,2,10,null,0,2623,0
+1797726297095,6223,GET Report,200,OK,Laporan 2-1,text,true,,31971,870,2,10,http://127.0.0.1:8000/reports?month=2026-05,6217,0,0
+1797726301629,587,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21127,911,7,10,null,0,2003,0
+1797726303631,587,GET Order Items,200,OK,Baca 1-6,text,true,,21127,911,7,10,http://127.0.0.1:8000/order-items?search=8b1fa3f0-3f47-4140-98e8-7b703be9c278&page=1,583,0,0
+1797726301122,588,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21556,911,7,10,null,0,2546,0
+1797726303667,588,GET Order Items,200,OK,Baca 1-7,text,true,,21556,911,7,10,http://127.0.0.1:8000/order-items?search=e00f4c2d-52da-4ec4-ac68-865a07f87a5d&page=1,583,0,0
+1797726301264,581,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20446,911,7,10,null,0,2565,0
+1797726303828,581,GET Order Items,200,OK,Baca 1-4,text,true,,20446,911,7,10,http://127.0.0.1:8000/order-items?search=8d0963c0-3c09-480c-8ac8-69aca3f87613&page=1,576,0,0
+1797726297675,5338,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31641,870,2,10,null,0,1408,0
+1797726299083,5338,GET Report,200,OK,Laporan 2-2,text,true,,31641,870,2,10,http://127.0.0.1:8000/reports?month=2026-04,5332,0,0
+1797726302664,581,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20284,911,7,10,null,0,1355,2
+1797726304019,581,GET Order Items,200,OK,Baca 1-1,text,true,,20284,911,7,10,http://127.0.0.1:8000/order-items?search=b447e4a8-0b3c-41ed-86b1-b7b132be5f63&page=1,578,0,2
+1797726302365,402,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20838,911,7,10,null,0,2071,0
+1797726304436,402,GET Order Items,200,OK,Baca 1-3,text,true,,20838,911,7,10,http://127.0.0.1:8000/order-items?search=7adebca1-9d3a-479d-a9c6-55c92896fbcb&page=1,398,0,0
+1797726298422,2283,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62376,3847,1,10,null,0,4292,0
+1797726301340,1230,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30693,1970,1,10,http://127.0.0.1:8000/katalog,583,0,0
+1797726301340,588,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/400d96b5-dd98-48dd-a29b-63c8be88e93c,583,0,0
+1797726301928,642,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29073,896,1,10,http://127.0.0.1:8000/katalog,637,0,0
+1797726303943,1053,POST Checkout,200,OK,Tulis 3-1,text,true,,31683,1877,1,10,http://127.0.0.1:8000/pesanan-saya,659,0,0
+1797726303943,662,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,659,0,0
+1797726304605,391,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30038,861,1,10,http://127.0.0.1:8000/pesanan-saya,387,0,0
+1797726302365,322,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21278,911,7,10,null,0,2883,0
+1797726305247,322,GET Order Items,200,OK,Baca 1-2,text,true,,21278,911,7,10,http://127.0.0.1:8000/order-items?search=ee7e5de1-93f7-4fad-a297-e08698927613&page=1,320,0,0
+1797726303231,382,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21156,911,7,10,null,0,2733,0
+1797726305964,382,GET Order Items,200,OK,Baca 1-5,text,true,,21156,911,7,10,http://127.0.0.1:8000/order-items?search=2509edb9-1583-4d15-be69-40a5cfc2b783&page=1,379,0,0
+1797726304256,366,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21965,911,7,10,null,0,2092,0
+1797726306347,366,GET Order Items,200,OK,Baca 1-7,text,true,,21965,911,7,10,http://127.0.0.1:8000/order-items?search=ad2b6f94-bce5-46d8-8765-22ee22953707&page=1,363,0,0
+1797726304220,383,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21549,911,7,10,null,0,2397,0
+1797726306617,383,GET Order Items,200,OK,Baca 1-6,text,true,,21549,911,7,10,http://127.0.0.1:8000/order-items?search=a2a0ad87-031e-45ac-8c30-c2c8268a349e&page=1,378,0,0
+1797726305570,393,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20004,911,7,10,null,0,1199,0
+1797726306769,393,GET Order Items,200,OK,Baca 1-2,text,true,,20004,911,7,10,http://127.0.0.1:8000/order-items?search=67cc6afb-4806-463f-ac50-cafa5d5cef96&page=1,389,0,0
+1797726304839,370,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20020,911,7,10,null,0,1975,0
+1797726306814,370,GET Order Items,200,OK,Baca 1-3,text,true,,20020,911,7,10,http://127.0.0.1:8000/order-items?search=c13a90f1-fcd0-40c7-890a-59615681f0f5&page=1,366,0,0
+1797726304411,336,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,21680,911,7,10,null,0,2942,0
+1797726307353,336,GET Order Items,200,OK,Baca 1-4,text,true,,21680,911,7,10,http://127.0.0.1:8000/order-items?search=36dfaa80-f883-4374-9dba-59b85af278e4&page=1,333,0,0
+1797726304601,349,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21124,911,7,10,null,0,2944,0
+1797726307545,349,GET Order Items,200,OK,Baca 1-1,text,true,,21124,911,7,10,http://127.0.0.1:8000/order-items?search=3bfa183b-7065-4f5e-a712-f224a508819c&page=1,345,0,0
+1797726303320,3506,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31976,870,2,10,null,0,1328,1
+1797726304647,3506,GET Report,200,OK,Laporan 2-1,text,true,,31976,870,2,10,http://127.0.0.1:8000/reports?month=2026-03,3502,0,1
+1797726306347,408,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21987,911,7,10,null,0,1684,0
+1797726308029,408,GET Order Items,200,OK,Baca 1-5,text,true,,21987,911,7,10,http://127.0.0.1:8000/order-items?search=5f6638de-7282-41e0-b5f4-ea3369c9b65b&page=1,403,0,0
+1797726306714,656,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,20709,911,7,10,null,0,1710,0
+1797726308422,656,GET Order Items,200,OK,Baca 1-7,text,true,,20709,911,7,10,http://127.0.0.1:8000/order-items?search=2344e427-58df-47da-964f-a859a6d3f45d&page=1,651,0,0
+1797726307894,608,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21136,911,7,10,null,0,1059,0
+1797726308952,608,GET Order Items,200,OK,Baca 1-1,text,true,,21136,911,7,10,http://127.0.0.1:8000/order-items?search=00c44f0b-794d-4d01-a30a-0b4640db19c2&page=1,603,0,0
+1797726307163,612,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21690,911,7,10,null,0,1815,1
+1797726308976,612,GET Order Items,200,OK,Baca 1-2,text,true,,21690,911,7,10,http://127.0.0.1:8000/order-items?search=f7641c85-e8f6-4885-b78c-cf72f5727753&page=1,606,0,1
+1797726304997,2138,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62371,3847,1,10,null,0,2808,1
+1797726306667,732,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30689,1970,1,10,http://127.0.0.1:8000/katalog,376,0,1
+1797726306667,380,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1621,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/08b89e51-e916-4e60-b82f-e39f332efd56,376,0,1
+1797726307047,352,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29068,896,1,10,http://127.0.0.1:8000/katalog,349,0,0
+1797726308535,1406,POST Checkout,200,OK,Tulis 3-1,text,true,,31682,1877,1,10,http://127.0.0.1:8000/pesanan-saya,732,0,0
+1797726308535,737,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,732,0,0
+1797726309273,668,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30037,861,1,10,http://127.0.0.1:8000/pesanan-saya,663,0,0
+1797726307690,589,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20424,911,7,10,null,0,2075,0
+1797726309763,589,GET Order Items,200,OK,Baca 1-4,text,true,,20424,911,7,10,http://127.0.0.1:8000/order-items?search=6aac1bf7-ecfe-4027-968a-0c27c7da5f0c&page=1,584,0,0
+1797726307185,599,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,21244,911,7,10,null,0,2619,0
+1797726309803,599,GET Order Items,200,OK,Baca 1-3,text,true,,21244,911,7,10,http://127.0.0.1:8000/order-items?search=cca55511-2eb7-4bd7-95f8-0f400421620b&page=1,594,0,0
+1797726307001,611,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,20300,911,7,10,null,0,2904,0
+1797726309903,611,GET Order Items,200,OK,Baca 1-6,text,true,,20300,911,7,10,http://127.0.0.1:8000/order-items?search=a90a710a-73b0-4219-8a30-ef01dc9a8ffa&page=1,606,0,0
+1797726304423,3617,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,30978,870,2,10,null,0,2486,0
+1797726306908,3617,GET Report,200,OK,Laporan 2-2,text,true,,30978,870,2,10,http://127.0.0.1:8000/reports?month=2026-02,3610,0,0
+1797726308439,616,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21550,911,7,10,null,0,1587,0
+1797726310025,616,GET Order Items,200,OK,Baca 1-5,text,true,,21550,911,7,10,http://127.0.0.1:8000/order-items?search=53f6a7f3-e8e7-46d1-89b2-ca11372eded7&page=1,612,0,0
+1797726309080,648,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21140,911,7,10,null,0,1773,0
+1797726310852,648,GET Order Items,200,OK,Baca 1-7,text,true,,21140,911,7,10,http://127.0.0.1:8000/order-items?search=6b51e378-5118-453e-8557-f59cbb8036af&page=1,643,0,0
+1797726309590,659,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21692,911,7,10,null,0,1391,0
+1797726310981,659,GET Order Items,200,OK,Baca 1-2,text,true,,21692,911,7,10,http://127.0.0.1:8000/order-items?search=866f9209-1c2a-4bd4-9c89-1d04fe78edda&page=1,654,0,0
+1797726309561,621,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20292,911,7,10,null,0,2437,0
+1797726311998,621,GET Order Items,200,OK,Baca 1-1,text,true,,20292,911,7,10,http://127.0.0.1:8000/order-items?search=a9a694ef-c369-4cfa-a9f4-5a5d61c25662&page=1,615,0,0
+1797726310353,610,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20833,911,7,10,null,0,1677,0
+1797726312029,610,GET Order Items,200,OK,Baca 1-4,text,true,,20833,911,7,10,http://127.0.0.1:8000/order-items?search=82568eb8-774a-4940-8aa9-d6aa28421e40&page=1,604,0,0
+1797726310403,621,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20425,911,7,10,null,0,1834,0
+1797726312236,621,GET Order Items,200,OK,Baca 1-3,text,true,,20425,911,7,10,http://127.0.0.1:8000/order-items?search=cbc2481e-d63e-4cd2-b59c-0b16280e4d4f&page=1,616,0,0
+1797726310515,626,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21127,911,7,10,null,0,2218,0
+1797726312733,626,GET Order Items,200,OK,Baca 1-6,text,true,,21127,911,7,10,http://127.0.0.1:8000/order-items?search=b7966360-3d8b-41bb-82cf-e645da283e39&page=1,621,0,0
+1797726311642,609,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20847,911,7,10,null,0,1294,0
+1797726312936,609,GET Order Items,200,OK,Baca 1-2,text,true,,20847,911,7,10,http://127.0.0.1:8000/order-items?search=91c52d65-dc77-4a6a-ad4b-54ae73d935f9&page=1,604,0,0
+1797726310643,636,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,20705,911,7,10,null,0,2391,0
+1797726313034,636,GET Order Items,200,OK,Baca 1-5,text,true,,20705,911,7,10,http://127.0.0.1:8000/order-items?search=58e7f517-7a15-495d-88ed-89d8cda0bdb3&page=1,630,0,0
+1797726308154,4358,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31978,870,2,10,null,0,1622,0
+1797726309775,4358,GET Report,200,OK,Laporan 2-1,text,true,,31978,870,2,10,http://127.0.0.1:8000/reports?month=2026-01,4352,0,0
+1797726310526,764,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,26686,870,2,10,null,0,2870,0
+1797726313396,764,GET Report,200,OK,Laporan 2-2,text,true,,26686,870,2,10,http://127.0.0.1:8000/reports?month=2026-12,759,0,0
+1797726311502,586,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21130,911,7,10,null,0,2371,0
+1797726313873,586,GET Order Items,200,OK,Baca 1-7,text,true,,21130,911,7,10,http://127.0.0.1:8000/order-items?search=767a0842-4ffb-4e8b-8489-1d5e90a14f33&page=1,581,0,0
+1797726312859,555,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20445,911,7,10,null,0,1908,2
+1797726314766,555,GET Order Items,200,OK,Baca 1-3,text,true,,20445,911,7,10,http://127.0.0.1:8000/order-items?search=d13243f0-dd20-4b96-bca6-74056fd24e4c&page=1,550,0,2
+1797726313672,564,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21139,911,7,10,null,0,1430,0
+1797726315101,564,GET Order Items,200,OK,Baca 1-5,text,true,,21139,911,7,10,http://127.0.0.1:8000/order-items?search=6afc352c-de22-49e2-94ab-718ab0a8639a&page=1,560,0,0
+1797726312620,594,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20316,911,7,10,null,0,2754,0
+1797726315374,594,GET Order Items,200,OK,Baca 1-1,text,true,,20316,911,7,10,http://127.0.0.1:8000/order-items?search=32cb2eca-098f-46c8-9065-d67ef156ef8a&page=1,589,0,0
+1797726314162,578,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31983,870,2,10,null,0,1261,0
+1797726315423,578,GET Report,200,OK,Laporan 2-2,text,true,,31983,870,2,10,http://127.0.0.1:8000/reports?month=2026-10,573,0,0
+1797726312641,563,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,21270,911,7,10,null,0,2933,0
+1797726315575,563,GET Order Items,200,OK,Baca 1-4,text,true,,21270,911,7,10,http://127.0.0.1:8000/order-items?search=db029003-5e77-4dfe-8d1c-04dcb4b4c809&page=1,558,0,0
+1797726313546,615,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20420,911,7,10,null,0,2610,0
+1797726316155,615,GET Order Items,200,OK,Baca 1-2,text,true,,20420,911,7,10,http://127.0.0.1:8000/order-items?search=844bcc07-09f4-41f7-bb28-3e0de6b52ef4&page=1,611,0,0
+1797726313362,568,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,20715,911,7,10,null,0,2941,0
+1797726316302,568,GET Order Items,200,OK,Baca 1-6,text,true,,20715,911,7,10,http://127.0.0.1:8000/order-items?search=9ff3a568-3791-4c56-b026-7d888e400b49&page=1,564,0,0
+1797726314136,696,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31713,870,2,10,null,0,2139,0
+1797726316275,696,GET Report,200,OK,Laporan 2-1,text,true,,31713,870,2,10,http://127.0.0.1:8000/reports?month=2026-11,692,0,0
+1797726314460,581,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,20298,911,7,10,null,0,2329,0
+1797726316788,581,GET Order Items,200,OK,Baca 1-7,text,true,,20298,911,7,10,http://127.0.0.1:8000/order-items?search=5bf1f8cc-d2d9-4df6-8b3d-b443c1a8e8e3&page=1,577,0,0
+1797726315666,585,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21981,911,7,10,null,0,1175,0
+1797726316840,585,GET Order Items,200,OK,Baca 1-5,text,true,,21981,911,7,10,http://127.0.0.1:8000/order-items?search=751a4795-14c2-40e8-bd29-a159c40e98eb&page=1,580,0,0
+1797726309942,2517,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62371,3847,1,10,null,0,5311,0
+1797726312860,1215,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30690,1970,1,10,http://127.0.0.1:8000/katalog,570,0,0
+1797726312860,575,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/07c933ac-5660-42ee-9bd4-66ee99cc620b,570,0,0
+1797726313436,639,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29070,896,1,10,http://127.0.0.1:8000/katalog,634,0,0
+1797726316468,1302,POST Checkout,200,OK,Tulis 3-1,text,true,,31681,1877,1,10,http://127.0.0.1:8000/pesanan-saya,680,0,0
+1797726316468,685,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,680,0,0
+1797726317153,617,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30036,861,1,10,http://127.0.0.1:8000/pesanan-saya,612,0,0
+1797726315323,567,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20830,911,7,10,null,0,1923,0
+1797726317245,567,GET Order Items,200,OK,Baca 1-3,text,true,,20830,911,7,10,http://127.0.0.1:8000/order-items?search=2f436a3b-6192-409f-b9fd-64c1a1b0ed90&page=1,562,0,0
+1797726316138,559,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20846,911,7,10,null,0,1252,0
+1797726317390,559,GET Order Items,200,OK,Baca 1-4,text,true,,20846,911,7,10,http://127.0.0.1:8000/order-items?search=ab660c51-ddcd-4ce3-b0b4-7c5595781dc4&page=1,554,0,0
+1797726316872,593,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21135,911,7,10,null,0,1710,0
+1797726318580,593,GET Order Items,200,OK,Baca 1-6,text,true,,21135,911,7,10,http://127.0.0.1:8000/order-items?search=a09d1ec5-9a82-497b-85d7-521cab7d2093&page=1,588,0,0
+1797726315970,579,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21131,911,7,10,null,0,2659,0
+1797726318628,579,GET Order Items,200,OK,Baca 1-1,text,true,,21131,911,7,10,http://127.0.0.1:8000/order-items?search=7ea577f1-56d0-444b-9bba-5d9b81ea34d5&page=1,573,0,0
+1797726316002,587,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31650,870,2,10,null,0,2713,0
+1797726318713,587,GET Report,200,OK,Laporan 2-2,text,true,,31650,870,2,10,http://127.0.0.1:8000/reports?month=2026-09,582,0,0
+1797726316772,594,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20422,911,7,10,null,0,2189,0
+1797726318959,594,GET Order Items,200,OK,Baca 1-2,text,true,,20422,911,7,10,http://127.0.0.1:8000/order-items?search=c69d9d80-9022-430e-8e2b-d887d7996ca5&page=1,590,0,0
+1797726316972,574,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31980,870,2,10,null,0,2515,0
+1797726319486,574,GET Report,200,OK,Laporan 2-1,text,true,,31980,870,2,10,http://127.0.0.1:8000/reports?month=2026-08,569,0,0
+1797726317371,556,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21541,911,7,10,null,0,2595,0
+1797726319963,556,GET Order Items,200,OK,Baca 1-7,text,true,,21541,911,7,10,http://127.0.0.1:8000/order-items?search=49123c26-e090-42c7-b240-694b4b79d28f&page=1,552,0,0
+1797726317426,588,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21145,911,7,10,null,0,2616,0
+1797726320041,588,GET Order Items,200,OK,Baca 1-5,text,true,,21145,911,7,10,http://127.0.0.1:8000/order-items?search=c51c61f6-5c91-47ad-8215-09138c11f615&page=1,583,0,0
+1797726319175,577,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21141,911,7,10,null,0,1125,0
+1797726320299,577,GET Order Items,200,OK,Baca 1-6,text,true,,21141,911,7,10,http://127.0.0.1:8000/order-items?search=0bc3d39c-815c-4846-8c39-786957a71eb3&page=1,572,0,0
+1797726317813,574,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20839,911,7,10,null,0,2608,0
+1797726320420,574,GET Order Items,200,OK,Baca 1-3,text,true,,20839,911,7,10,http://127.0.0.1:8000/order-items?search=1b85e05d-a40a-4ac6-a411-59a34b5c0cbb&page=1,569,0,0
+1797726317949,570,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20869,911,7,10,null,0,2999,1
+1797726320947,570,GET Order Items,200,OK,Baca 1-4,text,true,,20869,911,7,10,http://127.0.0.1:8000/order-items?search=82741d22-75c4-4a5b-be92-1cda741309cb&page=1,566,0,1
+1797726320061,591,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31640,870,2,10,null,0,1049,0
+1797726321109,591,GET Report,200,OK,Laporan 2-1,text,true,,31640,870,2,10,http://127.0.0.1:8000/reports?month=2026-06,586,0,0
+1797726319302,588,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31975,870,2,10,null,0,1903,2
+1797726321204,588,GET Report,200,OK,Laporan 2-2,text,true,,31975,870,2,10,http://127.0.0.1:8000/reports?month=2026-07,583,0,2
+1797726319207,588,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21120,911,7,10,null,0,2292,0
+1797726321498,588,GET Order Items,200,OK,Baca 1-1,text,true,,21120,911,7,10,http://127.0.0.1:8000/order-items?search=8391ac3c-af00-4316-9f76-8903dd3d6cee&page=1,583,0,0
+1797726319555,590,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20832,911,7,10,null,0,2147,0
+1797726321702,590,GET Order Items,200,OK,Baca 1-2,text,true,,20832,911,7,10,http://127.0.0.1:8000/order-items?search=5e75c149-2f77-4e12-b45d-a899d9a9495c&page=1,584,0,0
+1797726320630,554,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21538,911,7,10,null,0,1567,0
+1797726322196,554,GET Order Items,200,OK,Baca 1-5,text,true,,21538,911,7,10,http://127.0.0.1:8000/order-items?search=c004fe5f-ba05-429d-b0a0-8690aaeb692f&page=1,549,0,0
+1797726320521,557,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,20704,911,7,10,null,0,2656,0
+1797726323176,557,GET Order Items,200,OK,Baca 1-7,text,true,,20704,911,7,10,http://127.0.0.1:8000/order-items?search=beea898f-aac6-45fc-b498-7f02238c6baa&page=1,552,0,0
+1797726320877,561,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21141,911,7,10,null,0,2352,0
+1797726323228,561,GET Order Items,200,OK,Baca 1-6,text,true,,21141,911,7,10,http://127.0.0.1:8000/order-items?search=293337ff-838f-46df-8006-feb2faa4bc85&page=1,556,0,0
+1797726322088,572,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21962,911,7,10,null,0,1743,0
+1797726323830,572,GET Order Items,200,OK,Baca 1-1,text,true,,21962,911,7,10,http://127.0.0.1:8000/order-items?search=088e69ef-ac5a-4307-91f7-b32f82644716&page=1,567,0,0
+1797726320996,576,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20824,911,7,10,null,0,2947,0
+1797726323942,576,GET Order Items,200,OK,Baca 1-3,text,true,,20824,911,7,10,http://127.0.0.1:8000/order-items?search=c65102e4-7847-4b29-b451-9394ae5950ae&page=1,571,0,0
+1797726322752,563,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21958,911,7,10,null,0,1243,1
+1797726323994,563,GET Order Items,200,OK,Baca 1-5,text,true,,21958,911,7,10,http://127.0.0.1:8000/order-items?search=b8f8fd8e-39bd-4c1a-93b4-33f8e60c7674&page=1,558,0,1
+1797726321794,594,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31641,870,2,10,null,0,2226,0
+1797726324019,594,GET Report,200,OK,Laporan 2-2,text,true,,31641,870,2,10,http://127.0.0.1:8000/reports?month=2026-04,589,0,0
+1797726321519,595,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20420,911,7,10,null,0,2577,0
+1797726324095,595,GET Order Items,200,OK,Baca 1-4,text,true,,20420,911,7,10,http://127.0.0.1:8000/order-items?search=d4a8ca28-4a6e-46ae-a6e7-d47c5b98a993&page=1,591,0,0
+1797726321702,599,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31971,870,2,10,null,0,2593,0
+1797726324294,599,GET Report,200,OK,Laporan 2-1,text,true,,31971,870,2,10,http://127.0.0.1:8000/reports?month=2026-05,595,0,0
+1797726317771,2456,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62376,3847,1,10,null,0,4773,0
+1797726320259,1139,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30693,1970,1,10,http://127.0.0.1:8000/katalog,550,0,0
+1797726320259,555,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/f1f0e28e-ddc2-434c-afdc-8fcbc0826706,550,0,0
+1797726320815,583,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29073,896,1,10,http://127.0.0.1:8000/katalog,578,0,0
+1797726323682,1317,POST Checkout,200,OK,Tulis 3-1,text,true,,31683,1877,1,10,http://127.0.0.1:8000/pesanan-saya,676,0,0
+1797726323682,681,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,676,0,0
+1797726324364,635,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30038,861,1,10,http://127.0.0.1:8000/pesanan-saya,630,0,0
+1797726322292,578,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21678,911,7,10,null,0,2309,0
+1797726324600,578,GET Order Items,200,OK,Baca 1-2,text,true,,21678,911,7,10,http://127.0.0.1:8000/order-items?search=475623d9-0a40-417b-975b-df07fb136ebe&page=1,574,0,0
+1797726323791,568,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21560,911,7,10,null,0,1225,0
+1797726325015,568,GET Order Items,200,OK,Baca 1-6,text,true,,21560,911,7,10,http://127.0.0.1:8000/order-items?search=7c07809b-69fe-4867-97d8-61ac46cff009&page=1,563,0,0
+1797726323734,548,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21143,911,7,10,null,0,1735,0
+1797726325469,548,GET Order Items,200,OK,Baca 1-7,text,true,,21143,911,7,10,http://127.0.0.1:8000/order-items?search=240b18eb-8ef1-49b8-a241-10fd8c346ba9&page=1,543,0,0
+1797726324519,567,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20009,911,7,10,null,0,1112,0
+1797726325630,567,GET Order Items,200,OK,Baca 1-3,text,true,,20009,911,7,10,http://127.0.0.1:8000/order-items?search=249ce744-d0d1-4c32-a3c5-4ece8ce39075&page=1,563,0,0
+1797726324558,574,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21148,911,7,10,null,0,1593,0
+1797726326151,574,GET Order Items,200,OK,Baca 1-5,text,true,,21148,911,7,10,http://127.0.0.1:8000/order-items?search=2822d374-5165-4f85-bf80-ea2bb5f1d5ae&page=1,569,0,0
+1797726324895,589,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,30978,870,2,10,null,0,1328,0
+1797726326223,589,GET Report,200,OK,Laporan 2-1,text,true,,30978,870,2,10,http://127.0.0.1:8000/reports?month=2026-02,583,0,0
+1797726324615,593,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31975,870,2,10,null,0,1864,0
+1797726326479,593,GET Report,200,OK,Laporan 2-2,text,true,,31975,870,2,10,http://127.0.0.1:8000/reports?month=2026-03,589,0,0
+1797726325585,571,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,20294,911,7,10,null,0,1516,1
+1797726327101,571,GET Order Items,200,OK,Baca 1-6,text,true,,20294,911,7,10,http://127.0.0.1:8000/order-items?search=f633be41-fc6c-4517-b3a2-cfa4f846db7d&page=1,566,0,1
+1797726324692,553,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,21264,911,7,10,null,0,2454,0
+1797726327145,553,GET Order Items,200,OK,Baca 1-4,text,true,,21264,911,7,10,http://127.0.0.1:8000/order-items?search=ef9339a7-0983-45d2-b66a-d4343140aade&page=1,548,0,0
+1797726324403,591,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21562,911,7,10,null,0,2994,0
+1797726327396,591,GET Order Items,200,OK,Baca 1-1,text,true,,21562,911,7,10,http://127.0.0.1:8000/order-items?search=a3c7381d-3094-42dd-9235-931b31ae81a7&page=1,585,0,0
+1797726326018,609,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21147,911,7,10,null,0,1374,0
+1797726327392,609,GET Order Items,200,OK,Baca 1-7,text,true,,21147,911,7,10,http://127.0.0.1:8000/order-items?search=2e56a7aa-5da6-4f0a-9c2e-a5eca1759429&page=1,604,0,0
+1797726325179,597,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21674,911,7,10,null,0,2311,0
+1797726327489,597,GET Order Items,200,OK,Baca 1-2,text,true,,21674,911,7,10,http://127.0.0.1:8000/order-items?search=876df01f-479d-4b22-9647-fad28ee0e8c8&page=1,593,0,0
+1797726326199,555,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,21674,911,7,10,null,0,1967,0
+1797726328166,555,GET Order Items,200,OK,Baca 1-3,text,true,,21674,911,7,10,http://127.0.0.1:8000/order-items?search=1491e11e-73ea-404c-9343-12d5f7f056a6&page=1,550,0,0
+1797726327673,556,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21129,911,7,10,null,0,1339,0
+1797726329012,556,GET Order Items,200,OK,Baca 1-6,text,true,,21129,911,7,10,http://127.0.0.1:8000/order-items?search=4acb6b25-e3d3-4efd-981f-727e729cb9d6&page=1,551,0,0
+1797726326813,586,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31978,870,2,10,null,0,2189,0
+1797726329002,586,GET Report,200,OK,Laporan 2-1,text,true,,31978,870,2,10,http://127.0.0.1:8000/reports?month=2026-01,581,0,0
+1797726326726,578,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21142,911,7,10,null,0,2420,0
+1797726329145,578,GET Order Items,200,OK,Baca 1-5,text,true,,21142,911,7,10,http://127.0.0.1:8000/order-items?search=20e0f2a9-e86a-45ed-9c0b-25c71f68ca5b&page=1,574,0,0
+1797726327074,576,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,26686,870,2,10,null,0,2277,0
+1797726329351,576,GET Report,200,OK,Laporan 2-2,text,true,,26686,870,2,10,http://127.0.0.1:8000/reports?month=2026-12,571,0,0
+1797726328002,633,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,20307,911,7,10,null,0,2148,0
+1797726330149,633,GET Order Items,200,OK,Baca 1-7,text,true,,20307,911,7,10,http://127.0.0.1:8000/order-items?search=d4c6d81b-4557-4c56-8096-1b9438577e99&page=1,626,0,0
+1797726327989,619,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21145,911,7,10,null,0,2322,0
+1797726330311,619,GET Order Items,200,OK,Baca 1-1,text,true,,21145,911,7,10,http://127.0.0.1:8000/order-items?search=977c495c-2025-4ead-abe1-e01fd3e7b9a3&page=1,610,0,0
+1797726327699,642,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,19994,911,7,10,null,0,2927,0
+1797726330625,642,GET Order Items,200,OK,Baca 1-4,text,true,,19994,911,7,10,http://127.0.0.1:8000/order-items?search=60cac565-6351-4595-95f9-de032bc220f9&page=1,637,0,0
+1797726329724,613,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21547,911,7,10,null,0,1036,0
+1797726330760,613,GET Order Items,200,OK,Baca 1-5,text,true,,21547,911,7,10,http://127.0.0.1:8000/order-items?search=33e4df40-17e3-4060-b1ed-34b1719d5e83&page=1,608,0,0
+1797726328088,613,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,19997,911,7,10,null,0,2755,0
+1797726330842,613,GET Order Items,200,OK,Baca 1-2,text,true,,19997,911,7,10,http://127.0.0.1:8000/order-items?search=e7648c47-0b49-497b-a6d0-2b3b211b73dc&page=1,608,0,0
+1797726329570,573,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21560,911,7,10,null,0,1705,0
+1797726331275,573,GET Order Items,200,OK,Baca 1-6,text,true,,21560,911,7,10,http://127.0.0.1:8000/order-items?search=6afe5653-7952-470a-8ee2-5715a8c9caae&page=1,568,0,0
+1797726325000,2471,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62378,3847,1,10,null,0,4449,0
+1797726327257,1157,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30697,1970,1,10,http://127.0.0.1:8000/katalog,546,0,0
+1797726327257,551,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/d22e367a-cc08-44db-a251-fecdcd585c60,546,0,0
+1797726327808,606,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29077,896,1,10,http://127.0.0.1:8000/katalog,601,0,0
+1797726330605,1314,POST Checkout,200,OK,Tulis 3-1,text,true,,31681,1877,1,10,http://127.0.0.1:8000/pesanan-saya,704,0,0
+1797726330605,709,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,704,0,0
+1797726331315,604,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30036,861,1,10,http://127.0.0.1:8000/pesanan-saya,599,0,0
+1797726329928,583,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31983,870,2,10,null,0,1521,0
+1797726331448,583,GET Report,200,OK,Laporan 2-2,text,true,,31983,870,2,10,http://127.0.0.1:8000/reports?month=2026-10,578,0,0
+1797726328722,592,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,21262,911,7,10,null,0,2917,0
+1797726331639,592,GET Order Items,200,OK,Baca 1-3,text,true,,21262,911,7,10,http://127.0.0.1:8000/order-items?search=c3d290fc-b7c7-4e3a-aecc-9f69b5e50eae&page=1,587,0,0
+1797726329589,575,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31713,870,2,10,null,0,2494,0
+1797726332082,575,GET Report,200,OK,Laporan 2-1,text,true,,31713,870,2,10,http://127.0.0.1:8000/reports?month=2026-11,570,0,0
+1797726331269,586,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20839,911,7,10,null,0,1337,0
+1797726332605,586,GET Order Items,200,OK,Baca 1-4,text,true,,20839,911,7,10,http://127.0.0.1:8000/order-items?search=851eef35-53d1-4d44-9f10-43efe80b5522&page=1,582,0,0
+1797726330786,569,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21545,911,7,10,null,0,2124,1
+1797726332910,569,GET Order Items,200,OK,Baca 1-7,text,true,,21545,911,7,10,http://127.0.0.1:8000/order-items?search=3d5b0185-9cd8-4096-9294-26e78ae3cfb6&page=1,565,0,1
+1797726331848,568,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21556,911,7,10,null,0,1151,0
+1797726333000,568,GET Order Items,200,OK,Baca 1-6,text,true,,21556,911,7,10,http://127.0.0.1:8000/order-items?search=2298347c-23f4-405e-9e6b-ef7d663e558f&page=1,563,0,0
+1797726330931,572,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20293,911,7,10,null,0,2141,0
+1797726333073,572,GET Order Items,200,OK,Baca 1-1,text,true,,20293,911,7,10,http://127.0.0.1:8000/order-items?search=43199081-077b-4ee3-9253-0bd55fe5ce46&page=1,566,0,0
+1797726331373,553,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21145,911,7,10,null,0,2192,0
+1797726333566,553,GET Order Items,200,OK,Baca 1-5,text,true,,21145,911,7,10,http://127.0.0.1:8000/order-items?search=9027f36d-33a9-47d8-93c3-998a7db238d4&page=1,548,0,0
+1797726332232,555,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20420,911,7,10,null,0,1640,0
+1797726333873,555,GET Order Items,200,OK,Baca 1-3,text,true,,20420,911,7,10,http://127.0.0.1:8000/order-items?search=29ac2824-6518-4333-9c4c-006865a1b981&page=1,550,0,0
+1797726332032,571,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31650,870,2,10,null,0,2027,0
+1797726334059,571,GET Report,200,OK,Laporan 2-2,text,true,,31650,870,2,10,http://127.0.0.1:8000/reports?month=2026-09,566,0,0
+1797726331457,546,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21269,911,7,10,null,0,2637,0
+1797726334094,546,GET Order Items,200,OK,Baca 1-2,text,true,,21269,911,7,10,http://127.0.0.1:8000/order-items?search=a8fc455c-62bc-4f6d-ba75-e1b2127c13f6&page=1,542,0,0
+1797726333646,561,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21554,911,7,10,null,0,1084,0
+1797726334730,561,GET Order Items,200,OK,Baca 1-1,text,true,,21554,911,7,10,http://127.0.0.1:8000/order-items?search=c9296b89-34d7-4d04-8f3b-e16982f72d18&page=1,556,0,0
+1797726332659,572,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31980,870,2,10,null,0,2326,0
+1797726334986,572,GET Report,200,OK,Laporan 2-1,text,true,,31980,870,2,10,http://127.0.0.1:8000/reports?month=2026-08,567,0,0
+1797726333568,581,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,20728,911,7,10,null,0,1928,0
+1797726335495,581,GET Order Items,200,OK,Baca 1-6,text,true,,20728,911,7,10,http://127.0.0.1:8000/order-items?search=924bb90a-4601-490c-8745-5fe45df633c5&page=1,576,0,0
+1797726333193,575,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20451,911,7,10,null,0,2456,0
+1797726335649,575,GET Order Items,200,OK,Baca 1-4,text,true,,20451,911,7,10,http://127.0.0.1:8000/order-items?search=4e0a4f1b-d853-4cff-8c01-a30504037cda&page=1,570,0,0
+1797726334119,558,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,20721,911,7,10,null,0,2018,0
+1797726336137,558,GET Order Items,200,OK,Baca 1-5,text,true,,20721,911,7,10,http://127.0.0.1:8000/order-items?search=175c1d75-dc3e-4ff3-a45e-510aa1a7af5a&page=1,553,0,0
+1797726334429,576,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,21654,911,7,10,null,0,1815,0
+1797726336243,576,GET Order Items,200,OK,Baca 1-3,text,true,,21654,911,7,10,http://127.0.0.1:8000/order-items?search=f9d125b6-e871-4aa0-bcb8-0d1e9cf1de0e&page=1,567,0,0
+1797726333481,585,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21135,911,7,10,null,0,2796,0
+1797726336276,585,GET Order Items,200,OK,Baca 1-7,text,true,,21135,911,7,10,http://127.0.0.1:8000/order-items?search=e566af2f-4609-4d06-bcf0-ef457e4cd318&page=1,580,0,0
+1797726335559,586,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31640,870,2,10,null,0,1090,0
+1797726336649,586,GET Report,200,OK,Laporan 2-1,text,true,,31640,870,2,10,http://127.0.0.1:8000/reports?month=2026-06,582,0,0
+1797726335292,586,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21132,911,7,10,null,0,1473,0
+1797726336764,586,GET Order Items,200,OK,Baca 1-1,text,true,,21132,911,7,10,http://127.0.0.1:8000/order-items?search=91a04172-2342-45f7-b45e-c4ed5bb61945&page=1,582,0,0
+1797726334641,546,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21672,911,7,10,null,0,2569,0
+1797726337209,546,GET Order Items,200,OK,Baca 1-2,text,true,,21672,911,7,10,http://127.0.0.1:8000/order-items?search=65cb1526-13d6-4f6d-ad95-130b419f483f&page=1,542,0,0
+1797726334632,578,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31974,870,2,10,null,0,2768,0
+1797726337399,578,GET Report,200,OK,Laporan 2-2,text,true,,31974,870,2,10,http://127.0.0.1:8000/reports?month=2026-07,574,0,0
+1797726336226,563,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20007,911,7,10,null,0,1480,0
+1797726337704,563,GET Order Items,200,OK,Baca 1-4,text,true,,20007,911,7,10,http://127.0.0.1:8000/order-items?search=5aa1de86-4728-4f4c-baf0-a76bd60a02df&page=1,558,0,0
+1797726336077,578,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21121,911,7,10,null,0,1908,0
+1797726337984,578,GET Order Items,200,OK,Baca 1-6,text,true,,21121,911,7,10,http://127.0.0.1:8000/order-items?search=fc3d7ea8-4b5e-471b-aeb5-57a65f61758b&page=1,573,0,0
+1797726336696,566,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21121,911,7,10,null,0,1310,0
+1797726338004,566,GET Order Items,200,OK,Baca 1-5,text,true,,21121,911,7,10,http://127.0.0.1:8000/order-items?search=8dabaa1d-9471-4085-8170-d921128d24be&page=1,562,0,0
+1797726336821,572,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20838,911,7,10,null,0,1518,0
+1797726338337,572,GET Order Items,200,OK,Baca 1-3,text,true,,20838,911,7,10,http://127.0.0.1:8000/order-items?search=9767121e-ac76-4965-a3c0-b95bc2a18cfe&page=1,567,0,0
+1797726331920,2425,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62365,3847,1,10,null,0,4723,0
+1797726334658,1129,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30684,1970,1,10,http://127.0.0.1:8000/katalog,526,0,0
+1797726334658,531,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/9da03b3e-7c37-4df0-9832-bd81e139ae0c,526,0,0
+1797726335189,598,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29064,896,1,10,http://127.0.0.1:8000/katalog,593,0,0
+1797726337772,1296,POST Checkout,200,OK,Tulis 3-1,text,true,,31681,1877,1,10,http://127.0.0.1:8000/pesanan-saya,652,0,0
+1797726337772,657,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,652,0,0
+1797726338430,638,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30036,861,1,10,http://127.0.0.1:8000/pesanan-saya,632,0,0
+1797726336862,563,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21532,911,7,10,null,0,2094,0
+1797726338954,563,GET Order Items,200,OK,Baca 1-7,text,true,,21532,911,7,10,http://127.0.0.1:8000/order-items?search=5d9e5500-25f5-4909-b3af-e3c1a1fd167b&page=1,558,0,0
+1797726337352,553,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20297,911,7,10,null,0,1781,0
+1797726339132,553,GET Order Items,200,OK,Baca 1-1,text,true,,20297,911,7,10,http://127.0.0.1:8000/order-items?search=184030ba-a1d2-4190-882b-0a0cb77b9ebd&page=1,548,0,0
+1797726337236,581,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31971,870,2,10,null,0,2868,0
+1797726340102,581,GET Report,200,OK,Laporan 2-1,text,true,,31971,870,2,10,http://127.0.0.1:8000/reports?month=2026-05,576,0,0
+1797726337755,557,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,21262,911,7,10,null,0,2797,0
+1797726338563,578,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21957,911,7,10,null,0,1968,0
+1797726340552,557,GET Order Items,200,OK,Baca 1-2,text,true,,21262,911,7,10,http://127.0.0.1:8000/order-items?search=c8088d35-50f7-4b46-b2cf-4846607abfc6&page=1,552,0,0
+1797726340531,578,GET Order Items,200,OK,Baca 1-6,text,true,,21957,911,7,10,http://127.0.0.1:8000/order-items?search=910cea34-be56-489f-9a62-28db011a2bb3&page=1,573,0,0
+1797726338269,598,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20835,911,7,10,null,0,2584,0
+1797726340852,598,GET Order Items,200,OK,Baca 1-4,text,true,,20835,911,7,10,http://127.0.0.1:8000/order-items?search=8d80fe09-e3bc-4dd3-82cd-5b9d07572289&page=1,594,0,0
+1797726337978,607,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31641,870,2,10,null,0,2874,0
+1797726340852,607,GET Report,200,OK,Laporan 2-2,text,true,,31641,870,2,10,http://127.0.0.1:8000/reports?month=2026-04,602,0,0
+1797726338910,595,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20822,911,7,10,null,0,2052,0
+1797726340961,595,GET Order Items,200,OK,Baca 1-3,text,true,,20822,911,7,10,http://127.0.0.1:8000/order-items?search=58e3f676-f2d8-4be9-965c-9e4d1057b4b3&page=1,590,0,0
+1797726338572,596,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21559,911,7,10,null,0,2405,0
+1797726340976,596,GET Order Items,200,OK,Baca 1-5,text,true,,21559,911,7,10,http://127.0.0.1:8000/order-items?search=14bb0d50-8a33-4f39-b87d-548d6d617c73&page=1,591,0,0
+1797726339686,563,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21111,911,7,10,null,0,1941,0
+1797726341626,563,GET Order Items,200,OK,Baca 1-1,text,true,,21111,911,7,10,http://127.0.0.1:8000/order-items?search=1a27a90f-c338-46cf-b585-2c821c821147&page=1,559,0,0
+1797726340685,578,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31975,870,2,10,null,0,1132,0
+1797726341817,578,GET Report,200,OK,Laporan 2-1,text,true,,31975,870,2,10,http://127.0.0.1:8000/reports?month=2026-03,573,0,0
+1797726339519,569,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21128,911,7,10,null,0,2370,0
+1797726341889,569,GET Order Items,200,OK,Baca 1-7,text,true,,21128,911,7,10,http://127.0.0.1:8000/order-items?search=90ac9603-c7b8-424d-9926-2c3318f64c51&page=1,565,0,0
+1797726341110,553,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,20707,911,7,10,null,0,1275,0
+1797726342385,553,GET Order Items,200,OK,Baca 1-6,text,true,,20707,911,7,10,http://127.0.0.1:8000/order-items?search=49e9dba8-31fd-4186-8b74-03c7352ff00f&page=1,548,0,0
+1797726341110,580,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20824,911,7,10,null,0,1998,0
+1797726343108,580,GET Order Items,200,OK,Baca 1-2,text,true,,20824,911,7,10,http://127.0.0.1:8000/order-items?search=2f44135c-26b5-426e-a0e8-1f892bfb558e&page=1,576,0,0
+1797726341452,574,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20840,911,7,10,null,0,1838,0
+1797726343291,574,GET Order Items,200,OK,Baca 1-4,text,true,,20840,911,7,10,http://127.0.0.1:8000/order-items?search=160ba7de-7ee5-45f1-a418-addbce3f125f&page=1,569,0,0
+1797726339069,2404,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62364,3847,1,10,null,0,2909,0
+1797726340256,1136,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30688,1970,1,10,http://127.0.0.1:8000/katalog,542,0,0
+1797726340256,547,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/9ab85fed-0268-419f-a827-dc587ebe24e3,542,0,0
+1797726340803,589,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29068,896,1,10,http://127.0.0.1:8000/katalog,584,0,0
+1797726343114,1268,POST Checkout,200,OK,Tulis 3-1,text,true,,31676,1877,1,10,http://127.0.0.1:8000/pesanan-saya,638,0,0
+1797726343114,643,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,638,0,0
+1797726343757,625,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30031,861,1,10,http://127.0.0.1:8000/pesanan-saya,620,0,0
+1797726342459,567,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21129,911,7,10,null,0,1465,0
+1797726343924,567,GET Order Items,200,OK,Baca 1-7,text,true,,21129,911,7,10,http://127.0.0.1:8000/order-items?search=ae3067ee-a58d-4d7b-aa54-85da44982153&page=1,563,0,0
+1797726341557,579,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20840,911,7,10,null,0,2407,0
+1797726343964,579,GET Order Items,200,OK,Baca 1-3,text,true,,20840,911,7,10,http://127.0.0.1:8000/order-items?search=8bc37593-ee3a-4856-ba1a-82f2ccc44fc6&page=1,574,0,0
+1797726342190,622,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21542,911,7,10,null,0,1919,0
+1797726344110,622,GET Order Items,200,OK,Baca 1-1,text,true,,21542,911,7,10,http://127.0.0.1:8000/order-items?search=847be37f-8c36-4d79-b302-d56484b4343b&page=1,617,0,0
+1797726341460,592,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,30978,870,2,10,null,0,2706,0
+1797726344166,592,GET Report,200,OK,Laporan 2-2,text,true,,30978,870,2,10,http://127.0.0.1:8000/reports?month=2026-02,587,0,0
+1797726341574,593,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21136,911,7,10,null,0,2624,0
+1797726344198,593,GET Order Items,200,OK,Baca 1-5,text,true,,21136,911,7,10,http://127.0.0.1:8000/order-items?search=bf03fc89-7895-47ad-ada0-25adf56bb4fd&page=1,589,0,0
+1797726342396,554,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31978,870,2,10,null,0,2866,0
+1797726345263,554,GET Report,200,OK,Laporan 2-1,text,true,,31978,870,2,10,http://127.0.0.1:8000/reports?month=2026-01,549,0,0
+1797726342939,552,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21127,911,7,10,null,0,2914,0
+1797726345852,552,GET Order Items,200,OK,Baca 1-6,text,true,,21127,911,7,10,http://127.0.0.1:8000/order-items?search=7ebf0577-af53-42be-881c-9a5e220a7fce&page=1,547,0,0
+1797726344761,566,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,26686,870,2,10,null,0,1135,0
+1797726345895,566,GET Report,200,OK,Laporan 2-2,text,true,,26686,870,2,10,http://127.0.0.1:8000/reports?month=2026-12,562,0,0
+1797726343690,575,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20848,911,7,10,null,0,2496,0
+1797726346186,575,GET Order Items,200,OK,Baca 1-2,text,true,,20848,911,7,10,http://127.0.0.1:8000/order-items?search=b8d4b6be-4483-4036-9cd9-b4b4b963eb59&page=1,570,0,0
+1797726343865,566,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,21663,911,7,10,null,0,2762,0
+1797726346627,566,GET Order Items,200,OK,Baca 1-4,text,true,,21663,911,7,10,http://127.0.0.1:8000/order-items?search=6824aed5-abf7-4969-9524-cd55438d80a3&page=1,561,0,0
+1797726344544,576,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,21258,911,7,10,null,0,2228,0
+1797726346771,576,GET Order Items,200,OK,Baca 1-3,text,true,,21258,911,7,10,http://127.0.0.1:8000/order-items?search=5a9fbb4f-3a52-4dac-8e14-5da586203a5a&page=1,572,0,0
+1797726344493,557,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21555,911,7,10,null,0,2611,0
+1797726347104,557,GET Order Items,200,OK,Baca 1-7,text,true,,21555,911,7,10,http://127.0.0.1:8000/order-items?search=c561526b-b695-434e-b7c4-78376fda636a&page=1,552,0,0
+1797726346462,557,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31983,870,2,10,null,0,1148,0
+1797726347609,557,GET Report,200,OK,Laporan 2-2,text,true,,31983,870,2,10,http://127.0.0.1:8000/reports?month=2026-10,553,0,0
+1797726344733,565,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21973,911,7,10,null,0,2980,0
+1797726347713,565,GET Order Items,200,OK,Baca 1-1,text,true,,21973,911,7,10,http://127.0.0.1:8000/order-items?search=1793108a-4c99-4ea9-8ff1-d4a4eb8307f2&page=1,560,0,0
+1797726344792,571,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21568,911,7,10,null,0,2932,0
+1797726347723,571,GET Order Items,200,OK,Baca 1-5,text,true,,21568,911,7,10,http://127.0.0.1:8000/order-items?search=d094f11f-a143-43a6-b106-0efbdd47344f&page=1,567,0,0
+1797726345818,583,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31713,870,2,10,null,0,2307,0
+1797726348125,583,GET Report,200,OK,Laporan 2-1,text,true,,31713,870,2,10,http://127.0.0.1:8000/reports?month=2026-11,578,0,0
+1797726346406,574,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21134,911,7,10,null,0,1819,0
+1797726348225,574,GET Order Items,200,OK,Baca 1-6,text,true,,21134,911,7,10,http://127.0.0.1:8000/order-items?search=78a5da40-04dd-464d-9bcc-afc25206ca56&page=1,569,0,0
+1797726346761,550,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20424,911,7,10,null,0,2162,0
+1797726348923,550,GET Order Items,200,OK,Baca 1-2,text,true,,20424,911,7,10,http://127.0.0.1:8000/order-items?search=49ce5fa6-6f85-47b4-a339-70dfbcbef8c5&page=1,545,0,0
+1797726348279,571,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21959,911,7,10,null,0,1327,0
+1797726349606,571,GET Order Items,200,OK,Baca 1-1,text,true,,21959,911,7,10,http://127.0.0.1:8000/order-items?search=82a7b47e-0160-40b2-8278-ff634e55383e&page=1,566,0,0
+1797726348168,573,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31650,870,2,10,null,0,1489,0
+1797726349657,573,GET Report,200,OK,Laporan 2-2,text,true,,31650,870,2,10,http://127.0.0.1:8000/reports?month=2026-09,568,0,0
+1797726347662,555,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21984,911,7,10,null,0,2283,0
+1797726349945,555,GET Order Items,200,OK,Baca 1-7,text,true,,21984,911,7,10,http://127.0.0.1:8000/order-items?search=15633dc6-29ac-4264-ac3e-03ad4a2ccce0&page=1,549,0,0
+1797726347194,595,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,21692,911,7,10,null,0,2990,0
+1797726350184,595,GET Order Items,200,OK,Baca 1-4,text,true,,21692,911,7,10,http://127.0.0.1:8000/order-items?search=cb42a31e-3da2-439c-af10-847cb97ee8c2&page=1,590,0,0
+1797726347348,585,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,21659,911,7,10,null,0,2961,0
+1797726350308,585,GET Order Items,200,OK,Baca 1-3,text,true,,21659,911,7,10,http://127.0.0.1:8000/order-items?search=48c70d3d-a06f-4908-bc0e-b2d850b342c4&page=1,580,0,0
+1797726344383,2443,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62359,3847,1,10,null,0,4476,0
+1797726346204,1156,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30685,1970,1,10,http://127.0.0.1:8000/katalog,547,0,0
+1797726346204,551,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/6f4570f0-610d-40df-bdd3-549a8332509a,547,0,0
+1797726346756,604,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29065,896,1,10,http://127.0.0.1:8000/katalog,599,0,0
+1797726350014,1287,POST Checkout,200,OK,Tulis 3-1,text,true,,31674,1877,1,10,http://127.0.0.1:8000/pesanan-saya,652,0,0
+1797726350014,656,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,652,0,0
+1797726350671,630,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30029,861,1,10,http://127.0.0.1:8000/pesanan-saya,624,0,0
+1797726348709,636,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31980,870,2,10,null,0,1991,0
+1797726350699,636,GET Report,200,OK,Laporan 2-1,text,true,,31980,870,2,10,http://127.0.0.1:8000/reports?month=2026-08,631,0,0
+1797726348296,617,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21154,911,7,10,null,0,2549,0
+1797726350845,617,GET Order Items,200,OK,Baca 1-5,text,true,,21154,911,7,10,http://127.0.0.1:8000/order-items?search=1884790d-890a-494b-a63c-60343ae5f544&page=1,612,0,0
+1797726349474,564,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20008,911,7,10,null,0,1547,0
+1797726351020,564,GET Order Items,200,OK,Baca 1-2,text,true,,20008,911,7,10,http://127.0.0.1:8000/order-items?search=e745ec75-8047-4c19-b857-a3043c45c4ef&page=1,560,0,0
+1797726348799,572,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,20721,911,7,10,null,0,2938,0
+1797726351736,572,GET Order Items,200,OK,Baca 1-6,text,true,,20721,911,7,10,http://127.0.0.1:8000/order-items?search=29f76c0c-c964-475f-965a-c33b338d9a38&page=1,568,0,0
+1797726350231,612,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31974,870,2,10,null,0,1509,0
+1797726351739,612,GET Report,200,OK,Laporan 2-2,text,true,,31974,870,2,10,http://127.0.0.1:8000/reports?month=2026-07,608,0,0
+1797726350178,566,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20725,911,7,10,null,0,2254,0
+1797726352431,566,GET Order Items,200,OK,Baca 1-1,text,true,,20725,911,7,10,http://127.0.0.1:8000/order-items?search=5f81dca2-d627-4fe9-9a85-c1262713b386&page=1,561,0,0
+1797726351337,565,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31640,870,2,10,null,0,1288,0
+1797726352624,565,GET Report,200,OK,Laporan 2-1,text,true,,31640,870,2,10,http://127.0.0.1:8000/reports?month=2026-06,560,0,0
+1797726351586,557,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20006,911,7,10,null,0,1419,0
+1797726353003,557,GET Order Items,200,OK,Baca 1-2,text,true,,20006,911,7,10,http://127.0.0.1:8000/order-items?search=174fd73b-8aa7-4278-833b-a7a2ef239482&page=1,553,0,0
+1797726350501,580,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21959,911,7,10,null,0,2899,0
+1797726353398,580,GET Order Items,200,OK,Baca 1-7,text,true,,21959,911,7,10,http://127.0.0.1:8000/order-items?search=3575b1a1-ddca-4f46-9833-e3b8d6170a67&page=1,575,0,0
+1797726352353,604,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31971,870,2,10,null,0,1049,0
+1797726353400,604,GET Report,200,OK,Laporan 2-2,text,true,,31971,870,2,10,http://127.0.0.1:8000/reports?month=2026-05,599,0,0
+1797726350896,599,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,21251,911,7,10,null,0,2547,0
+1797726353442,599,GET Order Items,200,OK,Baca 1-3,text,true,,21251,911,7,10,http://127.0.0.1:8000/order-items?search=4f776299-1fd9-4e28-ae21-7b451401d631&page=1,594,0,0
+1797726350780,585,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20831,911,7,10,null,0,2986,0
+1797726353765,585,GET Order Items,200,OK,Baca 1-4,text,true,,20831,911,7,10,http://127.0.0.1:8000/order-items?search=a4da722f-84d4-40f2-af78-7edf00805db5&page=1,580,0,0
+1797726351462,589,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,20714,911,7,10,null,0,2331,0
+1797726353792,589,GET Order Items,200,OK,Baca 1-5,text,true,,20714,911,7,10,http://127.0.0.1:8000/order-items?search=084076b3-430d-4bbf-9d5b-0140d308d94c&page=1,584,0,0
+1797726353190,577,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31641,870,2,10,null,0,1268,0
+1797726354458,577,GET Report,200,OK,Laporan 2-1,text,true,,31641,870,2,10,http://127.0.0.1:8000/reports?month=2026-04,572,0,0
+1797726353561,569,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20008,911,7,10,null,0,1688,0
+1797726355248,569,GET Order Items,200,OK,Baca 1-2,text,true,,20008,911,7,10,http://127.0.0.1:8000/order-items?search=44ff2b48-9388-478a-8bfc-401ad118270a&page=1,564,0,0
+1797726352309,574,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21957,911,7,10,null,0,2939,0
+1797726355247,574,GET Order Items,200,OK,Baca 1-6,text,true,,21957,911,7,10,http://127.0.0.1:8000/order-items?search=26a93149-42b9-4dcc-b713-fbee23fb4cdd&page=1,567,0,0
+1797726354041,571,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20837,911,7,10,null,0,1210,0
+1797726355251,571,GET Order Items,200,OK,Baca 1-3,text,true,,20837,911,7,10,http://127.0.0.1:8000/order-items?search=01058313-17ba-4053-85dd-87de02e86ca3&page=1,566,0,0
+1797726354006,587,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31975,870,2,10,null,0,1260,0
+1797726355266,587,GET Report,200,OK,Laporan 2-2,text,true,,31975,870,2,10,http://127.0.0.1:8000/reports?month=2026-03,582,0,0
+1797726353980,589,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21139,911,7,10,null,0,1462,0
+1797726355441,589,GET Order Items,200,OK,Baca 1-7,text,true,,21139,911,7,10,http://127.0.0.1:8000/order-items?search=6f38d8d4-de31-4221-800e-dae1fa1c43fc&page=1,585,0,0
+1797726352997,612,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,20303,911,7,10,null,0,2521,0
+1797726355517,612,GET Order Items,200,OK,Baca 1-1,text,true,,20303,911,7,10,http://127.0.0.1:8000/order-items?search=9b781af4-8350-49e7-bef2-4a02ef24e75b&page=1,607,0,0
+1797726354382,624,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,20705,911,7,10,null,0,1226,0
+1797726355608,624,GET Order Items,200,OK,Baca 1-5,text,true,,20705,911,7,10,http://127.0.0.1:8000/order-items?search=694e052b-6d5e-4e23-ae5d-74878652950f&page=1,618,0,0
+1797726354351,537,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20006,911,7,10,null,0,1769,0
+1797726356120,537,GET Order Items,200,OK,Baca 1-4,text,true,,20006,911,7,10,http://127.0.0.1:8000/order-items?search=31f7bca9-49e4-46a4-a402-a4ca774a2373&page=1,533,0,0
+1797726355819,587,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20421,911,7,10,null,0,1022,0
+1797726356841,587,GET Order Items,200,OK,Baca 1-2,text,true,,20421,911,7,10,http://127.0.0.1:8000/order-items?search=eab69501-7fe3-45de-a872-116b6e4fee1b&page=1,581,0,0
+1797726355036,606,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,30978,870,2,10,null,0,2258,0
+1797726357293,606,GET Report,200,OK,Laporan 2-1,text,true,,30978,870,2,10,http://127.0.0.1:8000/reports?month=2026-02,600,0,0
+1797726351302,2483,Checkout,200,"Number of samples in transaction : 2, number of failing samples : 0",Tulis 3-1,,true,,62367,3847,1,10,null,0,4510,0
+1797726353317,1140,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30689,1970,1,10,http://127.0.0.1:8000/katalog,536,0,0
+1797726353317,541,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,10,http://127.0.0.1:8000/keranjang/tambah/61c1b9ee-c0c8-49eb-944d-23c4dcf8c1c1,536,0,0
+1797726353858,599,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29069,896,1,10,http://127.0.0.1:8000/katalog,593,0,0
+1797726356950,1343,POST Checkout,200,OK,Tulis 3-1,text,true,,31678,1877,1,10,http://127.0.0.1:8000/pesanan-saya,704,0,0
+1797726356950,709,POST Checkout-0,302,Found,Tulis 3-1,text,true,,1645,1016,1,10,http://127.0.0.1:8000/checkout,704,0,0
+1797726357659,634,POST Checkout-1,200,OK,Tulis 3-1,text,true,,30033,861,1,10,http://127.0.0.1:8000/pesanan-saya,629,0,0
+1797726355854,585,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31978,870,2,10,null,0,2100,0
+1797726357954,585,GET Report,200,OK,Laporan 2-2,text,true,,31978,870,2,10,http://127.0.0.1:8000/reports?month=2026-01,580,0,0
+1797726356659,579,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20833,911,7,10,null,0,1674,0
+1797726358332,579,GET Order Items,200,OK,Baca 1-4,text,true,,20833,911,7,10,http://127.0.0.1:8000/order-items?search=6c117de0-d3de-4066-b095-1a7c4d5d0f23&page=1,574,0,0
+1797726355823,584,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20831,911,7,10,null,0,2570,0
+1797726358393,584,GET Order Items,200,OK,Baca 1-3,text,true,,20831,911,7,10,http://127.0.0.1:8000/order-items?search=b1b34576-761f-4b22-ac16-7e9dcddfcd3a&page=1,579,0,0
+1797726356031,604,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21152,911,7,10,null,0,2475,0
+1797726358505,604,GET Order Items,200,OK,Baca 1-7,text,true,,21152,911,7,10,http://127.0.0.1:8000/order-items?search=a6aef2a8-d3dc-41e6-b34d-0d9b379804ec&page=1,593,0,0
+1797726355821,605,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,20755,911,7,10,null,0,2700,0
+1797726358520,605,GET Order Items,200,OK,Baca 1-6,text,true,,20755,911,7,10,http://127.0.0.1:8000/order-items?search=103c7934-0c6f-4e92-9141-7c4b0913b419&page=1,595,0,0
+1797726356131,605,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21554,911,7,10,null,0,2633,0
+1797726358764,605,GET Order Items,200,OK,Baca 1-1,text,true,,21554,911,7,10,http://127.0.0.1:8000/order-items?search=a222b9d1-eeeb-4ff1-a6e0-9f76bb74d7d7&page=1,600,0,0
+1797726357902,649,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,26686,870,2,10,null,0,1257,0
+1797726359159,649,GET Report,200,OK,Laporan 2-1,text,true,,26686,870,2,10,http://127.0.0.1:8000/reports?month=2026-12,644,0,0
+1797726356232,642,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21121,911,7,10,null,0,2967,0
+1797726359198,642,GET Order Items,200,OK,Baca 1-5,text,true,,21121,911,7,10,http://127.0.0.1:8000/order-items?search=64e01080-4c3c-4d73-82d3-6802672185d8&page=1,635,0,0
+1797726357428,614,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-2,,true,,20839,911,7,10,null,0,1851,0
+1797726359279,614,GET Order Items,200,OK,Baca 1-2,text,true,,20839,911,7,10,http://127.0.0.1:8000/order-items?search=606d2239-77a8-4448-b632-1d680ab9e1a2&page=1,609,0,0
+1797726358540,616,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-2,,true,,31713,870,2,10,null,0,1879,0
+1797726360419,616,GET Report,200,OK,Laporan 2-2,text,true,,31713,870,2,10,http://127.0.0.1:8000/reports?month=2026-11,611,0,0
+1797726358913,606,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-4,,true,,20848,911,7,10,null,0,1969,0
+1797726360882,606,GET Order Items,200,OK,Baca 1-4,text,true,,20848,911,7,10,http://127.0.0.1:8000/order-items?search=ab029a7b-b6f0-4ec7-b615-e56fb14861f6&page=1,601,0,0
+1797726361489,0,Cari Order Items,,,Baca 1-4,,true,,0,0,7,10,null,0,0,0
+1797726358294,3239,Checkout,200,,Tulis 3-1,,true,,30690,1970,1,9,null,0,0,0
+1797726360332,1201,POST Tambah Keranjang,200,OK,Tulis 3-1,text,true,,30690,1970,1,9,http://127.0.0.1:8000/katalog,580,0,0
+1797726360332,584,POST Tambah Keranjang-0,302,Found,Tulis 3-1,text,true,,1620,1074,1,9,http://127.0.0.1:8000/keranjang/tambah/2d1124c0-0968-4aed-87e4-32d7bf9d499c,580,0,0
+1797726360917,616,POST Tambah Keranjang-1,200,OK,Tulis 3-1,text,true,,29070,896,1,9,http://127.0.0.1:8000/katalog,611,0,0
+1797726359126,601,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-6,,true,,21589,911,6,8,null,0,2090,0
+1797726361216,601,GET Order Items,200,OK,Baca 1-6,text,true,,21589,911,6,8,http://127.0.0.1:8000/order-items?search=c17ff815-a569-4ef2-850c-01e8cc5068a1&page=1,596,0,0
+1797726361818,0,Cari Order Items,,,Baca 1-6,,true,,0,0,6,8,null,0,0,0
+1797726358978,603,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-3,,true,,20009,911,5,7,null,0,2320,0
+1797726361297,603,GET Order Items,200,OK,Baca 1-3,text,true,,20009,911,5,7,http://127.0.0.1:8000/order-items?search=a23cd477-f67f-40c0-93cb-077faedcfbc7&page=1,598,0,0
+1797726361901,0,Cari Order Items,,,Baca 1-3,,true,,0,0,5,7,null,0,0,0
+1797726359841,603,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-5,,true,,21123,911,4,6,null,0,1533,0
+1797726361373,603,GET Order Items,200,OK,Baca 1-5,text,true,,21123,911,4,6,http://127.0.0.1:8000/order-items?search=cd4e2f21-ed91-4a3b-b2ef-8ff6e1e74009&page=1,599,0,0
+1797726361978,0,Cari Order Items,,,Baca 1-5,,true,,0,0,4,6,null,0,0,0
+1797726359370,586,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-1,,true,,21130,911,3,5,null,0,2121,0
+1797726361490,586,GET Order Items,200,OK,Baca 1-1,text,true,,21130,911,3,5,http://127.0.0.1:8000/order-items?search=e893f218-d01e-438c-9b13-59b402fc8f23&page=1,581,0,0
+1797726362077,0,Cari Order Items,,,Baca 1-1,,true,,0,0,3,5,null,0,0,0
+1797726359111,587,Cari Order Items,200,"Number of samples in transaction : 1, number of failing samples : 0",Baca 1-7,,true,,21971,911,2,4,null,0,2423,0
+1797726361534,587,GET Order Items,200,OK,Baca 1-7,text,true,,21971,911,2,4,http://127.0.0.1:8000/order-items?search=f5cf02ee-3481-4079-a9b7-6d37984cbf06&page=1,581,0,0
+1797726362122,0,Cari Order Items,,,Baca 1-7,,true,,0,0,2,4,null,0,0,0
+1797726359809,586,Laporan Bulanan,200,"Number of samples in transaction : 1, number of failing samples : 0",Laporan 2-1,,true,,31983,870,2,3,null,0,2044,0
+1797726361852,586,GET Report,200,OK,Laporan 2-1,text,true,,31983,870,2,3,http://127.0.0.1:8000/reports?month=2026-10,582,0,0
+1797726362439,0,Laporan Bulanan,,,Laporan 2-1,,true,,0,0,2,3,null,0,0,0
+1797726359894,2849,Cari Order Items,200,,Baca 1-2,,true,,19997,911,1,2,null,0,0,0
+1797726362175,568,GET Order Items,200,OK,Baca 1-2,text,true,,19997,911,1,2,http://127.0.0.1:8000/order-items?search=f1702dc5-54e3-4cbe-a8c9-25f4edb889f8&page=1,563,0,0
+1797726361038,2055,Laporan Bulanan,200,,Laporan 2-2,,true,,31650,870,1,1,null,0,0,0
+1797726362566,527,GET Report,200,OK,Laporan 2-2,text,true,,31650,870,1,1,http://127.0.0.1:8000/reports?month=2026-09,522,0,0

@@ -21,7 +21,6 @@ class OrderController extends Controller
         }
     }
 
-    // Halaman 1: Proses Pesanan (Desain 14.jpg — tabel orders + customer + order_payments)
     public function index(Request $request)
     {
         $this->ensureStaff();
@@ -61,7 +60,6 @@ class OrderController extends Controller
         ]);
     }
 
-    // Update status pesanan (memicu trigger audit_logs)
     public function updateStatus(Request $request, Order $order)
     {
         $this->ensureStaff();
@@ -77,14 +75,25 @@ class OrderController extends Controller
         return back()->with('success', 'Status pesanan berhasil diperbarui menjadi ' . strtoupper($validated['order_status']) . '.');
     }
 
-    // Halaman 2: Pencarian & Filter Order_Item (Desain 15.jpg — 1.000.000+ baris)
     public function items(Request $request)
     {
         $this->ensureStaff();
 
-        $hasFilter = $request->filled('search') || $request->filled('min_price') || $request->filled('max_price');
+        $hasSearch   = $request->filled('search');
+        $hasMinPrice = $request->filled('min_price') && is_numeric($request->min_price);
+        $hasMaxPrice = $request->filled('max_price') && is_numeric($request->max_price);
+        $hasFilter   = $hasSearch || $hasMinPrice || $hasMaxPrice;
 
-        $query = DB::table('order_items as oi')
+        $applyPriceFilters = function ($q) use ($request, $hasMinPrice, $hasMaxPrice) {
+            if ($hasMinPrice) {
+                $q->where('oi.price', '>=', (float) $request->min_price);
+            }
+            if ($hasMaxPrice) {
+                $q->where('oi.price', '<=', (float) $request->max_price);
+            }
+        };
+
+        $baseQuery = DB::table('order_items as oi')
             ->join('products as p', 'oi.product_id', '=', 'p.product_id')
             ->select(
                 'oi.order_id',
@@ -95,32 +104,61 @@ class OrderController extends Controller
                 'oi.price'
             );
 
-        if ($request->filled('search')) {
-            $s = trim($request->search);
-            $query->where(function ($q) use ($s) {
-                $q->where('oi.order_id', 'like', $s . '%')
-                  ->orWhere('oi.product_id', 'like', $s . '%')
-                  ->orWhere('p.product_name', 'like', '%' . $s . '%');
-            });
-        }
+        $countBase = DB::table('order_items as oi');
+        $applyPriceFilters($baseQuery);
+        $applyPriceFilters($countBase);
 
-        if ($request->filled('min_price') && is_numeric($request->min_price)) {
-            $query->where('oi.price', '>=', (float) $request->min_price);
-        }
+        if ($hasSearch) {
+            $s = trim((string) $request->search);
 
-        if ($request->filled('max_price') && is_numeric($request->max_price)) {
-            $query->where('oi.price', '<=', (float) $request->max_price);
-        }
+            if (preg_match('/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i', $s)) {
+                $totalRows = (clone $countBase)->where('oi.order_id', $s)->count();
 
-        if (!$hasFilter) {
-            $totalRows = Cache::remember('total_order_items_count', 300, function () {
-                return DB::table('order_items')->count();
-            });
+                if ($totalRows > 0) {
+                    $items = (clone $baseQuery)->where('oi.order_id', $s)->simplePaginate(15)->withQueryString();
+                } else {
+                    $totalRows = (clone $countBase)->where('oi.product_id', $s)->count();
+                    $items = $totalRows > 0
+                        ? (clone $baseQuery)->where('oi.product_id', $s)->simplePaginate(15)->withQueryString()
+                        : (clone $baseQuery)->whereRaw('1 = 0')->simplePaginate(15)->withQueryString();
+                }
+            } elseif (preg_match('/^[0-9a-f]{8}[0-9a-f-]*$/i', $s)) {
+                $totalRows = (clone $countBase)->where('oi.order_id', 'like', $s . '%')->count();
+
+                if ($totalRows > 0) {
+                    $items = (clone $baseQuery)->where('oi.order_id', 'like', $s . '%')->simplePaginate(15)->withQueryString();
+                } else {
+                    $totalRows = (clone $countBase)->where('oi.product_id', 'like', $s . '%')->count();
+                    $items = $totalRows > 0
+                        ? (clone $baseQuery)->where('oi.product_id', 'like', $s . '%')->simplePaginate(15)->withQueryString()
+                        : (clone $baseQuery)->whereRaw('1 = 0')->simplePaginate(15)->withQueryString();
+                }
+            } else {
+                $productIds = DB::table('products')
+                    ->where('product_name', 'like', '%' . $s . '%')
+                    ->pluck('product_id');
+
+                if ($productIds->isEmpty()) {
+                    $totalRows = 0;
+                    $items = (clone $baseQuery)->whereRaw('1 = 0')->simplePaginate(15)->withQueryString();
+                } else {
+                    $totalRows = (clone $countBase)->whereIn('oi.product_id', $productIds)->count();
+                    $items = $totalRows > 0
+                        ? (clone $baseQuery)->whereIn('oi.product_id', $productIds)->simplePaginate(15)->withQueryString()
+                        : (clone $baseQuery)->whereRaw('1 = 0')->simplePaginate(15)->withQueryString();
+                }
+            }
         } else {
-            $totalRows = (clone $query)->count();
-        }
+            if (!$hasFilter) {
+                $totalRows = Cache::remember('total_order_items_count', 300, function () {
+                    return DB::table('order_items')->count();
+                });
+            } else {
+                $totalRows = (clone $countBase)->count();
+            }
 
-        $items = $query->simplePaginate(15)->withQueryString();
+            $items = $baseQuery->simplePaginate(15)->withQueryString();
+        }
 
         return view('orders.items', [
             'items'     => $items,
