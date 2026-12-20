@@ -5,6 +5,8 @@
       <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
         <collectionProp name="Arguments.arguments"/>
       </elementProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
     </TestPlan>
     <hashTree>
       <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP Request Defaults">
@@ -17,13 +19,13 @@
         <stringProp name="HTTPSampler.implementation">HttpClient4</stringProp>
       </ConfigTestElement>
       <hashTree/>
-      <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie Manager" enabled="true">
+      <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie Manager">
         <collectionProp name="CookieManager.cookies"/>
         <boolProp name="CookieManager.clearEachIteration">false</boolProp>
         <boolProp name="CookieManager.controlledByThreadGroup">false</boolProp>
       </CookieManager>
       <hashTree/>
-      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Baca">
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Baca" enabled="true">
         <stringProp name="ThreadGroup.num_threads">${__P(baca,7)}</stringProp>
         <stringProp name="ThreadGroup.ramp_time">${__P(rampup,30)}</stringProp>
         <stringProp name="ThreadGroup.duration">${__P(durasi,120)}</stringProp>
@@ -39,7 +41,7 @@
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config - akun_baca.csv">
           <stringProp name="delimiter">,</stringProp>
           <stringProp name="fileEncoding">UTF-8</stringProp>
-          <stringProp name="filename">C:/Users/ADI WIRAWAN/Documents/GitHub/Brazilian-Ecommers/jmeter/data/akun_baca.csv</stringProp>
+          <stringProp name="filename">data/akun_baca.csv</stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
           <boolProp name="quotedData">false</boolProp>
           <boolProp name="recycle">true</boolProp>
@@ -49,7 +51,7 @@
         </CSVDataSet>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config - cari.csv">
-          <stringProp name="filename">C:/Users/ADI WIRAWAN/Documents/GitHub/Brazilian-Ecommers/jmeter/data/cari.csv</stringProp>
+          <stringProp name="filename">data/cari.csv</stringProp>
           <stringProp name="fileEncoding">UTF-8</stringProp>
           <stringProp name="variableNames">kata_kunci</stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -60,7 +62,7 @@
           <stringProp name="shareMode">shareMode.all</stringProp>
         </CSVDataSet>
         <hashTree/>
-        <OnceOnlyController guiclass="OnceOnlyControllerGui" testclass="OnceOnlyController" testname="Once Only Controller"/>
+        <OnceOnlyController guiclass="OnceOnlyControllerGui" testclass="OnceOnlyController" testname="Once Only Controller" enabled="true"/>
         <hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET Login" enabled="true">
             <stringProp name="HTTPSampler.path">/login</stringProp>
@@ -73,7 +75,7 @@
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="csrf_login">
+            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="csrf_login" enabled="true">
               <stringProp name="RegexExtractor.useHeaders">false</stringProp>
               <stringProp name="RegexExtractor.refname">csrf_login</stringProp>
               <stringProp name="RegexExtractor.regex">name=&quot;_token&quot;[^&gt;]*value=&quot;([^&quot;]+)&quot;</stringProp>
@@ -129,12 +131,12 @@
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Cari Order Items">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Cari Order Items" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">false</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET Order Items">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET Order Items" enabled="true">
             <stringProp name="HTTPSampler.path">/order-items?search=${kata_kunci}&amp;page=1</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
             <stringProp name="HTTPSampler.method">GET</stringProp>
@@ -145,7 +147,7 @@
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Kode 200">
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Kode 200" enabled="true">
               <collectionProp name="Asserion.test_strings">
                 <stringProp name="49586">200</stringProp>
               </collectionProp>
@@ -155,7 +157,7 @@
               <intProp name="Assertion.test_type">8</intProp>
             </ResponseAssertion>
             <hashTree/>
-            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Teks Halaman">
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Teks Halaman" enabled="true">
               <collectionProp name="Asserion.test_strings">
                 <stringProp name="-1685139668">Filter Order_Item</stringProp>
               </collectionProp>
@@ -167,13 +169,13 @@
             <hashTree/>
           </hashTree>
         </hashTree>
-        <UniformRandomTimer guiclass="UniformRandomTimerGui" testclass="UniformRandomTimer" testname="Uniform Random Timer">
+        <UniformRandomTimer guiclass="UniformRandomTimerGui" testclass="UniformRandomTimer" testname="Uniform Random Timer" enabled="true">
           <stringProp name="ConstantTimer.delay">1000</stringProp>
           <stringProp name="RandomTimer.range">2000</stringProp>
         </UniformRandomTimer>
         <hashTree/>
       </hashTree>
-      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Laporan">
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Laporan" enabled="true">
         <stringProp name="ThreadGroup.num_threads">${__P(laporan,2)}</stringProp>
         <stringProp name="ThreadGroup.ramp_time">${__P(rampup,30)}</stringProp>
         <stringProp name="ThreadGroup.duration">${__P(durasi,120)}</stringProp>
@@ -187,7 +189,7 @@
       </ThreadGroup>
       <hashTree>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config - akun_admin.csv">
-          <stringProp name="filename">C:/Users/ADI WIRAWAN/Documents/GitHub/Brazilian-Ecommers/jmeter/data/akun_admin.csv</stringProp>
+          <stringProp name="filename">data/akun_admin.csv</stringProp>
           <stringProp name="fileEncoding">UTF-8</stringProp>
           <stringProp name="variableNames">login_id,password</stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -199,7 +201,7 @@
         </CSVDataSet>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config - bulan.csv">
-          <stringProp name="filename">C:/Users/ADI WIRAWAN/Documents/GitHub/Brazilian-Ecommers/jmeter/data/bulan.csv</stringProp>
+          <stringProp name="filename">data/bulan.csv</stringProp>
           <stringProp name="fileEncoding">UTF-8</stringProp>
           <stringProp name="variableNames">bulan</stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -223,7 +225,7 @@
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="csrf_login">
+            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="csrf_login" enabled="true">
               <stringProp name="RegexExtractor.useHeaders">false</stringProp>
               <stringProp name="RegexExtractor.refname">csrf_login</stringProp>
               <stringProp name="RegexExtractor.regex">name=&quot;_token&quot;[^&gt;]*value=&quot;([^&quot;]+)&quot;</stringProp>
@@ -267,7 +269,7 @@
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion">
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion" enabled="true">
               <collectionProp name="Asserion.test_strings">
                 <stringProp name="1205267394">Login Gagal !</stringProp>
               </collectionProp>
@@ -279,12 +281,12 @@
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Laporan Bulanan">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Laporan Bulanan" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">false</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET Report">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET Report" enabled="true">
             <stringProp name="HTTPSampler.path">/reports?month=${bulan}</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
             <stringProp name="HTTPSampler.method">GET</stringProp>
@@ -305,7 +307,7 @@
               <intProp name="Assertion.test_type">8</intProp>
             </ResponseAssertion>
             <hashTree/>
-            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Teks Halaman">
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Teks Halaman" enabled="true">
               <collectionProp name="Asserion.test_strings">
                 <stringProp name="-1687290150">Laporan Penjualan Bulanan</stringProp>
               </collectionProp>
@@ -323,7 +325,7 @@
         </UniformRandomTimer>
         <hashTree/>
       </hashTree>
-      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Tulis">
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Tulis" enabled="true">
         <stringProp name="ThreadGroup.num_threads">${__P(tulis,1)}</stringProp>
         <stringProp name="ThreadGroup.ramp_time">${__P(rampup,30)}</stringProp>
         <stringProp name="ThreadGroup.duration">${__P(durasi,120)}</stringProp>
@@ -337,7 +339,7 @@
       </ThreadGroup>
       <hashTree>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config - akun_pelanggan.csv">
-          <stringProp name="filename">C:/Users/ADI WIRAWAN/Documents/GitHub/Brazilian-Ecommers/jmeter/data/akun_pelanggan.csv</stringProp>
+          <stringProp name="filename">data/akun_pelanggan.csv</stringProp>
           <stringProp name="fileEncoding">UTF-8</stringProp>
           <stringProp name="variableNames">login_id,password</stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -349,7 +351,7 @@
         </CSVDataSet>
         <hashTree/>
         <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config - produk.csv">
-          <stringProp name="filename">C:/Users/ADI WIRAWAN/Documents/GitHub/Brazilian-Ecommers/jmeter/data/produk.csv</stringProp>
+          <stringProp name="filename">data/produk.csv</stringProp>
           <stringProp name="fileEncoding">UTF-8</stringProp>
           <stringProp name="variableNames">product_id</stringProp>
           <boolProp name="ignoreFirstLine">false</boolProp>
@@ -360,7 +362,7 @@
           <stringProp name="shareMode">shareMode.all</stringProp>
         </CSVDataSet>
         <hashTree/>
-        <OnceOnlyController guiclass="OnceOnlyControllerGui" testclass="OnceOnlyController" testname="Once Only Controller"/>
+        <OnceOnlyController guiclass="OnceOnlyControllerGui" testclass="OnceOnlyController" testname="Once Only Controller" enabled="true"/>
         <hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET Login" enabled="true">
             <stringProp name="HTTPSampler.path">/login</stringProp>
@@ -373,7 +375,7 @@
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="csrf_login">
+            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="csrf_login" enabled="true">
               <stringProp name="RegexExtractor.useHeaders">false</stringProp>
               <stringProp name="RegexExtractor.refname">csrf_login</stringProp>
               <stringProp name="RegexExtractor.regex">name=&quot;_token&quot;[^&gt;]*value=&quot;([^&quot;]+)&quot;</stringProp>
@@ -384,7 +386,7 @@
             </RegexExtractor>
             <hashTree/>
           </hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="POST Login">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="POST Login" enabled="true">
             <stringProp name="HTTPSampler.path">/login</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
             <stringProp name="HTTPSampler.method">POST</stringProp>
@@ -417,7 +419,7 @@
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion">
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion" enabled="true">
               <collectionProp name="Asserion.test_strings">
                 <stringProp name="1205267394">Login Gagal !</stringProp>
               </collectionProp>
@@ -428,7 +430,7 @@
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET Katalog">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="GET Katalog" enabled="true">
             <stringProp name="HTTPSampler.path">/katalog</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
             <stringProp name="HTTPSampler.method">GET</stringProp>
@@ -439,7 +441,7 @@
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="csrf_user">
+            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="csrf_user" enabled="true">
               <stringProp name="RegexExtractor.useHeaders">false</stringProp>
               <stringProp name="RegexExtractor.refname">csrf_user</stringProp>
               <stringProp name="RegexExtractor.regex">name=&quot;_token&quot;[^&gt;]*value=&quot;([^&quot;]+)&quot;</stringProp>
@@ -451,12 +453,12 @@
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Checkout">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Checkout" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">false</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="POST Tambah Keranjang">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="POST Tambah Keranjang" enabled="true">
             <stringProp name="HTTPSampler.path">/keranjang/tambah/${product_id}</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
             <stringProp name="HTTPSampler.method">POST</stringProp>
@@ -475,7 +477,7 @@
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
               <collectionProp name="HeaderManager.headers">
                 <elementProp name="" elementType="Header">
                   <stringProp name="Header.name">Referer</stringProp>
@@ -484,7 +486,7 @@
               </collectionProp>
             </HeaderManager>
             <hashTree/>
-            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Kode 200">
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Kode 200" enabled="true">
               <collectionProp name="Asserion.test_strings">
                 <stringProp name="49586">200</stringProp>
               </collectionProp>
@@ -494,7 +496,7 @@
               <intProp name="Assertion.test_type">8</intProp>
             </ResponseAssertion>
             <hashTree/>
-            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Teks Keranjang">
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Teks Keranjang" enabled="true">
               <collectionProp name="Asserion.test_strings">
                 <stringProp name="337272421">ditambahkan ke keranjang</stringProp>
               </collectionProp>
@@ -505,7 +507,7 @@
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="POST Checkout">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="POST Checkout" enabled="true">
             <stringProp name="HTTPSampler.path">/checkout</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
             <stringProp name="HTTPSampler.method">POST</stringProp>
@@ -531,7 +533,7 @@
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Kode 200">
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Kode 200" enabled="true">
               <collectionProp name="Asserion.test_strings">
                 <stringProp name="49586">200</stringProp>
               </collectionProp>
@@ -541,7 +543,7 @@
               <intProp name="Assertion.test_type">8</intProp>
             </ResponseAssertion>
             <hashTree/>
-            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Teks Checkout">
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Cek Teks Checkout" enabled="true">
               <collectionProp name="Asserion.test_strings">
                 <stringProp name="225708275">Pesanan berhasil dibuat dan pembayaran tercatat!</stringProp>
               </collectionProp>
