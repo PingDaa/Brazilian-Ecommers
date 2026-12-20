@@ -185,3 +185,12 @@ docker compose down
 ```
 
 **Catatan:** Jangan menggunakan `docker compose down -v` jika ingin mempertahankan data database Docker.
+---
+
+## Backup & Recovery
+
+Dokumentasi implementasi backup dan recovery tersedia di:
+
+[Dokumentasi Backup & Recovery](docs/backup-recovery.md)
+
+Dokumentasi mencakup full database backup, pengarsipan binary log, simulasi strategi 3-2-1, pengujian Point-in-Time Recovery (PITR), serta evaluasi RPO dan RTO.
