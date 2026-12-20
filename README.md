@@ -152,13 +152,13 @@ Gunakan akun sampel berikut untuk menguji alur kerja setiap peran:
 
 ### Persyaratan
 - Docker Desktop sudah terinstal.
-- Docker Desktop dalam kondisi berjalan.
+- Docker Desktop dalam kondisi berjalan (engine running).
 
 ### Langkah Menjalankan
 
 1. Clone repository Brazilian-Ecommers.
 2. Buka terminal pada folder utama proyek.
-3. Jalankan perintah:
+3. Jalankan perintah:   
 
 ```bash
 docker compose up -d --build

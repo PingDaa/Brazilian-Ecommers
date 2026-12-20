@@ -589,15 +589,42 @@ def main():
     print("   BRAZILIAN MART (PULAU JAWA) - FAKER DATA GENERATOR (ALL-IN-ONE)")
     print("=" * 68)
 
+    # 1. Generate Customer dan Users
+    start = time.time()
     customer_meta, staff_user_ids, inactive_user_ids = generate_customers_and_users()
-    product_catalog = generate_products()
-    order_meta = generate_orders(customer_meta)
-    generate_order_items_and_payments(order_meta, product_catalog)
-    generate_audit_logs(staff_user_ids, inactive_user_ids, product_catalog, order_meta)
+    elapsed = time.time() - start
+    print(f"[SELESAI] Tabel Customers dan Users : {elapsed:.2f} detik")
 
-    elapsed = time.time() - start_time
+    # 2. Generate Products
+    start = time.time()
+    product_catalog = generate_products()
+    elapsed = time.time() - start
+    print(f"[SELESAI] Tabel Products            : {elapsed:.2f} detik")
+
+    # 3. Generate Orders
+    start = time.time()
+    order_meta = generate_orders(customer_meta)
+    elapsed = time.time() - start
+    print(f"[SELESAI] Tabel Orders              : {elapsed:.2f} detik")
+
+    # 4. Generate Order Items dan Payments
+    start = time.time()
+    generate_order_items_and_payments(order_meta, product_catalog)
+    elapsed = time.time() - start
+    print(f"[SELESAI] Tabel Order Items & Payments: {elapsed:.2f} detik")
+
+    # 5. Generate Audit Logs
+    start = time.time()
+    generate_audit_logs(staff_user_ids, inactive_user_ids, product_catalog, order_meta)
+    elapsed = time.time() - start
+    print(f"[SELESAI] Tabel Audit Logs           : {elapsed:.2f} detik")
+
+    # Total waktu keseluruhan
+    total_elapsed = time.time() - start_time
+
     print("\n" + "=" * 68)
-    print(f"   SELESAI DALAM {elapsed:.2f} DETIK | FOLDER: {OUTPUT_DIR}")
+    print(f"   TOTAL WAKTU EKSEKUSI: {total_elapsed:.2f} DETIK")
+    print(f"   FOLDER OUTPUT: {OUTPUT_DIR}")
     print("=" * 68)
 
 
