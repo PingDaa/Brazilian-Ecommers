@@ -171,6 +171,10 @@ docker compose up -d --build
 ```bash
 docker compose ps
 ```
+### Memeriksa data
+```bash
+docker exec -it brazilian_mart_db mysql -u root -prootpassword brazilian_mart -e "SELECT user_id, username, role, LEFT(password_hash, 15) AS cek_hash FROM app_users LIMIT 10;"
+```
 
 ### Mengakses Aplikasi
 

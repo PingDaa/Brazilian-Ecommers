@@ -16,21 +16,8 @@
             @if(request('search'))
                 <a href="{{ route('operator.customers') }}" class="btn-bm-outline" style="height:38px; padding:0 14px;">Reset</a>
             @endif
-        </form>
-
-        <a href="{{ route('operator.customers', ['test_rbac' => 1]) }}"
-           style="display:inline-flex; align-items:center; justify-content:center; padding:10px 22px;
-                  border:1.5px solid #222; border-radius:16px; background-color:#E5E8EC;
-                  color:var(--bm-navy); font-weight:600; font-size:0.95rem; text-decoration:none;">
-            Uji Query SELECT customers (Test RBAC)
-        </a>
+        </form> 
     </div>
-
-    @if($rbacResult)
-        <div class="bm-alert-success" style="margin-bottom:18px;">
-            <strong>[Hasil Uji RBAC &amp; VIEW: {{ $rbacResult['status'] }}]</strong> {{ $rbacResult['message'] }}
-        </div>
-    @endif
 
     <table class="op-clean-table">
         <thead>
